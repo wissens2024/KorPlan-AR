@@ -313,7 +313,7 @@ def make_constraint_mask(vocab: dict, orthogonal: bool = False, guide: dict = No
     def mask_fn(x, logits):
         for b in range(x.size(0)):
             seq = x[b].tolist()
-            a = allowed(seq)
+            a = {t for t in allowed(seq) if t < logits.size(-1)}   # an untrained model can request more corners/rooms than the vocabulary holds
             if not a:
                 continue
             idx = torch.tensor(sorted(a), device=logits.device)

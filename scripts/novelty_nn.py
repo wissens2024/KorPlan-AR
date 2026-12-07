@@ -117,6 +117,8 @@ def main():
     sv, _ = nn_sim(np.stack([variants(x) for x in V]), T, dev)
     dflag = np.array(dflag)
     def summ(s):
+        if len(s) == 0:   # e.g. no drawable-clean plan among a few samples of an untrained model
+            return {"n": 0}
         return {"n": int(len(s)), "median": round(float(np.median(s)), 3), "mean": round(float(s.mean()), 3),
                 "p90": round(float(np.percentile(s, 90)), 3),
                 **{f"ge{t}": round(float((s >= t).mean()) * 100, 1) for t in (0.8, 0.9, 0.95, 0.99)}}

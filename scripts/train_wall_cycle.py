@@ -107,6 +107,7 @@ def main():
     ap.add_argument("--n-head", type=int, default=8)
     ap.add_argument("--max-len", type=int, default=1152)
     ap.add_argument("--diag-every", type=int, default=25)
+    ap.add_argument("--diag-n", type=int, default=64, help="samples for the progress diagnostic (printed only; does not affect training)")
     ap.add_argument("--ckpt-every", type=int, default=10, help="N epoch마다 체크포인트 저장")
     ap.add_argument("--constrained", action="store_true",
                     help="생성 시 constrained decoding(ADR-0012 §3) 적용")
@@ -211,7 +212,7 @@ def main():
                     vocab["meta"] + len(wc.COUNTRIES) + 0,
                     vocab["meta"] + len(wc.COUNTRIES) + len(wc.HOUSING) + 0,
                     vocab["scope"] + 0, vocab["units"] + 1]   # 데이터 분포 country로 진단(RPLAN=CN)
-            d = diagnose(model, vocab, dev, meta_prefix=dpre, mask_fn=mask_fn)
+            d = diagnose(model, vocab, dev, n=args.diag_n, meta_prefix=dpre, mask_fn=mask_fn)
             print(f"ep{ep:4d} loss {tot/len(ds):.4f} | valid {d['valid_rate']} "
                   f"uniq {d['uniq_rate']} rooms~{d['mean_rooms']}(max{d['max_rooms']})",
                   flush=True)
