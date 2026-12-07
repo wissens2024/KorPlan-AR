@@ -41,6 +41,7 @@ python scripts/paper_numbers.py   # recomputes every value reported in the paper
                                   # and compares it with the published value; exit code 0 if all match
 python tests/test_smoke.py        # codec round trip, geometric checks and constrained generation
                                   # on a synthetic plan with an untrained model
+python scripts/make_figures.py --render-only   # re-renders Figures 2 and 3 from results/figures/
 ```
 
 `results/` holds the raw tallies written by the evaluation scripts (counts per criterion for each model and seed,
@@ -84,6 +85,7 @@ subject to the data providers' terms.
 | Deduplicated training set (Section 4.4.1) | `scripts/subset_by_ids.py` + the same training/evaluation |
 | Drawable-clean rate of the training plans (ground-truth reference) | `scripts/measure_corpus.py` |
 | Connectivity calibration on ground-truth plans (Table 6) | `scripts/calib_connectivity.py` |
+| Figures 2 and 3 (fixed selection rule; selected plans stored in `results/figures/`) | `scripts/make_figures.py` (`--render-only` re-renders without a checkpoint) |
 
 Evaluation settings: 1000 plans per model, sampling seed 42, temperature 1.0, top-k 40, constrained decoding;
 target thresholds `--aspect-max 10 --fp-fill 0.60 --fp-convex 0.70`, RPLAN `--aspect-max 8 --fp-fill 0.60 --fp-convex 0.75`.
