@@ -1,0 +1,47 @@
+{
+ "corpus": "data/staging/tokens_korean_gated/train.jsonl",
+ "n": 9393,
+ "errors": 4,
+ "thresholds": {
+  "aspect_max": 10.0,
+  "fp_fill": 0.6,
+  "fp_convex": 0.7,
+  "overlap": 0.25
+ },
+ "tally": {
+  "selfint0": 9393,
+  "overlap_ok": 9393,
+  "span_ok": 9347,
+  "verts_ok": 9393,
+  "nodiag": 9393,
+  "fp_pieces_ok": 8198,
+  "fp_fill_ok": 9372,
+  "fp_convex_ok": 9376,
+  "drawable": 8140
+ },
+ "pct": {
+  "selfint0": 100.0,
+  "overlap_ok": 100.0,
+  "span_ok": 99.51027360800596,
+  "verts_ok": 100.0,
+  "nodiag": 100.0,
+  "fp_pieces_ok": 87.27776003406792,
+  "fp_fill_ok": 99.7764292558288,
+  "fp_convex_ok": 99.81901415948046,
+  "drawable": 86.66027893111892
+ },
+ "footprint_pieces_hist": {
+  "1": 8198,
+  "2": 825,
+  "3": 360,
+  "4": 10
+ },
+ "median": {
+  "fill": 0.8229896459792919,
+  "convex": 0.8984425932633104,
+  "ov": 0.0,
+  "span": 4.21,
+  "selfint": 0
+ },
+ "selfint_rooms_mean": 0.0
+}

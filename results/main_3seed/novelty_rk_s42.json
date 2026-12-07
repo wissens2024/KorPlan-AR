@@ -1,0 +1,6086 @@
+{
+ "ckpt": "ckpts/korplan_ar_rk_gated_seed42_roomperm_ep180.pt",
+ "seed": 42,
+ "grid": 64,
+ "metric": "label IoU, max over 8 dihedral variants",
+ "exact_token_copies": 100,
+ "generated_all": {
+  "n": 999,
+  "median": 0.98,
+  "mean": 0.849,
+  "p90": 1.0,
+  "ge0.8": 77.1,
+  "ge0.9": 66.6,
+  "ge0.95": 58.8,
+  "ge0.99": 48.6
+ },
+ "generated_drawable": {
+  "n": 490,
+  "median": 1.0,
+  "mean": 0.99,
+  "p90": 1.0,
+  "ge0.8": 99.4,
+  "ge0.9": 97.8,
+  "ge0.95": 92.7,
+  "ge0.99": 83.5
+ },
+ "val_ground_truth": {
+  "n": 492,
+  "median": 1.0,
+  "mean": 0.957,
+  "p90": 1.0,
+  "ge0.8": 89.6,
+  "ge0.9": 82.9,
+  "ge0.95": 80.5,
+  "ge0.99": 77.6
+ },
+ "top_generated": [
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_09e1e0d2_17447720_u0",
+   "drawable": true
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_00b9bbcd_17446927_u0",
+   "drawable": true
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_007d138d_17447720_u2",
+   "drawable": true
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_006482cd_17447720_u2",
+   "drawable": false
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0009c798_17446941_u3",
+   "drawable": false
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_96258b5c_17446941_u0",
+   "drawable": true
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_04fec342_17446927_u1",
+   "drawable": false
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_00b9bbcd_17446927_u0",
+   "drawable": true
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_06bc788a_17447720_u2",
+   "drawable": true
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_071c63b6_17447720_u0",
+   "drawable": true
+  }
+ ],
+ "per_sample": [
+  {
+   "sim": 0.7468,
+   "train_id": "APT_FP_01aa37bd_17447720_u1",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.9597,
+   "train_id": "APT_FP_012576de_17446927_u2",
+   "drawable": false,
+   "train_layout_freq": 17
+  },
+  {
+   "sim": 0.928,
+   "train_id": "APT_FP_1c449fc8_17446941_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_012f881c_17446927_u2",
+   "drawable": true,
+   "train_layout_freq": 49
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_050c4aa1_17447720_u2",
+   "drawable": true,
+   "train_layout_freq": 30
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_012f881c_17446927_u1",
+   "drawable": true,
+   "train_layout_freq": 84
+  },
+  {
+   "sim": 0.8814,
+   "train_id": "APT_FP_0c221040_17434935_u2",
+   "drawable": false,
+   "train_layout_freq": 35
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0163de0a_17446927_u0",
+   "drawable": true,
+   "train_layout_freq": 46
+  },
+  {
+   "sim": 0.8964,
+   "train_id": "APT_FP_57760161_17447720_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.9717,
+   "train_id": "APT_FP_cd9d4b96_17446927_u2",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_04736fad_17447720_u1",
+   "drawable": true,
+   "train_layout_freq": 42
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_00de3ab9_17446927_u3",
+   "drawable": true,
+   "train_layout_freq": 55
+  },
+  {
+   "sim": 0.8062,
+   "train_id": "APT_FP_00788771_17447720_u0",
+   "drawable": false,
+   "train_layout_freq": 264
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_52eeac34_17447720_u2",
+   "drawable": true,
+   "train_layout_freq": 19
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_01a96ccb_17441513_u4",
+   "drawable": true,
+   "train_layout_freq": 154
+  },
+  {
+   "sim": 0.8857,
+   "train_id": "APT_FP_012c1aef_17446927_u2",
+   "drawable": false,
+   "train_layout_freq": 25
+  },
+  {
+   "sim": 0.1729,
+   "train_id": "APT_FP_e410bf15_17441963_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_00788771_17447720_u0",
+   "drawable": true,
+   "train_layout_freq": 264
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_012f881c_17446927_u2",
+   "drawable": false,
+   "train_layout_freq": 49
+  },
+  {
+   "sim": 0.921,
+   "train_id": "APT_FP_05643b91_17446927_u2",
+   "drawable": false,
+   "train_layout_freq": 40
+  },
+  {
+   "sim": 0.5649,
+   "train_id": "APT_FP_012576de_17446927_u2",
+   "drawable": false,
+   "train_layout_freq": 17
+  },
+  {
+   "sim": 0.4731,
+   "train_id": "APT_FP_030167bb_17446941_u2",
+   "drawable": false,
+   "train_layout_freq": 3
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0c221040_17434935_u2",
+   "drawable": true,
+   "train_layout_freq": 35
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_06c966ea_17446927_u0",
+   "drawable": true,
+   "train_layout_freq": 42
+  },
+  {
+   "sim": 0.9308,
+   "train_id": "APT_FP_36f19636_17447720_u0",
+   "drawable": false,
+   "train_layout_freq": 8
+  },
+  {
+   "sim": 0.5041,
+   "train_id": "APT_FP_b79e319f_17447720_u1",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.2679,
+   "train_id": "APT_FP_4a6350bb_17434949_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_012f881c_17446927_u1",
+   "drawable": true,
+   "train_layout_freq": 84
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_01a96ccb_17441513_u4",
+   "drawable": true,
+   "train_layout_freq": 154
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_01d13a94_17446927_u3",
+   "drawable": true,
+   "train_layout_freq": 98
+  },
+  {
+   "sim": 0.7878,
+   "train_id": "APT_FP_c936693c_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_405b6fe8_17434935_u0",
+   "drawable": true,
+   "train_layout_freq": 1
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_071c63b6_17447720_u0",
+   "drawable": true,
+   "train_layout_freq": 25
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0b8563c2_17447720_u1",
+   "drawable": true,
+   "train_layout_freq": 9
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0163de0a_17446927_u1",
+   "drawable": true,
+   "train_layout_freq": 56
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_58385211_17447720_u3",
+   "drawable": true,
+   "train_layout_freq": 7
+  },
+  {
+   "sim": 0.2815,
+   "train_id": "APT_FP_77b4a7f0_17434935_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_10f0b109_17434935_u2",
+   "drawable": true,
+   "train_layout_freq": 11
+  },
+  {
+   "sim": 0.2517,
+   "train_id": "APT_FP_4a2a9d36_17441963_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.2106,
+   "train_id": "APT_FP_2830c3b3_17435728_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_030167bb_17446941_u2",
+   "drawable": true,
+   "train_layout_freq": 3
+  },
+  {
+   "sim": 0.9712,
+   "train_id": "APT_FP_06c966ea_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": 42
+  },
+  {
+   "sim": 0.9403,
+   "train_id": "APT_FP_42f4acb8_17446927_u2",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.8254,
+   "train_id": "APT_FP_565329e1_17438443_u1",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_007d138d_17447720_u2",
+   "drawable": true,
+   "train_layout_freq": 212
+  },
+  {
+   "sim": 0.6452,
+   "train_id": "APT_FP_dfd03091_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_01f9e6b3_17446927_u1",
+   "drawable": true,
+   "train_layout_freq": 92
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_07ae73d1_17441513_u2",
+   "drawable": true,
+   "train_layout_freq": 59
+  },
+  {
+   "sim": 0.9431,
+   "train_id": "APT_FP_1151eb9c_17446941_u3",
+   "drawable": true,
+   "train_layout_freq": 62
+  },
+  {
+   "sim": 0.9916,
+   "train_id": "APT_FP_d0168ba7_17447720_u0",
+   "drawable": false,
+   "train_layout_freq": 1
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_00788771_17447720_u0",
+   "drawable": true,
+   "train_layout_freq": 264
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_012c1aef_17446927_u2",
+   "drawable": true,
+   "train_layout_freq": 25
+  },
+  {
+   "sim": 0.9501,
+   "train_id": "APT_FP_08d4b40a_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_3412f9c1_17434935_u1",
+   "drawable": true,
+   "train_layout_freq": 17
+  },
+  {
+   "sim": 0.9591,
+   "train_id": "APT_FP_00c24129_17446927_u2",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_00b9bbcd_17446927_u0",
+   "drawable": true,
+   "train_layout_freq": 95
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_666f347b_17446941_u0",
+   "drawable": true,
+   "train_layout_freq": 2
+  },
+  {
+   "sim": 0.8925,
+   "train_id": "APT_FP_67ba65fa_17434935_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.917,
+   "train_id": "APT_FP_00788771_17447720_u0",
+   "drawable": false,
+   "train_layout_freq": 264
+  },
+  {
+   "sim": 0.8488,
+   "train_id": "APT_FP_125b0388_17438443_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.2234,
+   "train_id": "APT_FP_3d547285_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.5348,
+   "train_id": "APT_FP_0eaec309_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": 15
+  },
+  {
+   "sim": 0.9535,
+   "train_id": "APT_FP_045c99b7_17447720_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.9099,
+   "train_id": "APT_FP_00b9bbcd_17446927_u2",
+   "drawable": false,
+   "train_layout_freq": 97
+  },
+  {
+   "sim": 0.7458,
+   "train_id": "APT_FP_0384590b_17446927_u3",
+   "drawable": false,
+   "train_layout_freq": 64
+  },
+  {
+   "sim": 0.9966,
+   "train_id": "APT_FP_12e9efab_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": 5
+  },
+  {
+   "sim": 0.9207,
+   "train_id": "APT_FP_085fc3a2_17446927_u2",
+   "drawable": false,
+   "train_layout_freq": 30
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_1151eb9c_17446941_u2",
+   "drawable": false,
+   "train_layout_freq": 19
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_246d1e49_17447720_u0",
+   "drawable": true,
+   "train_layout_freq": 6
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_05643b91_17446927_u2",
+   "drawable": true,
+   "train_layout_freq": 40
+  },
+  {
+   "sim": 0.7482,
+   "train_id": "APT_FP_16288831_17446927_u1",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.912,
+   "train_id": "APT_FP_19f14ddf_17447720_u3",
+   "drawable": true,
+   "train_layout_freq": 44
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_f9a468b7_17434935_u3",
+   "drawable": true,
+   "train_layout_freq": 1
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_5d3fb002_17434935_u0",
+   "drawable": true,
+   "train_layout_freq": 1
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_01a96ccb_17441513_u4",
+   "drawable": true,
+   "train_layout_freq": 154
+  },
+  {
+   "sim": 0.4034,
+   "train_id": "APT_FP_08fd781e_17434935_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.9857,
+   "train_id": "APT_FP_e236f1cf_17446941_u1",
+   "drawable": true,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0163de0a_17446927_u0",
+   "drawable": true,
+   "train_layout_freq": 46
+  },
+  {
+   "sim": 0.3538,
+   "train_id": "APT_FP_00c4d4e0_17446941_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0163de0a_17446927_u1",
+   "drawable": true,
+   "train_layout_freq": 56
+  },
+  {
+   "sim": 0.2712,
+   "train_id": "APT_FP_cd218111_17441963_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.4143,
+   "train_id": "APT_FP_e410bf15_17441963_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_00b9bbcd_17446927_u0",
+   "drawable": true,
+   "train_layout_freq": 95
+  },
+  {
+   "sim": 0.9601,
+   "train_id": "APT_FP_0163de0a_17446927_u0",
+   "drawable": true,
+   "train_layout_freq": 46
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_012f881c_17446927_u2",
+   "drawable": true,
+   "train_layout_freq": 49
+  },
+  {
+   "sim": 0.1843,
+   "train_id": "APT_FP_67ba65fa_17434935_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_00054188_17446927_u1",
+   "drawable": true,
+   "train_layout_freq": 31
+  },
+  {
+   "sim": 0.2816,
+   "train_id": "APT_FP_e2d4dbd1_17434935_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.9692,
+   "train_id": "APT_FP_081b8748_17447720_u3",
+   "drawable": true,
+   "train_layout_freq": 17
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_007d138d_17447720_u2",
+   "drawable": true,
+   "train_layout_freq": 212
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_01b11fc0_17446927_u3",
+   "drawable": true,
+   "train_layout_freq": 48
+  },
+  {
+   "sim": 0.2765,
+   "train_id": "APT_FP_89e8462c_17441963_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_012531f9_17446927_u2",
+   "drawable": true,
+   "train_layout_freq": 22
+  },
+  {
+   "sim": 0.2239,
+   "train_id": "APT_FP_33cd30cf_17439236_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_012f881c_17446927_u1",
+   "drawable": true,
+   "train_layout_freq": 84
+  },
+  {
+   "sim": 0.8746,
+   "train_id": "APT_FP_16f24053_17446927_u1",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_59d98b34_17446941_u1",
+   "drawable": true,
+   "train_layout_freq": 5
+  },
+  {
+   "sim": 0.9704,
+   "train_id": "APT_FP_085fc3a2_17446927_u2",
+   "drawable": true,
+   "train_layout_freq": 30
+  },
+  {
+   "sim": 0.9355,
+   "train_id": "APT_FP_01a96ccb_17441513_u4",
+   "drawable": false,
+   "train_layout_freq": 154
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_00054188_17446927_u0",
+   "drawable": true,
+   "train_layout_freq": 50
+  },
+  {
+   "sim": 0.4511,
+   "train_id": "APT_FP_01a96ccb_17441513_u4",
+   "drawable": false,
+   "train_layout_freq": 154
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_01a96ccb_17441513_u4",
+   "drawable": true,
+   "train_layout_freq": 154
+  },
+  {
+   "sim": 0.4207,
+   "train_id": "APT_FP_1f5990a6_17439307_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_00054188_17446927_u1",
+   "drawable": true,
+   "train_layout_freq": 31
+  },
+  {
+   "sim": 0.4886,
+   "train_id": "APT_FP_012f881c_17446927_u3",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0f759423_17446927_u2",
+   "drawable": true,
+   "train_layout_freq": 95
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_00de3ab9_17446927_u3",
+   "drawable": true,
+   "train_layout_freq": 55
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_00054188_17446927_u1",
+   "drawable": true,
+   "train_layout_freq": 31
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_038c79ef_17447720_u2",
+   "drawable": true,
+   "train_layout_freq": 12
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_01d13a94_17446927_u3",
+   "drawable": true,
+   "train_layout_freq": 98
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_e837ce2b_17441977_u0",
+   "drawable": true,
+   "train_layout_freq": 1
+  },
+  {
+   "sim": 0.2269,
+   "train_id": "APT_FP_f6a1b046_17441977_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_01f9e6b3_17446927_u1",
+   "drawable": true,
+   "train_layout_freq": 92
+  },
+  {
+   "sim": 0.8665,
+   "train_id": "APT_FP_00b9bbcd_17446927_u2",
+   "drawable": false,
+   "train_layout_freq": 97
+  },
+  {
+   "sim": 0.922,
+   "train_id": "APT_FP_9e7b1675_17447720_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.969,
+   "train_id": "APT_FP_06ebe408_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": 78
+  },
+  {
+   "sim": 0.9726,
+   "train_id": "APT_FP_06bc788a_17447720_u2",
+   "drawable": true,
+   "train_layout_freq": 37
+  },
+  {
+   "sim": 0.7643,
+   "train_id": "APT_FP_7c012ead_17434935_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_01f9e6b3_17446927_u1",
+   "drawable": true,
+   "train_layout_freq": 92
+  },
+  {
+   "sim": 0.3,
+   "train_id": "APT_FP_ca2bc161_17441977_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_00054188_17446927_u1",
+   "drawable": true,
+   "train_layout_freq": 31
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_012c1aef_17446927_u2",
+   "drawable": true,
+   "train_layout_freq": 25
+  },
+  {
+   "sim": 0.7266,
+   "train_id": "APT_FP_15930bb1_17447720_u2",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.9255,
+   "train_id": "APT_FP_546964df_17438443_u1",
+   "drawable": true,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.9223,
+   "train_id": "APT_FP_0eaec309_17446927_u3",
+   "drawable": false,
+   "train_layout_freq": 16
+  },
+  {
+   "sim": 0.8698,
+   "train_id": "APT_FP_01a96ccb_17441513_u4",
+   "drawable": true,
+   "train_layout_freq": 154
+  },
+  {
+   "sim": 0.2945,
+   "train_id": "APT_FP_5d2daac3_17441963_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_01a96ccb_17441513_u3",
+   "drawable": true,
+   "train_layout_freq": 118
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_04fec342_17446927_u1",
+   "drawable": false,
+   "train_layout_freq": 46
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_01a96ccb_17441513_u3",
+   "drawable": true,
+   "train_layout_freq": 118
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_00788771_17447720_u0",
+   "drawable": true,
+   "train_layout_freq": 264
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_012576de_17446927_u1",
+   "drawable": true,
+   "train_layout_freq": 70
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_00ca9662_17447720_u3",
+   "drawable": true,
+   "train_layout_freq": 24
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_046f2de6_17446941_u0",
+   "drawable": true,
+   "train_layout_freq": 69
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_07507e92_17447720_u1",
+   "drawable": true,
+   "train_layout_freq": 5
+  },
+  {
+   "sim": 0.8898,
+   "train_id": "APT_FP_081b8748_17447720_u3",
+   "drawable": false,
+   "train_layout_freq": 17
+  },
+  {
+   "sim": 0.8586,
+   "train_id": "APT_FP_05562322_17447720_u3",
+   "drawable": false,
+   "train_layout_freq": 22
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_117cda85_17446927_u1",
+   "drawable": true,
+   "train_layout_freq": 23
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0163de0a_17446927_u1",
+   "drawable": true,
+   "train_layout_freq": 56
+  },
+  {
+   "sim": 0.9795,
+   "train_id": "APT_FP_3412f9c1_17434935_u1",
+   "drawable": false,
+   "train_layout_freq": 17
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_04736fad_17447720_u1",
+   "drawable": true,
+   "train_layout_freq": 42
+  },
+  {
+   "sim": 0.3232,
+   "train_id": "APT_FP_885b088b_17447720_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.8721,
+   "train_id": "APT_FP_10f0b109_17434935_u2",
+   "drawable": false,
+   "train_layout_freq": 11
+  },
+  {
+   "sim": 0.429,
+   "train_id": "APT_FP_0a088f09_17446941_u2",
+   "drawable": false,
+   "train_layout_freq": 23
+  },
+  {
+   "sim": 0.3581,
+   "train_id": "APT_FP_4d92bb6c_17434935_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.9385,
+   "train_id": "APT_FP_313d98d1_17446941_u3",
+   "drawable": true,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.7889,
+   "train_id": "APT_FP_2ff3ff55_17434935_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0163de0a_17446927_u1",
+   "drawable": true,
+   "train_layout_freq": 56
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_13edbee7_17446941_u1",
+   "drawable": true,
+   "train_layout_freq": 1
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_56c75d16_17447720_u2",
+   "drawable": true,
+   "train_layout_freq": 75
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_00788771_17447720_u1",
+   "drawable": true,
+   "train_layout_freq": 75
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0eaec309_17446927_u0",
+   "drawable": true,
+   "train_layout_freq": 15
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_5ad97640_17438443_u0",
+   "drawable": true,
+   "train_layout_freq": 3
+  },
+  {
+   "sim": 0.7909,
+   "train_id": "APT_FP_012f881c_17446927_u1",
+   "drawable": false,
+   "train_layout_freq": 84
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_40cfcbb9_17447720_u1",
+   "drawable": true,
+   "train_layout_freq": 2
+  },
+  {
+   "sim": 0.8857,
+   "train_id": "APT_FP_00054188_17446927_u2",
+   "drawable": true,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0c221040_17434935_u2",
+   "drawable": false,
+   "train_layout_freq": 35
+  },
+  {
+   "sim": 0.8974,
+   "train_id": "APT_FP_00788771_17447720_u0",
+   "drawable": false,
+   "train_layout_freq": 264
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_e28e442c_17447720_u0",
+   "drawable": true,
+   "train_layout_freq": 1
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0f759423_17446927_u2",
+   "drawable": true,
+   "train_layout_freq": 95
+  },
+  {
+   "sim": 0.3463,
+   "train_id": "APT_FP_376e86cd_17441963_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_1151eb9c_17446941_u3",
+   "drawable": true,
+   "train_layout_freq": 62
+  },
+  {
+   "sim": 0.9198,
+   "train_id": "APT_FP_52efd233_17434935_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.467,
+   "train_id": "APT_FP_012531f9_17446927_u1",
+   "drawable": false,
+   "train_layout_freq": 49
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_01c11ee5_17446927_u3",
+   "drawable": false,
+   "train_layout_freq": 20
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_07311aab_17434935_u0",
+   "drawable": false,
+   "train_layout_freq": 32
+  },
+  {
+   "sim": 0.942,
+   "train_id": "APT_FP_18e23530_17446927_u0",
+   "drawable": true,
+   "train_layout_freq": 1
+  },
+  {
+   "sim": 0.8709,
+   "train_id": "APT_FP_00c24129_17446927_u2",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.8716,
+   "train_id": "APT_FP_c3399cce_17434935_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0163de0a_17446927_u1",
+   "drawable": true,
+   "train_layout_freq": 56
+  },
+  {
+   "sim": 0.9798,
+   "train_id": "APT_FP_0ef6c9be_17447720_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.3105,
+   "train_id": "APT_FP_081b8748_17447720_u3",
+   "drawable": false,
+   "train_layout_freq": 17
+  },
+  {
+   "sim": 0.9271,
+   "train_id": "APT_FP_1a0b8d9e_17434935_u1",
+   "drawable": true,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.9975,
+   "train_id": "APT_FP_0bafd029_17446941_u1",
+   "drawable": false,
+   "train_layout_freq": 10
+  },
+  {
+   "sim": 0.6774,
+   "train_id": "APT_FP_eb16e7e1_17441963_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.3349,
+   "train_id": "APT_FP_f6a1b046_17441977_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.9986,
+   "train_id": "APT_FP_494403a0_17446941_u0",
+   "drawable": false,
+   "train_layout_freq": 5
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_050c4aa1_17447720_u2",
+   "drawable": true,
+   "train_layout_freq": 30
+  },
+  {
+   "sim": 0.885,
+   "train_id": "APT_FP_7af66d74_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_00788771_17447720_u1",
+   "drawable": true,
+   "train_layout_freq": 75
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_085fc3a2_17446927_u2",
+   "drawable": true,
+   "train_layout_freq": 30
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_01a96ccb_17441513_u4",
+   "drawable": true,
+   "train_layout_freq": 154
+  },
+  {
+   "sim": 0.9492,
+   "train_id": "APT_FP_09ad2910_17446941_u2",
+   "drawable": true,
+   "train_layout_freq": 30
+  },
+  {
+   "sim": 0.958,
+   "train_id": "APT_FP_012576de_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": 37
+  },
+  {
+   "sim": 0.7304,
+   "train_id": "APT_FP_01d13a94_17446927_u3",
+   "drawable": false,
+   "train_layout_freq": 98
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_03ab01f8_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": 63
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_007d138d_17447720_u2",
+   "drawable": true,
+   "train_layout_freq": 212
+  },
+  {
+   "sim": 0.7926,
+   "train_id": "APT_FP_0e55ca0f_17446941_u0",
+   "drawable": false,
+   "train_layout_freq": 33
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_01d13a94_17446927_u2",
+   "drawable": true,
+   "train_layout_freq": 50
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_06bc788a_17447720_u2",
+   "drawable": true,
+   "train_layout_freq": 37
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_00054188_17446927_u0",
+   "drawable": true,
+   "train_layout_freq": 50
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_1630c772_17434935_u2",
+   "drawable": true,
+   "train_layout_freq": 24
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_038c79ef_17447720_u0",
+   "drawable": true,
+   "train_layout_freq": 23
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_00788771_17447720_u1",
+   "drawable": true,
+   "train_layout_freq": 75
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_00788771_17447720_u0",
+   "drawable": true,
+   "train_layout_freq": 264
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0eaec309_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": 15
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_05562322_17447720_u3",
+   "drawable": false,
+   "train_layout_freq": 22
+  },
+  {
+   "sim": 0.9722,
+   "train_id": "APT_FP_00788771_17447720_u0",
+   "drawable": true,
+   "train_layout_freq": 264
+  },
+  {
+   "sim": 0.9411,
+   "train_id": "APT_FP_d0168ba7_17447720_u0",
+   "drawable": false,
+   "train_layout_freq": 1
+  },
+  {
+   "sim": 0.4448,
+   "train_id": "APT_FP_0ce062f9_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": 31
+  },
+  {
+   "sim": 0.8975,
+   "train_id": "APT_FP_07dd2fd1_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.9692,
+   "train_id": "APT_FP_081b8748_17447720_u3",
+   "drawable": true,
+   "train_layout_freq": 17
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_9bac3dfd_17438443_u0",
+   "drawable": true,
+   "train_layout_freq": 3
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_04736fad_17447720_u1",
+   "drawable": true,
+   "train_layout_freq": 42
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0e432f97_17446941_u1",
+   "drawable": true,
+   "train_layout_freq": 17
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_007d138d_17447720_u2",
+   "drawable": true,
+   "train_layout_freq": 212
+  },
+  {
+   "sim": 0.841,
+   "train_id": "APT_FP_a6fcca82_17434949_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_02def5d5_17446941_u0",
+   "drawable": false,
+   "train_layout_freq": 6
+  },
+  {
+   "sim": 0.7861,
+   "train_id": "APT_FP_6ae12c1d_17446927_u1",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_05562322_17447720_u3",
+   "drawable": true,
+   "train_layout_freq": 22
+  },
+  {
+   "sim": 0.8675,
+   "train_id": "APT_FP_7dec7073_17434935_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_1151eb9c_17446941_u3",
+   "drawable": true,
+   "train_layout_freq": 62
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0c221040_17434935_u0",
+   "drawable": true,
+   "train_layout_freq": 27
+  },
+  {
+   "sim": 0.8839,
+   "train_id": "APT_FP_2050cdda_17447720_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_04736fad_17447720_u3",
+   "drawable": true,
+   "train_layout_freq": 14
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_081b8748_17447720_u3",
+   "drawable": true,
+   "train_layout_freq": 17
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_07311aab_17434935_u3",
+   "drawable": true,
+   "train_layout_freq": 30
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_07ae73d1_17441513_u2",
+   "drawable": true,
+   "train_layout_freq": 59
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_012f881c_17446927_u1",
+   "drawable": true,
+   "train_layout_freq": 84
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_007d138d_17447720_u2",
+   "drawable": true,
+   "train_layout_freq": 212
+  },
+  {
+   "sim": 0.2603,
+   "train_id": "APT_FP_e5077d6d_17434935_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_00788771_17447720_u0",
+   "drawable": false,
+   "train_layout_freq": 264
+  },
+  {
+   "sim": 0.9856,
+   "train_id": "APT_FP_0bafd029_17446941_u1",
+   "drawable": false,
+   "train_layout_freq": 10
+  },
+  {
+   "sim": 0.7673,
+   "train_id": "APT_FP_2b199b93_17447720_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.809,
+   "train_id": "APT_FP_16f24053_17446927_u2",
+   "drawable": false,
+   "train_layout_freq": 25
+  },
+  {
+   "sim": 0.5687,
+   "train_id": "APT_FP_81c3af7c_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.8181,
+   "train_id": "APT_FP_09aac2f7_17446927_u1",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_01b28c8c_17434935_u0",
+   "drawable": true,
+   "train_layout_freq": 13
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0a079b7a_17446927_u3",
+   "drawable": true,
+   "train_layout_freq": 15
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_06ebe408_17446927_u0",
+   "drawable": true,
+   "train_layout_freq": 78
+  },
+  {
+   "sim": 0.3563,
+   "train_id": "APT_FP_c88cbc9a_17434949_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_2e0ce40b_17446927_u2",
+   "drawable": true,
+   "train_layout_freq": 27
+  },
+  {
+   "sim": 0.8946,
+   "train_id": "APT_FP_20dfb949_17434935_u0",
+   "drawable": false,
+   "train_layout_freq": 1
+  },
+  {
+   "sim": 0.2627,
+   "train_id": "APT_FP_d0b7c8cd_17447720_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.9396,
+   "train_id": "APT_FP_45bdbb8a_17446927_u1",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.5209,
+   "train_id": "APT_FP_1a33625e_17446941_u1",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.8722,
+   "train_id": "APT_FP_0ce062f9_17446927_u2",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.5193,
+   "train_id": "APT_FP_00788771_17447720_u0",
+   "drawable": false,
+   "train_layout_freq": 264
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_012531f9_17446927_u2",
+   "drawable": true,
+   "train_layout_freq": 22
+  },
+  {
+   "sim": 0.3207,
+   "train_id": "APT_FP_01c11ee5_17446927_u3",
+   "drawable": false,
+   "train_layout_freq": 20
+  },
+  {
+   "sim": 0.8912,
+   "train_id": "APT_FP_05ac585f_17446941_u2",
+   "drawable": false,
+   "train_layout_freq": 50
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_06a98b85_17446941_u1",
+   "drawable": true,
+   "train_layout_freq": 21
+  },
+  {
+   "sim": 0.437,
+   "train_id": "APT_FP_1151eb9c_17446941_u0",
+   "drawable": false,
+   "train_layout_freq": 10
+  },
+  {
+   "sim": 0.9378,
+   "train_id": "APT_FP_0e796dd9_17447720_u3",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_01f9e6b3_17446927_u1",
+   "drawable": true,
+   "train_layout_freq": 92
+  },
+  {
+   "sim": 0.8844,
+   "train_id": "APT_FP_01f9e6b3_17446927_u1",
+   "drawable": false,
+   "train_layout_freq": 92
+  },
+  {
+   "sim": 0.9523,
+   "train_id": "APT_FP_0009c798_17446941_u3",
+   "drawable": false,
+   "train_layout_freq": 42
+  },
+  {
+   "sim": 0.7837,
+   "train_id": "APT_FP_43f02133_17446927_u1",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.924,
+   "train_id": "APT_FP_00788771_17447720_u0",
+   "drawable": false,
+   "train_layout_freq": 264
+  },
+  {
+   "sim": 0.9473,
+   "train_id": "APT_FP_09f6c58d_17446927_u1",
+   "drawable": false,
+   "train_layout_freq": 26
+  },
+  {
+   "sim": 0.8479,
+   "train_id": "APT_FP_01b28c8c_17434935_u1",
+   "drawable": false,
+   "train_layout_freq": 6
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_1ee557b4_17447720_u1",
+   "drawable": true,
+   "train_layout_freq": 9
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_01d13a94_17446927_u3",
+   "drawable": true,
+   "train_layout_freq": 98
+  },
+  {
+   "sim": 0.1689,
+   "train_id": "APT_FP_3069cb7a_17434935_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.4905,
+   "train_id": "APT_FP_83e55ec4_17447720_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.8358,
+   "train_id": "APT_FP_28ee8ecd_17441963_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.9649,
+   "train_id": "APT_FP_16f24053_17446927_u2",
+   "drawable": false,
+   "train_layout_freq": 25
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_00054188_17446927_u3",
+   "drawable": true,
+   "train_layout_freq": 66
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0b8563c2_17447720_u1",
+   "drawable": true,
+   "train_layout_freq": 9
+  },
+  {
+   "sim": 0.9659,
+   "train_id": "APT_FP_00b9bbcd_17446927_u2",
+   "drawable": true,
+   "train_layout_freq": 97
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_36a62c6f_17446927_u1",
+   "drawable": true,
+   "train_layout_freq": 7
+  },
+  {
+   "sim": 0.9641,
+   "train_id": "APT_FP_057fb29e_17446941_u3",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_124d2860_17438457_u0",
+   "drawable": true,
+   "train_layout_freq": 2
+  },
+  {
+   "sim": 0.9963,
+   "train_id": "APT_FP_038c79ef_17447720_u2",
+   "drawable": false,
+   "train_layout_freq": 12
+  },
+  {
+   "sim": 0.2537,
+   "train_id": "APT_FP_f6a1b046_17441977_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0163de0a_17446927_u0",
+   "drawable": true,
+   "train_layout_freq": 46
+  },
+  {
+   "sim": 0.9087,
+   "train_id": "APT_FP_457924f1_17446941_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.9752,
+   "train_id": "APT_FP_007d138d_17447720_u2",
+   "drawable": false,
+   "train_layout_freq": 212
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_012576de_17446927_u1",
+   "drawable": true,
+   "train_layout_freq": 70
+  },
+  {
+   "sim": 0.3482,
+   "train_id": "APT_FP_772bd6ee_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_033f38c6_17438457_u1",
+   "drawable": true,
+   "train_layout_freq": 14
+  },
+  {
+   "sim": 0.2988,
+   "train_id": "APT_FP_007103bf_17434935_u1",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_012f881c_17446927_u1",
+   "drawable": true,
+   "train_layout_freq": 84
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_01d13a94_17446927_u3",
+   "drawable": true,
+   "train_layout_freq": 98
+  },
+  {
+   "sim": 0.8964,
+   "train_id": "APT_FP_012f881c_17446927_u2",
+   "drawable": false,
+   "train_layout_freq": 49
+  },
+  {
+   "sim": 0.7227,
+   "train_id": "APT_FP_b7d4b4a1_17434935_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.904,
+   "train_id": "APT_FP_01b11fc0_17446927_u1",
+   "drawable": false,
+   "train_layout_freq": 27
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0384590b_17446927_u3",
+   "drawable": true,
+   "train_layout_freq": 64
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_18e23530_17446927_u0",
+   "drawable": true,
+   "train_layout_freq": 1
+  },
+  {
+   "sim": 0.8368,
+   "train_id": "APT_FP_0879bbcc_17447720_u3",
+   "drawable": false,
+   "train_layout_freq": 19
+  },
+  {
+   "sim": 0.8699,
+   "train_id": "APT_FP_dce6891e_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_01f9e6b3_17446927_u1",
+   "drawable": true,
+   "train_layout_freq": 92
+  },
+  {
+   "sim": 0.2626,
+   "train_id": "APT_FP_abad23f6_17434935_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.9021,
+   "train_id": "APT_FP_aaabac33_17446927_u0",
+   "drawable": true,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.598,
+   "train_id": "APT_FP_694c8db3_17446941_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_03ab01f8_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": 63
+  },
+  {
+   "sim": 0.6918,
+   "train_id": "APT_FP_07ae73d1_17441513_u2",
+   "drawable": false,
+   "train_layout_freq": 59
+  },
+  {
+   "sim": 0.8209,
+   "train_id": "APT_FP_01d13a94_17446927_u1",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.9024,
+   "train_id": "APT_FP_033bb336_17447720_u1",
+   "drawable": true,
+   "train_layout_freq": 29
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_01a96ccb_17441513_u3",
+   "drawable": true,
+   "train_layout_freq": 118
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_1151eb9c_17446941_u2",
+   "drawable": false,
+   "train_layout_freq": 19
+  },
+  {
+   "sim": 0.3808,
+   "train_id": "APT_FP_c1238f8c_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_4e2c5257_17447720_u0",
+   "drawable": true,
+   "train_layout_freq": 5
+  },
+  {
+   "sim": 0.8335,
+   "train_id": "APT_FP_04fec342_17446927_u1",
+   "drawable": false,
+   "train_layout_freq": 46
+  },
+  {
+   "sim": 0.2622,
+   "train_id": "APT_FP_719b3795_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_59d98b34_17446941_u1",
+   "drawable": true,
+   "train_layout_freq": 5
+  },
+  {
+   "sim": 0.9979,
+   "train_id": "APT_FP_2eea9df1_17441963_u0",
+   "drawable": false,
+   "train_layout_freq": 1
+  },
+  {
+   "sim": 0.779,
+   "train_id": "APT_FP_1a0b8d9e_17434935_u1",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_02386204_17446941_u2",
+   "drawable": true,
+   "train_layout_freq": 31
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0879bbcc_17447720_u3",
+   "drawable": true,
+   "train_layout_freq": 19
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_01f9e6b3_17446927_u1",
+   "drawable": true,
+   "train_layout_freq": 92
+  },
+  {
+   "sim": 0.7435,
+   "train_id": "APT_FP_1a047f83_17438443_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.3555,
+   "train_id": "APT_FP_ca44b258_17434935_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_06ebe408_17446927_u0",
+   "drawable": true,
+   "train_layout_freq": 78
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_007d138d_17447720_u2",
+   "drawable": true,
+   "train_layout_freq": 212
+  },
+  {
+   "sim": 0.9957,
+   "train_id": "APT_FP_19f14ddf_17447720_u3",
+   "drawable": false,
+   "train_layout_freq": 44
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_085fc3a2_17446927_u2",
+   "drawable": true,
+   "train_layout_freq": 30
+  },
+  {
+   "sim": 0.924,
+   "train_id": "APT_FP_00788771_17447720_u0",
+   "drawable": false,
+   "train_layout_freq": 264
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_007d138d_17447720_u2",
+   "drawable": true,
+   "train_layout_freq": 212
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_00b9bbcd_17446927_u0",
+   "drawable": true,
+   "train_layout_freq": 95
+  },
+  {
+   "sim": 0.3033,
+   "train_id": "APT_FP_d441482b_17447720_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_14fe47e1_17447720_u1",
+   "drawable": true,
+   "train_layout_freq": 13
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_09e1e0d2_17447720_u0",
+   "drawable": true,
+   "train_layout_freq": 2
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_01a96ccb_17441513_u4",
+   "drawable": true,
+   "train_layout_freq": 154
+  },
+  {
+   "sim": 0.2473,
+   "train_id": "APT_FP_a2b00c8c_17446941_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_01d13a94_17446927_u3",
+   "drawable": true,
+   "train_layout_freq": 98
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_00b9bbcd_17446927_u2",
+   "drawable": true,
+   "train_layout_freq": 97
+  },
+  {
+   "sim": 0.4415,
+   "train_id": "APT_FP_95fa4bc2_17434935_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.9715,
+   "train_id": "APT_FP_1de9e7a3_17446927_u0",
+   "drawable": true,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_06ebe408_17446927_u0",
+   "drawable": true,
+   "train_layout_freq": 78
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_00b9bbcd_17446927_u0",
+   "drawable": true,
+   "train_layout_freq": 95
+  },
+  {
+   "sim": 0.9735,
+   "train_id": "APT_FP_01c11ee5_17446927_u2",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_071c63b6_17447720_u0",
+   "drawable": true,
+   "train_layout_freq": 25
+  },
+  {
+   "sim": 0.371,
+   "train_id": "APT_FP_0260f5a8_17441977_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.5989,
+   "train_id": "APT_FP_09580165_17447720_u3",
+   "drawable": false,
+   "train_layout_freq": 8
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_01f9e6b3_17446927_u1",
+   "drawable": true,
+   "train_layout_freq": 92
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_01b11fc0_17446927_u3",
+   "drawable": true,
+   "train_layout_freq": 48
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_01f9e6b3_17446927_u1",
+   "drawable": true,
+   "train_layout_freq": 92
+  },
+  {
+   "sim": 0.9055,
+   "train_id": "APT_FP_00788771_17447720_u0",
+   "drawable": false,
+   "train_layout_freq": 264
+  },
+  {
+   "sim": 0.9478,
+   "train_id": "APT_FP_00de3ab9_17446927_u3",
+   "drawable": true,
+   "train_layout_freq": 55
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_3ad2392a_17434935_u2",
+   "drawable": true,
+   "train_layout_freq": 27
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_04fec342_17446927_u1",
+   "drawable": false,
+   "train_layout_freq": 46
+  },
+  {
+   "sim": 0.9884,
+   "train_id": "APT_FP_01a96ccb_17441513_u4",
+   "drawable": true,
+   "train_layout_freq": 154
+  },
+  {
+   "sim": 0.4289,
+   "train_id": "APT_FP_73eb7a93_17447720_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.3,
+   "train_id": "APT_FP_e7bd95e4_17441963_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_7752ceac_17446941_u0",
+   "drawable": false,
+   "train_layout_freq": 2
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_8721deb3_17434935_u0",
+   "drawable": true,
+   "train_layout_freq": 1
+  },
+  {
+   "sim": 0.9545,
+   "train_id": "APT_FP_012c1aef_17446927_u2",
+   "drawable": true,
+   "train_layout_freq": 25
+  },
+  {
+   "sim": 0.6576,
+   "train_id": "APT_FP_1caefcd7_17441513_u3",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.2964,
+   "train_id": "APT_FP_716ebb52_17447720_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.3295,
+   "train_id": "APT_FP_f6a1b046_17441977_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.9352,
+   "train_id": "APT_FP_1389a123_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_046f2de6_17446941_u0",
+   "drawable": true,
+   "train_layout_freq": 69
+  },
+  {
+   "sim": 0.9575,
+   "train_id": "APT_FP_012576de_17446927_u1",
+   "drawable": false,
+   "train_layout_freq": 70
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0c221040_17434935_u2",
+   "drawable": true,
+   "train_layout_freq": 35
+  },
+  {
+   "sim": 0.3065,
+   "train_id": "APT_FP_f6a1b046_17441977_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.64,
+   "train_id": "APT_FP_fddb0753_17434935_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_007d138d_17447720_u2",
+   "drawable": true,
+   "train_layout_freq": 212
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_012531f9_17446927_u1",
+   "drawable": true,
+   "train_layout_freq": 49
+  },
+  {
+   "sim": 0.9782,
+   "train_id": "APT_FP_01a96ccb_17441513_u4",
+   "drawable": false,
+   "train_layout_freq": 154
+  },
+  {
+   "sim": 0.9805,
+   "train_id": "APT_FP_ecff1e3d_17438457_u0",
+   "drawable": true,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_01b28c8c_17434935_u0",
+   "drawable": true,
+   "train_layout_freq": 13
+  },
+  {
+   "sim": 0.8868,
+   "train_id": "APT_FP_007d138d_17447720_u2",
+   "drawable": false,
+   "train_layout_freq": 212
+  },
+  {
+   "sim": 0.9376,
+   "train_id": "APT_FP_3412f9c1_17434935_u1",
+   "drawable": false,
+   "train_layout_freq": 17
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_1b7f66c3_17434935_u0",
+   "drawable": true,
+   "train_layout_freq": 1
+  },
+  {
+   "sim": 0.9809,
+   "train_id": "APT_FP_09ad2910_17446941_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.9155,
+   "train_id": "APT_FP_033c6ac0_17446927_u2",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_01f9e6b3_17446927_u1",
+   "drawable": true,
+   "train_layout_freq": 92
+  },
+  {
+   "sim": 0.9494,
+   "train_id": "APT_FP_007d138d_17447720_u2",
+   "drawable": false,
+   "train_layout_freq": 212
+  },
+  {
+   "sim": 0.9627,
+   "train_id": "APT_FP_3ad90e83_17447720_u3",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_012f881c_17446927_u2",
+   "drawable": true,
+   "train_layout_freq": 49
+  },
+  {
+   "sim": 0.851,
+   "train_id": "APT_FP_c3d2dff8_17447720_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_5dd32718_17434935_u0",
+   "drawable": true,
+   "train_layout_freq": 1
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_00054188_17446927_u3",
+   "drawable": true,
+   "train_layout_freq": 66
+  },
+  {
+   "sim": 0.8127,
+   "train_id": "APT_FP_9b766121_17434935_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.1866,
+   "train_id": "APT_FP_600520e7_17434935_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.289,
+   "train_id": "APT_FP_05756afe_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.3445,
+   "train_id": "APT_FP_a49b1501_17447720_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_01d13a94_17446927_u2",
+   "drawable": true,
+   "train_layout_freq": 50
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_01a96ccb_17441513_u3",
+   "drawable": true,
+   "train_layout_freq": 118
+  },
+  {
+   "sim": 0.7689,
+   "train_id": "APT_FP_69a8f37c_17434949_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.2891,
+   "train_id": "APT_FP_761935a1_17438443_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_105d0292_17441513_u3",
+   "drawable": true,
+   "train_layout_freq": 52
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_7e6f8df1_17434935_u0",
+   "drawable": true,
+   "train_layout_freq": 3
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_3d6f5037_17447720_u1",
+   "drawable": true,
+   "train_layout_freq": 5
+  },
+  {
+   "sim": 0.8675,
+   "train_id": "APT_FP_04736fad_17447720_u1",
+   "drawable": false,
+   "train_layout_freq": 42
+  },
+  {
+   "sim": 0.9924,
+   "train_id": "APT_FP_06ebe408_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": 78
+  },
+  {
+   "sim": 0.2612,
+   "train_id": "APT_FP_f6a1b046_17441977_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_03ab01f8_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": 63
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0601de6b_17446927_u0",
+   "drawable": true,
+   "train_layout_freq": 19
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_071c63b6_17447720_u0",
+   "drawable": true,
+   "train_layout_freq": 25
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_038c79ef_17447720_u0",
+   "drawable": true,
+   "train_layout_freq": 23
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_00de3ab9_17446927_u3",
+   "drawable": true,
+   "train_layout_freq": 55
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_c42791dc_17441977_u0",
+   "drawable": true,
+   "train_layout_freq": 1
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_01a96ccb_17441513_u3",
+   "drawable": true,
+   "train_layout_freq": 118
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0d2b98de_17446941_u0",
+   "drawable": true,
+   "train_layout_freq": 14
+  },
+  {
+   "sim": 0.9482,
+   "train_id": "APT_FP_04ac2707_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_1151eb9c_17446941_u3",
+   "drawable": true,
+   "train_layout_freq": 62
+  },
+  {
+   "sim": 0.9751,
+   "train_id": "APT_FP_1ee557b4_17447720_u1",
+   "drawable": false,
+   "train_layout_freq": 9
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0f759423_17446927_u2",
+   "drawable": true,
+   "train_layout_freq": 95
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_00788771_17447720_u0",
+   "drawable": true,
+   "train_layout_freq": 264
+  },
+  {
+   "sim": 0.9667,
+   "train_id": "APT_FP_06ebe408_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": 78
+  },
+  {
+   "sim": 0.9078,
+   "train_id": "APT_FP_033bb336_17447720_u1",
+   "drawable": true,
+   "train_layout_freq": 29
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0163de0a_17446927_u0",
+   "drawable": true,
+   "train_layout_freq": 46
+  },
+  {
+   "sim": 0.2969,
+   "train_id": "APT_FP_e7bd95e4_17441963_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_4e2c5257_17447720_u0",
+   "drawable": true,
+   "train_layout_freq": 5
+  },
+  {
+   "sim": 0.2679,
+   "train_id": "APT_FP_5390ebd6_17441963_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_012531f9_17446927_u1",
+   "drawable": true,
+   "train_layout_freq": 49
+  },
+  {
+   "sim": 0.9585,
+   "train_id": "APT_FP_012576de_17446927_u1",
+   "drawable": false,
+   "train_layout_freq": 70
+  },
+  {
+   "sim": 0.3631,
+   "train_id": "APT_FP_1f8241d3_17447720_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_1ee557b4_17447720_u1",
+   "drawable": true,
+   "train_layout_freq": 9
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_012576de_17446927_u2",
+   "drawable": false,
+   "train_layout_freq": 17
+  },
+  {
+   "sim": 0.3041,
+   "train_id": "APT_FP_2cd515c9_17438443_u1",
+   "drawable": false,
+   "train_layout_freq": 7
+  },
+  {
+   "sim": 0.9152,
+   "train_id": "APT_FP_012f881c_17446927_u2",
+   "drawable": false,
+   "train_layout_freq": 49
+  },
+  {
+   "sim": 0.713,
+   "train_id": "APT_FP_3966d98c_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.897,
+   "train_id": "APT_FP_012576de_17446927_u2",
+   "drawable": false,
+   "train_layout_freq": 17
+  },
+  {
+   "sim": 0.9469,
+   "train_id": "APT_FP_01a96ccb_17441513_u3",
+   "drawable": true,
+   "train_layout_freq": 118
+  },
+  {
+   "sim": 0.5823,
+   "train_id": "APT_FP_007d138d_17447720_u2",
+   "drawable": false,
+   "train_layout_freq": 212
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_085fc3a2_17446927_u2",
+   "drawable": true,
+   "train_layout_freq": 30
+  },
+  {
+   "sim": 0.9505,
+   "train_id": "APT_FP_1f23a0b7_17446927_u3",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.9475,
+   "train_id": "APT_FP_00b9bbcd_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": 95
+  },
+  {
+   "sim": 0.2451,
+   "train_id": "APT_FP_5daae86d_17434935_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.8627,
+   "train_id": "APT_FP_081b8748_17447720_u3",
+   "drawable": false,
+   "train_layout_freq": 17
+  },
+  {
+   "sim": 0.5441,
+   "train_id": "APT_FP_a265902b_17438514_u1",
+   "drawable": false,
+   "train_layout_freq": 1
+  },
+  {
+   "sim": 0.8585,
+   "train_id": "APT_FP_1dc3d49f_17447720_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_06a98b85_17446941_u3",
+   "drawable": false,
+   "train_layout_freq": 11
+  },
+  {
+   "sim": 0.6268,
+   "train_id": "APT_FP_012531f9_17446927_u2",
+   "drawable": false,
+   "train_layout_freq": 22
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_007d138d_17447720_u2",
+   "drawable": true,
+   "train_layout_freq": 212
+  },
+  {
+   "sim": 0.8792,
+   "train_id": "APT_FP_01f9e6b3_17446927_u1",
+   "drawable": false,
+   "train_layout_freq": 92
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_29198685_17434949_u1",
+   "drawable": true,
+   "train_layout_freq": 12
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_00b9bbcd_17446927_u3",
+   "drawable": true,
+   "train_layout_freq": 19
+  },
+  {
+   "sim": 0.9385,
+   "train_id": "APT_FP_313d98d1_17446941_u3",
+   "drawable": true,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_06a98b85_17446941_u3",
+   "drawable": false,
+   "train_layout_freq": 11
+  },
+  {
+   "sim": 0.9604,
+   "train_id": "APT_FP_097be881_17434949_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_09ad2910_17446941_u2",
+   "drawable": true,
+   "train_layout_freq": 30
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_10130177_17447720_u3",
+   "drawable": true,
+   "train_layout_freq": 5
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_06a98b85_17446941_u1",
+   "drawable": true,
+   "train_layout_freq": 21
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_00788771_17447720_u0",
+   "drawable": true,
+   "train_layout_freq": 264
+  },
+  {
+   "sim": 0.5895,
+   "train_id": "APT_FP_c1238f8c_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_98c8492b_17446927_u0",
+   "drawable": true,
+   "train_layout_freq": 3
+  },
+  {
+   "sim": 0.995,
+   "train_id": "APT_FP_878eabfd_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": 2
+  },
+  {
+   "sim": 0.351,
+   "train_id": "APT_FP_839215a4_17434949_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.9191,
+   "train_id": "APT_FP_ef6cc6ff_17441977_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.2565,
+   "train_id": "APT_FP_29797a96_17434935_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.6603,
+   "train_id": "APT_FP_457b6133_17438457_u0",
+   "drawable": true,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.9777,
+   "train_id": "APT_FP_2d2d438a_17447720_u3",
+   "drawable": true,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_007d138d_17447720_u2",
+   "drawable": true,
+   "train_layout_freq": 212
+  },
+  {
+   "sim": 0.3991,
+   "train_id": "APT_FP_3b0f1e46_17447720_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0009c798_17446941_u3",
+   "drawable": false,
+   "train_layout_freq": 42
+  },
+  {
+   "sim": 0.956,
+   "train_id": "APT_FP_0d2b98de_17446941_u3",
+   "drawable": false,
+   "train_layout_freq": 8
+  },
+  {
+   "sim": 0.9568,
+   "train_id": "APT_FP_06ebe408_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": 78
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_012bfa43_17434949_u2",
+   "drawable": true,
+   "train_layout_freq": 11
+  },
+  {
+   "sim": 0.2925,
+   "train_id": "APT_FP_e7bd95e4_17441963_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0384590b_17446927_u3",
+   "drawable": true,
+   "train_layout_freq": 64
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_050c4aa1_17447720_u2",
+   "drawable": true,
+   "train_layout_freq": 30
+  },
+  {
+   "sim": 0.8543,
+   "train_id": "APT_FP_00b9bbcd_17446927_u3",
+   "drawable": false,
+   "train_layout_freq": 19
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_01a96ccb_17441513_u3",
+   "drawable": true,
+   "train_layout_freq": 118
+  },
+  {
+   "sim": 0.4312,
+   "train_id": "APT_FP_06c966ea_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": 42
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_007d138d_17447720_u2",
+   "drawable": true,
+   "train_layout_freq": 212
+  },
+  {
+   "sim": 0.6809,
+   "train_id": "APT_FP_07ae73d1_17441513_u2",
+   "drawable": false,
+   "train_layout_freq": 59
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_05ac585f_17446941_u2",
+   "drawable": true,
+   "train_layout_freq": 50
+  },
+  {
+   "sim": 0.9138,
+   "train_id": "APT_FP_1f23a0b7_17446927_u1",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_096e4bdc_17446941_u0",
+   "drawable": true,
+   "train_layout_freq": 4
+  },
+  {
+   "sim": 0.9595,
+   "train_id": "APT_FP_00054188_17446927_u2",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.9594,
+   "train_id": "APT_FP_0bce49ee_17434935_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.6176,
+   "train_id": "APT_FP_0e796dd9_17447720_u3",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.5044,
+   "train_id": "APT_FP_038c79ef_17447720_u0",
+   "drawable": false,
+   "train_layout_freq": 23
+  },
+  {
+   "sim": 0.2671,
+   "train_id": "APT_FP_5c5e2d4b_17441963_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.8236,
+   "train_id": "APT_FP_b855519e_17438457_u1",
+   "drawable": true,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_92c74866_17447720_u0",
+   "drawable": true,
+   "train_layout_freq": 1
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_1c3d32c9_17446941_u0",
+   "drawable": true,
+   "train_layout_freq": 6
+  },
+  {
+   "sim": 0.9505,
+   "train_id": "APT_FP_6b966c8b_17446927_u1",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.9521,
+   "train_id": "APT_FP_91838133_17447720_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_09c4f106_17446941_u2",
+   "drawable": true,
+   "train_layout_freq": 69
+  },
+  {
+   "sim": 0.9601,
+   "train_id": "APT_FP_0163de0a_17446927_u0",
+   "drawable": true,
+   "train_layout_freq": 46
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_00b9bbcd_17446927_u2",
+   "drawable": true,
+   "train_layout_freq": 97
+  },
+  {
+   "sim": 0.8332,
+   "train_id": "APT_FP_bb3926e5_17434949_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_012576de_17446927_u2",
+   "drawable": false,
+   "train_layout_freq": 17
+  },
+  {
+   "sim": 0.969,
+   "train_id": "APT_FP_3dc91cca_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.3049,
+   "train_id": "APT_FP_c0d842ac_17441977_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0e432f97_17446941_u0",
+   "drawable": true,
+   "train_layout_freq": 23
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_1169e7c5_17447720_u3",
+   "drawable": true,
+   "train_layout_freq": 9
+  },
+  {
+   "sim": 0.9919,
+   "train_id": "APT_FP_00788771_17447720_u0",
+   "drawable": true,
+   "train_layout_freq": 264
+  },
+  {
+   "sim": 0.5505,
+   "train_id": "APT_FP_14a125b9_17446927_u1",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_06ebe408_17446927_u0",
+   "drawable": true,
+   "train_layout_freq": 78
+  },
+  {
+   "sim": 0.8925,
+   "train_id": "APT_FP_081ce715_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_01a96ccb_17441513_u3",
+   "drawable": true,
+   "train_layout_freq": 118
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_085fc3a2_17446927_u2",
+   "drawable": true,
+   "train_layout_freq": 30
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_00054188_17446927_u3",
+   "drawable": true,
+   "train_layout_freq": 66
+  },
+  {
+   "sim": 0.3615,
+   "train_id": "APT_FP_5668447c_17446941_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_030167bb_17446941_u2",
+   "drawable": true,
+   "train_layout_freq": 3
+  },
+  {
+   "sim": 0.7719,
+   "train_id": "APT_FP_012576de_17446927_u1",
+   "drawable": false,
+   "train_layout_freq": 70
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_033bb336_17447720_u1",
+   "drawable": true,
+   "train_layout_freq": 29
+  },
+  {
+   "sim": 0.9782,
+   "train_id": "APT_FP_2c3a657c_17447720_u1",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_abff3330_17446927_u0",
+   "drawable": true,
+   "train_layout_freq": 1
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_00788771_17447720_u1",
+   "drawable": true,
+   "train_layout_freq": 75
+  },
+  {
+   "sim": 0.9185,
+   "train_id": "APT_FP_00054188_17446927_u3",
+   "drawable": false,
+   "train_layout_freq": 66
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_883b8254_17447720_u0",
+   "drawable": true,
+   "train_layout_freq": 1
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_1151eb9c_17446941_u3",
+   "drawable": true,
+   "train_layout_freq": 62
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0879bbcc_17447720_u3",
+   "drawable": true,
+   "train_layout_freq": 19
+  },
+  {
+   "sim": 0.9757,
+   "train_id": "APT_FP_0163de0a_17446927_u0",
+   "drawable": true,
+   "train_layout_freq": 46
+  },
+  {
+   "sim": 0.9167,
+   "train_id": "APT_FP_0e55ca0f_17446941_u0",
+   "drawable": false,
+   "train_layout_freq": 33
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_085fc3a2_17446927_u2",
+   "drawable": true,
+   "train_layout_freq": 30
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_01f9e6b3_17446927_u1",
+   "drawable": true,
+   "train_layout_freq": 92
+  },
+  {
+   "sim": 0.9496,
+   "train_id": "APT_FP_01b28c8c_17434935_u0",
+   "drawable": false,
+   "train_layout_freq": 13
+  },
+  {
+   "sim": 0.625,
+   "train_id": "APT_FP_2dfa50f1_17447720_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_1401972b_17446927_u1",
+   "drawable": true,
+   "train_layout_freq": 12
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_00788771_17447720_u0",
+   "drawable": true,
+   "train_layout_freq": 264
+  },
+  {
+   "sim": 0.894,
+   "train_id": "APT_FP_01f9e6b3_17446927_u1",
+   "drawable": false,
+   "train_layout_freq": 92
+  },
+  {
+   "sim": 0.9478,
+   "train_id": "APT_FP_00b9bbcd_17446927_u0",
+   "drawable": true,
+   "train_layout_freq": 95
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0f0c2764_17447720_u1",
+   "drawable": true,
+   "train_layout_freq": 3
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_01d13a94_17446927_u3",
+   "drawable": true,
+   "train_layout_freq": 98
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_16f24053_17446927_u2",
+   "drawable": false,
+   "train_layout_freq": 25
+  },
+  {
+   "sim": 0.4671,
+   "train_id": "APT_FP_00c24129_17446927_u2",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.9601,
+   "train_id": "APT_FP_1389a123_17446927_u0",
+   "drawable": true,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0384590b_17446927_u1",
+   "drawable": true,
+   "train_layout_freq": 10
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_01d13a94_17446927_u3",
+   "drawable": true,
+   "train_layout_freq": 98
+  },
+  {
+   "sim": 0.2991,
+   "train_id": "APT_FP_2d877784_17434935_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.5573,
+   "train_id": "APT_FP_0384590b_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0eaec309_17446927_u3",
+   "drawable": true,
+   "train_layout_freq": 16
+  },
+  {
+   "sim": 0.3128,
+   "train_id": "APT_FP_ac49448f_17434935_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.5999,
+   "train_id": "APT_FP_08fd781e_17434935_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.4811,
+   "train_id": "APT_FP_00b9bbcd_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": 95
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0bafd029_17446941_u1",
+   "drawable": true,
+   "train_layout_freq": 10
+  },
+  {
+   "sim": 0.9802,
+   "train_id": "APT_FP_012576de_17446927_u1",
+   "drawable": true,
+   "train_layout_freq": 70
+  },
+  {
+   "sim": 0.2483,
+   "train_id": "APT_FP_a5358ff4_17439236_u1",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_117cda85_17446927_u1",
+   "drawable": true,
+   "train_layout_freq": 23
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_00b9bbcd_17446927_u2",
+   "drawable": true,
+   "train_layout_freq": 97
+  },
+  {
+   "sim": 0.5199,
+   "train_id": "APT_FP_0e432f97_17446941_u0",
+   "drawable": false,
+   "train_layout_freq": 23
+  },
+  {
+   "sim": 0.9104,
+   "train_id": "APT_FP_9d777f52_17447720_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.9423,
+   "train_id": "APT_FP_04736fad_17447720_u1",
+   "drawable": true,
+   "train_layout_freq": 42
+  },
+  {
+   "sim": 0.3432,
+   "train_id": "APT_FP_33cd30cf_17439236_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_03ab01f8_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": 63
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_012576de_17446927_u2",
+   "drawable": false,
+   "train_layout_freq": 17
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_012576de_17446927_u2",
+   "drawable": false,
+   "train_layout_freq": 17
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_007d138d_17447720_u2",
+   "drawable": true,
+   "train_layout_freq": 212
+  },
+  {
+   "sim": 0.9692,
+   "train_id": "APT_FP_081b8748_17447720_u3",
+   "drawable": true,
+   "train_layout_freq": 17
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_05562322_17447720_u3",
+   "drawable": true,
+   "train_layout_freq": 22
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_071c63b6_17447720_u0",
+   "drawable": true,
+   "train_layout_freq": 25
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_06c966ea_17446927_u0",
+   "drawable": true,
+   "train_layout_freq": 42
+  },
+  {
+   "sim": 0.2948,
+   "train_id": "APT_FP_a4b77a8d_17434935_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_045c99b7_17447720_u3",
+   "drawable": true,
+   "train_layout_freq": 22
+  },
+  {
+   "sim": 0.956,
+   "train_id": "APT_FP_2037aa78_17447720_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0490047c_17446927_u2",
+   "drawable": true,
+   "train_layout_freq": 48
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_01b28c8c_17434935_u0",
+   "drawable": true,
+   "train_layout_freq": 13
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_00788771_17447720_u0",
+   "drawable": true,
+   "train_layout_freq": 264
+  },
+  {
+   "sim": 0.8819,
+   "train_id": "APT_FP_2c3a657c_17447720_u1",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.8897,
+   "train_id": "APT_FP_01a96ccb_17441513_u3",
+   "drawable": false,
+   "train_layout_freq": 118
+  },
+  {
+   "sim": 0.2989,
+   "train_id": "APT_FP_723aeeee_17438457_u1",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.993,
+   "train_id": "APT_FP_3dd63275_17447720_u1",
+   "drawable": false,
+   "train_layout_freq": 3
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_007d138d_17447720_u2",
+   "drawable": true,
+   "train_layout_freq": 212
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_01a96ccb_17441513_u4",
+   "drawable": true,
+   "train_layout_freq": 154
+  },
+  {
+   "sim": 0.982,
+   "train_id": "APT_FP_01d13a94_17446927_u3",
+   "drawable": false,
+   "train_layout_freq": 98
+  },
+  {
+   "sim": 0.283,
+   "train_id": "APT_FP_70b48269_17434935_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.8889,
+   "train_id": "APT_FP_033bb336_17447720_u1",
+   "drawable": false,
+   "train_layout_freq": 29
+  },
+  {
+   "sim": 0.4039,
+   "train_id": "APT_FP_ae4bf2a2_17434935_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_033bb336_17447720_u1",
+   "drawable": true,
+   "train_layout_freq": 29
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_00788771_17447720_u0",
+   "drawable": true,
+   "train_layout_freq": 264
+  },
+  {
+   "sim": 0.3102,
+   "train_id": "APT_FP_5daae86d_17434935_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0b8563c2_17447720_u1",
+   "drawable": true,
+   "train_layout_freq": 9
+  },
+  {
+   "sim": 0.7083,
+   "train_id": "APT_FP_0e432f97_17446941_u0",
+   "drawable": false,
+   "train_layout_freq": 23
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_03ab01f8_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": 63
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_046f2de6_17446941_u1",
+   "drawable": true,
+   "train_layout_freq": 16
+  },
+  {
+   "sim": 0.9375,
+   "train_id": "APT_FP_007103bf_17434935_u1",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_01a96ccb_17441513_u3",
+   "drawable": true,
+   "train_layout_freq": 118
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0eaec309_17446927_u3",
+   "drawable": true,
+   "train_layout_freq": 16
+  },
+  {
+   "sim": 0.9718,
+   "train_id": "APT_FP_033c6ac0_17446927_u2",
+   "drawable": true,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_30e1bb62_17434935_u0",
+   "drawable": true,
+   "train_layout_freq": 1
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_00de3ab9_17446927_u3",
+   "drawable": true,
+   "train_layout_freq": 55
+  },
+  {
+   "sim": 0.8178,
+   "train_id": "APT_FP_0384f103_17434935_u3",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.2888,
+   "train_id": "APT_FP_007103bf_17434935_u1",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.9571,
+   "train_id": "APT_FP_7c4359c1_17447720_u1",
+   "drawable": true,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.756,
+   "train_id": "APT_FP_012576de_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": 37
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_027504c1_17446927_u2",
+   "drawable": true,
+   "train_layout_freq": 41
+  },
+  {
+   "sim": 0.9254,
+   "train_id": "APT_FP_00054188_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": 50
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_007d138d_17447720_u2",
+   "drawable": true,
+   "train_layout_freq": 212
+  },
+  {
+   "sim": 0.9269,
+   "train_id": "APT_FP_16e6dbd1_17438443_u1",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0e55ca0f_17446941_u0",
+   "drawable": false,
+   "train_layout_freq": 33
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_05ac585f_17446941_u0",
+   "drawable": true,
+   "train_layout_freq": 26
+  },
+  {
+   "sim": 0.9765,
+   "train_id": "APT_FP_1d653b35_17447720_u2",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.2602,
+   "train_id": "APT_FP_d0b7c8cd_17447720_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_07ae73d1_17441513_u2",
+   "drawable": true,
+   "train_layout_freq": 59
+  },
+  {
+   "sim": 0.9125,
+   "train_id": "APT_FP_c50ce26a_17434935_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0ca1d7ff_17447720_u1",
+   "drawable": true,
+   "train_layout_freq": 10
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_09ad2910_17446941_u2",
+   "drawable": true,
+   "train_layout_freq": 30
+  },
+  {
+   "sim": 0.9803,
+   "train_id": "APT_FP_aa4cea16_17441963_u0",
+   "drawable": true,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0726752a_17447720_u2",
+   "drawable": true,
+   "train_layout_freq": 23
+  },
+  {
+   "sim": 0.8035,
+   "train_id": "APT_FP_ed8e75f3_17446927_u1",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.9551,
+   "train_id": "APT_FP_0eaec309_17446927_u3",
+   "drawable": true,
+   "train_layout_freq": 16
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_00b9bbcd_17446927_u2",
+   "drawable": true,
+   "train_layout_freq": 97
+  },
+  {
+   "sim": 0.8328,
+   "train_id": "APT_FP_27729f13_17441963_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.8133,
+   "train_id": "APT_FP_087dd972_17456206_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.8688,
+   "train_id": "APT_FP_105d0292_17441513_u3",
+   "drawable": false,
+   "train_layout_freq": 52
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_007d138d_17447720_u2",
+   "drawable": true,
+   "train_layout_freq": 212
+  },
+  {
+   "sim": 0.9385,
+   "train_id": "APT_FP_313d98d1_17446941_u3",
+   "drawable": true,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_01a96ccb_17441513_u3",
+   "drawable": true,
+   "train_layout_freq": 118
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_00b9bbcd_17446927_u0",
+   "drawable": true,
+   "train_layout_freq": 95
+  },
+  {
+   "sim": 0.7662,
+   "train_id": "APT_FP_1a8eb223_17447720_u1",
+   "drawable": true,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.9704,
+   "train_id": "APT_FP_085fc3a2_17446927_u2",
+   "drawable": true,
+   "train_layout_freq": 30
+  },
+  {
+   "sim": 0.276,
+   "train_id": "APT_FP_17c11f89_17447720_u1",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_06bc788a_17447720_u2",
+   "drawable": true,
+   "train_layout_freq": 37
+  },
+  {
+   "sim": 0.9173,
+   "train_id": "APT_FP_49fd0e0e_17446927_u1",
+   "drawable": true,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.8436,
+   "train_id": "APT_FP_05ac585f_17446941_u0",
+   "drawable": false,
+   "train_layout_freq": 26
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_00b9bbcd_17446927_u0",
+   "drawable": true,
+   "train_layout_freq": 95
+  },
+  {
+   "sim": 0.4012,
+   "train_id": "APT_FP_00788771_17447720_u0",
+   "drawable": false,
+   "train_layout_freq": 264
+  },
+  {
+   "sim": 0.8833,
+   "train_id": "APT_FP_88f39bb5_17446927_u0",
+   "drawable": true,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_04fec342_17446927_u1",
+   "drawable": false,
+   "train_layout_freq": 46
+  },
+  {
+   "sim": 0.9586,
+   "train_id": "APT_FP_01f9e6b3_17446927_u1",
+   "drawable": true,
+   "train_layout_freq": 92
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_96258b5c_17446941_u0",
+   "drawable": true,
+   "train_layout_freq": 1
+  },
+  {
+   "sim": 0.2325,
+   "train_id": "APT_FP_00c4d4e0_17446941_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0009c798_17446941_u3",
+   "drawable": false,
+   "train_layout_freq": 42
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_006482cd_17447720_u2",
+   "drawable": false,
+   "train_layout_freq": 65
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_007d138d_17447720_u2",
+   "drawable": true,
+   "train_layout_freq": 212
+  },
+  {
+   "sim": 0.9678,
+   "train_id": "APT_FP_1151eb9c_17446941_u3",
+   "drawable": true,
+   "train_layout_freq": 62
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_00b9bbcd_17446927_u0",
+   "drawable": true,
+   "train_layout_freq": 95
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0163de0a_17446927_u1",
+   "drawable": true,
+   "train_layout_freq": 56
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_007d138d_17447720_u2",
+   "drawable": true,
+   "train_layout_freq": 212
+  },
+  {
+   "sim": 0.2879,
+   "train_id": "APT_FP_9d6122b2_17441963_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.9934,
+   "train_id": "APT_FP_19f14ddf_17447720_u3",
+   "drawable": false,
+   "train_layout_freq": 44
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_033f38c6_17438457_u1",
+   "drawable": true,
+   "train_layout_freq": 14
+  },
+  {
+   "sim": 0.9663,
+   "train_id": "APT_FP_071c63b6_17447720_u0",
+   "drawable": false,
+   "train_layout_freq": 25
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_494403a0_17446941_u0",
+   "drawable": true,
+   "train_layout_freq": 5
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_00788771_17447720_u0",
+   "drawable": true,
+   "train_layout_freq": 264
+  },
+  {
+   "sim": 0.9741,
+   "train_id": "APT_FP_071c63b6_17447720_u0",
+   "drawable": true,
+   "train_layout_freq": 25
+  },
+  {
+   "sim": 0.6481,
+   "train_id": "APT_FP_021d666b_17446927_u2",
+   "drawable": false,
+   "train_layout_freq": 45
+  },
+  {
+   "sim": 0.9877,
+   "train_id": "APT_FP_4ca13935_17446941_u0",
+   "drawable": true,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_00de3ab9_17446927_u3",
+   "drawable": true,
+   "train_layout_freq": 55
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_007d138d_17447720_u2",
+   "drawable": true,
+   "train_layout_freq": 212
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_8ca9c7d4_17438528_u0",
+   "drawable": true,
+   "train_layout_freq": 2
+  },
+  {
+   "sim": 0.9158,
+   "train_id": "APT_FP_007d138d_17447720_u2",
+   "drawable": false,
+   "train_layout_freq": 212
+  },
+  {
+   "sim": 0.8579,
+   "train_id": "APT_FP_9ebec35f_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.8034,
+   "train_id": "APT_FP_5e23d97c_17438514_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.9427,
+   "train_id": "APT_FP_01a96ccb_17441513_u4",
+   "drawable": true,
+   "train_layout_freq": 154
+  },
+  {
+   "sim": 0.2757,
+   "train_id": "APT_FP_a47e224d_17446941_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.998,
+   "train_id": "APT_FP_08f6446b_17446941_u1",
+   "drawable": false,
+   "train_layout_freq": 15
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0163de0a_17446927_u1",
+   "drawable": true,
+   "train_layout_freq": 56
+  },
+  {
+   "sim": 0.8887,
+   "train_id": "APT_FP_1dc3d49f_17447720_u3",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0163de0a_17446927_u1",
+   "drawable": true,
+   "train_layout_freq": 56
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_04fec342_17446927_u1",
+   "drawable": false,
+   "train_layout_freq": 46
+  },
+  {
+   "sim": 0.2991,
+   "train_id": "APT_FP_c92c6de0_17441963_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0eaec309_17446927_u0",
+   "drawable": true,
+   "train_layout_freq": 15
+  },
+  {
+   "sim": 0.384,
+   "train_id": "APT_FP_ca2bc161_17441977_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_03ab01f8_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": 63
+  },
+  {
+   "sim": 0.8841,
+   "train_id": "APT_FP_07dd2fd1_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0048c90e_17446941_u3",
+   "drawable": true,
+   "train_layout_freq": 14
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_01c11ee5_17446927_u1",
+   "drawable": false,
+   "train_layout_freq": 24
+  },
+  {
+   "sim": 0.2957,
+   "train_id": "APT_FP_1a047f83_17438443_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.4825,
+   "train_id": "APT_FP_2e5949fc_17447720_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.545,
+   "train_id": "APT_FP_07507e92_17447720_u1",
+   "drawable": false,
+   "train_layout_freq": 5
+  },
+  {
+   "sim": 0.9468,
+   "train_id": "APT_FP_01a96ccb_17441513_u4",
+   "drawable": true,
+   "train_layout_freq": 154
+  },
+  {
+   "sim": 0.8086,
+   "train_id": "APT_FP_24223f6b_17446927_u1",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0009c798_17446941_u3",
+   "drawable": false,
+   "train_layout_freq": 42
+  },
+  {
+   "sim": 0.2583,
+   "train_id": "APT_FP_82c42c39_17441963_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0c221040_17434935_u0",
+   "drawable": true,
+   "train_layout_freq": 27
+  },
+  {
+   "sim": 0.2547,
+   "train_id": "APT_FP_173b5fd1_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_246d1e49_17447720_u1",
+   "drawable": true,
+   "train_layout_freq": 2
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_01a96ccb_17441513_u4",
+   "drawable": true,
+   "train_layout_freq": 154
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_05ac585f_17446941_u2",
+   "drawable": true,
+   "train_layout_freq": 50
+  },
+  {
+   "sim": 0.8116,
+   "train_id": "APT_FP_77a8796a_17434935_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.8557,
+   "train_id": "APT_FP_012f881c_17446927_u1",
+   "drawable": true,
+   "train_layout_freq": 84
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_4c375828_17446941_u0",
+   "drawable": true,
+   "train_layout_freq": 10
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_012576de_17446927_u0",
+   "drawable": true,
+   "train_layout_freq": 37
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0726752a_17447720_u2",
+   "drawable": true,
+   "train_layout_freq": 23
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0a079b7a_17446927_u3",
+   "drawable": true,
+   "train_layout_freq": 15
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0384590b_17446927_u3",
+   "drawable": true,
+   "train_layout_freq": 64
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_021d666b_17446927_u2",
+   "drawable": false,
+   "train_layout_freq": 45
+  },
+  {
+   "sim": 0.3434,
+   "train_id": "APT_FP_f8c1efca_17434949_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_085fc3a2_17446927_u2",
+   "drawable": true,
+   "train_layout_freq": 30
+  },
+  {
+   "sim": 0.8421,
+   "train_id": "APT_FP_01c11ee5_17446927_u3",
+   "drawable": false,
+   "train_layout_freq": 20
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_3e942849_17438443_u1",
+   "drawable": false,
+   "train_layout_freq": 4
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_105d0292_17441513_u3",
+   "drawable": true,
+   "train_layout_freq": 52
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_00b9bbcd_17446927_u0",
+   "drawable": true,
+   "train_layout_freq": 95
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_012f881c_17446927_u2",
+   "drawable": true,
+   "train_layout_freq": 49
+  },
+  {
+   "sim": 0.9976,
+   "train_id": "APT_FP_0c221040_17434935_u2",
+   "drawable": false,
+   "train_layout_freq": 35
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_105d0292_17441513_u3",
+   "drawable": true,
+   "train_layout_freq": 52
+  },
+  {
+   "sim": 0.6593,
+   "train_id": "APT_FP_1401972b_17446927_u1",
+   "drawable": false,
+   "train_layout_freq": 12
+  },
+  {
+   "sim": 0.9879,
+   "train_id": "APT_FP_012576de_17446927_u1",
+   "drawable": false,
+   "train_layout_freq": 70
+  },
+  {
+   "sim": 0.9473,
+   "train_id": "APT_FP_4d400720_17446927_u1",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.7886,
+   "train_id": "APT_FP_012576de_17446927_u1",
+   "drawable": false,
+   "train_layout_freq": 70
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_03ab01f8_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": 63
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_038c79ef_17447720_u2",
+   "drawable": true,
+   "train_layout_freq": 12
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_00788771_17447720_u0",
+   "drawable": true,
+   "train_layout_freq": 264
+  },
+  {
+   "sim": 0.4781,
+   "train_id": "APT_FP_cd2ffae9_17446941_u1",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_01a96ccb_17441513_u3",
+   "drawable": true,
+   "train_layout_freq": 118
+  },
+  {
+   "sim": 0.874,
+   "train_id": "APT_FP_00788771_17447720_u0",
+   "drawable": false,
+   "train_layout_freq": 264
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_1151eb9c_17446941_u0",
+   "drawable": true,
+   "train_layout_freq": 10
+  },
+  {
+   "sim": 0.9564,
+   "train_id": "APT_FP_00054188_17446927_u3",
+   "drawable": true,
+   "train_layout_freq": 66
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_04736fad_17447720_u3",
+   "drawable": true,
+   "train_layout_freq": 14
+  },
+  {
+   "sim": 0.2591,
+   "train_id": "APT_FP_d0b7c8cd_17447720_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.831,
+   "train_id": "APT_FP_00788771_17447720_u0",
+   "drawable": false,
+   "train_layout_freq": 264
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_04fec342_17446927_u1",
+   "drawable": false,
+   "train_layout_freq": 46
+  },
+  {
+   "sim": 0.2534,
+   "train_id": "APT_FP_84d33090_17441963_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_027504c1_17446927_u2",
+   "drawable": true,
+   "train_layout_freq": 41
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_012576de_17446927_u2",
+   "drawable": false,
+   "train_layout_freq": 17
+  },
+  {
+   "sim": 0.8956,
+   "train_id": "APT_FP_027504c1_17446927_u2",
+   "drawable": false,
+   "train_layout_freq": 41
+  },
+  {
+   "sim": 0.8686,
+   "train_id": "APT_FP_01a96ccb_17441513_u4",
+   "drawable": false,
+   "train_layout_freq": 154
+  },
+  {
+   "sim": 0.9564,
+   "train_id": "APT_FP_00054188_17446927_u3",
+   "drawable": true,
+   "train_layout_freq": 66
+  },
+  {
+   "sim": 0.8619,
+   "train_id": "APT_FP_b4766513_17446927_u1",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.3728,
+   "train_id": "APT_FP_033c6ac0_17446927_u2",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_230b915a_17447720_u1",
+   "drawable": false,
+   "train_layout_freq": 4
+  },
+  {
+   "sim": 0.7625,
+   "train_id": "APT_FP_2d70d6a6_17447720_u1",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.9548,
+   "train_id": "APT_FP_07ae73d1_17441513_u2",
+   "drawable": false,
+   "train_layout_freq": 59
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_01a96ccb_17441513_u4",
+   "drawable": true,
+   "train_layout_freq": 154
+  },
+  {
+   "sim": 0.3462,
+   "train_id": "APT_FP_95f99bf9_17441963_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.9537,
+   "train_id": "APT_FP_00054188_17446927_u3",
+   "drawable": true,
+   "train_layout_freq": 66
+  },
+  {
+   "sim": 0.427,
+   "train_id": "APT_FP_229e8adc_17441963_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.6576,
+   "train_id": "APT_FP_06ebe408_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": 78
+  },
+  {
+   "sim": 0.7043,
+   "train_id": "APT_FP_1dc3d49f_17447720_u3",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_20dfb949_17434935_u0",
+   "drawable": true,
+   "train_layout_freq": 1
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_07eb8c38_17434949_u2",
+   "drawable": false,
+   "train_layout_freq": 6
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_1151eb9c_17446941_u3",
+   "drawable": true,
+   "train_layout_freq": 62
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_047e6afc_17447720_u0",
+   "drawable": true,
+   "train_layout_freq": 34
+  },
+  {
+   "sim": 0.326,
+   "train_id": "APT_FP_013d6f0b_17434935_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.9976,
+   "train_id": "APT_FP_fa04a43c_17447720_u3",
+   "drawable": false,
+   "train_layout_freq": 1
+  },
+  {
+   "sim": 0.2917,
+   "train_id": "APT_FP_00de3ab9_17446927_u3",
+   "drawable": false,
+   "train_layout_freq": 55
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_160e1dca_17446927_u2",
+   "drawable": true,
+   "train_layout_freq": 12
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_01a96ccb_17441513_u3",
+   "drawable": true,
+   "train_layout_freq": 118
+  },
+  {
+   "sim": 0.525,
+   "train_id": "APT_FP_bc95215d_17434949_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_00788771_17447720_u0",
+   "drawable": true,
+   "train_layout_freq": 264
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_1ced5c9b_17441513_u4",
+   "drawable": true,
+   "train_layout_freq": 7
+  },
+  {
+   "sim": 0.8865,
+   "train_id": "APT_FP_16f24053_17446927_u2",
+   "drawable": false,
+   "train_layout_freq": 25
+  },
+  {
+   "sim": 0.9223,
+   "train_id": "APT_FP_02ab249b_17441513_u5",
+   "drawable": false,
+   "train_layout_freq": 35
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_04736fad_17447720_u1",
+   "drawable": true,
+   "train_layout_freq": 42
+  },
+  {
+   "sim": 0.4286,
+   "train_id": "APT_FP_045c99b7_17447720_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.2598,
+   "train_id": "APT_FP_f6a1b046_17441977_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.8344,
+   "train_id": "APT_FP_347d4e92_17447720_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_7752ceac_17446941_u0",
+   "drawable": true,
+   "train_layout_freq": 2
+  },
+  {
+   "sim": 0.3201,
+   "train_id": "APT_FP_14227c29_17434935_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.7444,
+   "train_id": "APT_FP_35a32ff2_17434949_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_047e6afc_17447720_u0",
+   "drawable": true,
+   "train_layout_freq": 34
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_007d138d_17447720_u2",
+   "drawable": true,
+   "train_layout_freq": 212
+  },
+  {
+   "sim": 0.6012,
+   "train_id": "APT_FP_14a125b9_17446927_u1",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_19f14ddf_17447720_u3",
+   "drawable": true,
+   "train_layout_freq": 44
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_01d13a94_17446927_u3",
+   "drawable": true,
+   "train_layout_freq": 98
+  },
+  {
+   "sim": 0.9564,
+   "train_id": "APT_FP_7b10cc34_17441963_u0",
+   "drawable": true,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_298405a1_17447720_u1",
+   "drawable": true,
+   "train_layout_freq": 6
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_033f38c6_17438457_u1",
+   "drawable": true,
+   "train_layout_freq": 14
+  },
+  {
+   "sim": 0.9474,
+   "train_id": "APT_FP_00054188_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": 50
+  },
+  {
+   "sim": 0.3567,
+   "train_id": "APT_FP_28d42f78_17446941_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_3412f9c1_17434935_u1",
+   "drawable": true,
+   "train_layout_freq": 17
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_08f6446b_17446941_u1",
+   "drawable": true,
+   "train_layout_freq": 15
+  },
+  {
+   "sim": 0.3135,
+   "train_id": "APT_FP_d87f8bd6_17441963_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.878,
+   "train_id": "APT_FP_0d2b98de_17446941_u3",
+   "drawable": false,
+   "train_layout_freq": 8
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_05643b91_17446927_u2",
+   "drawable": true,
+   "train_layout_freq": 40
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_01a96ccb_17441513_u4",
+   "drawable": true,
+   "train_layout_freq": 154
+  },
+  {
+   "sim": 0.9362,
+   "train_id": "APT_FP_033c6ac0_17446927_u2",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_05608ecd_17438457_u0",
+   "drawable": true,
+   "train_layout_freq": 2
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_05562322_17447720_u3",
+   "drawable": true,
+   "train_layout_freq": 22
+  },
+  {
+   "sim": 0.9468,
+   "train_id": "APT_FP_01a96ccb_17441513_u4",
+   "drawable": true,
+   "train_layout_freq": 154
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_07aa61bb_17446927_u3",
+   "drawable": true,
+   "train_layout_freq": 28
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_00b9bbcd_17446927_u2",
+   "drawable": true,
+   "train_layout_freq": 97
+  },
+  {
+   "sim": 0.4899,
+   "train_id": "APT_FP_22f27fa7_17434935_u1",
+   "drawable": false,
+   "train_layout_freq": 32
+  },
+  {
+   "sim": 0.9692,
+   "train_id": "APT_FP_081b8748_17447720_u3",
+   "drawable": true,
+   "train_layout_freq": 17
+  },
+  {
+   "sim": 0.305,
+   "train_id": "APT_FP_250e4f11_17447720_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.9963,
+   "train_id": "APT_FP_01b28c8c_17434935_u1",
+   "drawable": false,
+   "train_layout_freq": 6
+  },
+  {
+   "sim": 0.9103,
+   "train_id": "APT_FP_763febf1_17447720_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_012576de_17446927_u1",
+   "drawable": true,
+   "train_layout_freq": 70
+  },
+  {
+   "sim": 0.9735,
+   "train_id": "APT_FP_012576de_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": 37
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_01f9e6b3_17446927_u1",
+   "drawable": true,
+   "train_layout_freq": 92
+  },
+  {
+   "sim": 0.9375,
+   "train_id": "APT_FP_0ce062f9_17446927_u0",
+   "drawable": true,
+   "train_layout_freq": 31
+  },
+  {
+   "sim": 0.3498,
+   "train_id": "APT_FP_fcd241fc_17441963_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.9477,
+   "train_id": "APT_FP_00054188_17446927_u2",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_007d138d_17447720_u2",
+   "drawable": true,
+   "train_layout_freq": 212
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_e4669255_17441963_u0",
+   "drawable": true,
+   "train_layout_freq": 2
+  },
+  {
+   "sim": 0.8683,
+   "train_id": "APT_FP_1391dd2f_17441963_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.383,
+   "train_id": "APT_FP_c063a7b0_17441977_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.9283,
+   "train_id": "APT_FP_012531f9_17446927_u1",
+   "drawable": true,
+   "train_layout_freq": 49
+  },
+  {
+   "sim": 0.2885,
+   "train_id": "APT_FP_9f480c34_17447720_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.9724,
+   "train_id": "APT_FP_03ab01f8_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": 63
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_05643b91_17446927_u2",
+   "drawable": true,
+   "train_layout_freq": 40
+  },
+  {
+   "sim": 0.9063,
+   "train_id": "APT_FP_012bfa43_17434949_u2",
+   "drawable": true,
+   "train_layout_freq": 11
+  },
+  {
+   "sim": 0.8636,
+   "train_id": "APT_FP_95b6ced9_17447720_u1",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.6713,
+   "train_id": "APT_FP_08fd781e_17434935_u1",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_09ad2910_17446941_u2",
+   "drawable": true,
+   "train_layout_freq": 30
+  },
+  {
+   "sim": 0.4708,
+   "train_id": "APT_FP_0b94dae4_17441963_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_012f881c_17446927_u1",
+   "drawable": true,
+   "train_layout_freq": 84
+  },
+  {
+   "sim": 0.4834,
+   "train_id": "APT_FP_033bb336_17447720_u1",
+   "drawable": false,
+   "train_layout_freq": 29
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_08f6446b_17446941_u0",
+   "drawable": true,
+   "train_layout_freq": 8
+  },
+  {
+   "sim": 0.2344,
+   "train_id": "APT_FP_20d9f62e_17438528_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.9271,
+   "train_id": "APT_FP_0e3882f4_17447720_u2",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.924,
+   "train_id": "APT_FP_00788771_17447720_u0",
+   "drawable": false,
+   "train_layout_freq": 264
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0ca1d7ff_17447720_u1",
+   "drawable": true,
+   "train_layout_freq": 10
+  },
+  {
+   "sim": 0.8218,
+   "train_id": "APT_FP_06ebe408_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": 78
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_012576de_17446927_u1",
+   "drawable": true,
+   "train_layout_freq": 70
+  },
+  {
+   "sim": 0.9731,
+   "train_id": "APT_FP_012f881c_17446927_u2",
+   "drawable": true,
+   "train_layout_freq": 49
+  },
+  {
+   "sim": 0.8363,
+   "train_id": "APT_FP_01a96ccb_17441513_u3",
+   "drawable": false,
+   "train_layout_freq": 118
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_01b11fc0_17446927_u1",
+   "drawable": false,
+   "train_layout_freq": 27
+  },
+  {
+   "sim": 0.5996,
+   "train_id": "APT_FP_03ab01f8_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": 63
+  },
+  {
+   "sim": 0.4955,
+   "train_id": "APT_FP_05ac585f_17446941_u2",
+   "drawable": false,
+   "train_layout_freq": 50
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0a088f09_17446941_u2",
+   "drawable": true,
+   "train_layout_freq": 23
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_3412f9c1_17434935_u1",
+   "drawable": true,
+   "train_layout_freq": 17
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0dd9225e_17446927_u2",
+   "drawable": true,
+   "train_layout_freq": 18
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0eaec309_17446927_u0",
+   "drawable": true,
+   "train_layout_freq": 15
+  },
+  {
+   "sim": 0.6003,
+   "train_id": "APT_FP_246d1e49_17447720_u0",
+   "drawable": false,
+   "train_layout_freq": 6
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_012576de_17446927_u3",
+   "drawable": false,
+   "train_layout_freq": 28
+  },
+  {
+   "sim": 0.3939,
+   "train_id": "APT_FP_bea847dd_17441963_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.6853,
+   "train_id": "APT_FP_0601de6b_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": 19
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_09580165_17447720_u3",
+   "drawable": true,
+   "train_layout_freq": 8
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_01b11fc0_17446927_u3",
+   "drawable": true,
+   "train_layout_freq": 48
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_117cda85_17446927_u2",
+   "drawable": true,
+   "train_layout_freq": 7
+  },
+  {
+   "sim": 0.9802,
+   "train_id": "APT_FP_012576de_17446927_u1",
+   "drawable": true,
+   "train_layout_freq": 70
+  },
+  {
+   "sim": 0.7273,
+   "train_id": "APT_FP_00b9bbcd_17446927_u2",
+   "drawable": false,
+   "train_layout_freq": 97
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_05643b91_17446927_u2",
+   "drawable": true,
+   "train_layout_freq": 40
+  },
+  {
+   "sim": 0.8379,
+   "train_id": "APT_FP_012f881c_17446927_u1",
+   "drawable": false,
+   "train_layout_freq": 84
+  },
+  {
+   "sim": 0.8773,
+   "train_id": "APT_FP_007d138d_17447720_u2",
+   "drawable": true,
+   "train_layout_freq": 212
+  },
+  {
+   "sim": 0.8855,
+   "train_id": "APT_FP_08fd781e_17434935_u2",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_038c79ef_17447720_u2",
+   "drawable": true,
+   "train_layout_freq": 12
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_06bc788a_17447720_u2",
+   "drawable": true,
+   "train_layout_freq": 37
+  },
+  {
+   "sim": 0.348,
+   "train_id": "APT_FP_920cdee1_17434949_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_36f19636_17447720_u0",
+   "drawable": true,
+   "train_layout_freq": 8
+  },
+  {
+   "sim": 0.9754,
+   "train_id": "APT_FP_00788771_17447720_u0",
+   "drawable": false,
+   "train_layout_freq": 264
+  },
+  {
+   "sim": 0.9601,
+   "train_id": "APT_FP_0ce062f9_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": 31
+  },
+  {
+   "sim": 0.3176,
+   "train_id": "APT_FP_48cbc9e1_17441963_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0384590b_17446927_u3",
+   "drawable": true,
+   "train_layout_freq": 64
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_047ed440_17446927_u2",
+   "drawable": true,
+   "train_layout_freq": 16
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0f759423_17446927_u2",
+   "drawable": true,
+   "train_layout_freq": 95
+  },
+  {
+   "sim": 0.7085,
+   "train_id": "APT_FP_27eb178d_17447720_u3",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.9974,
+   "train_id": "APT_FP_56d50a8d_17446941_u0",
+   "drawable": true,
+   "train_layout_freq": 2
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0b8563c2_17447720_u0",
+   "drawable": false,
+   "train_layout_freq": 13
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_012531f9_17446927_u1",
+   "drawable": true,
+   "train_layout_freq": 49
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_329e69d1_17446927_u1",
+   "drawable": true,
+   "train_layout_freq": 7
+  },
+  {
+   "sim": 0.4764,
+   "train_id": "APT_FP_01d13a94_17446927_u1",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.3263,
+   "train_id": "APT_FP_d555500c_17441963_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_04736fad_17447720_u1",
+   "drawable": true,
+   "train_layout_freq": 42
+  },
+  {
+   "sim": 0.196,
+   "train_id": "APT_FP_d06e7bf5_17441977_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.9726,
+   "train_id": "APT_FP_01b11fc0_17446927_u3",
+   "drawable": true,
+   "train_layout_freq": 48
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0c221040_17434935_u2",
+   "drawable": true,
+   "train_layout_freq": 35
+  },
+  {
+   "sim": 0.897,
+   "train_id": "APT_FP_c688b92c_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_007d138d_17447720_u2",
+   "drawable": true,
+   "train_layout_freq": 212
+  },
+  {
+   "sim": 0.8113,
+   "train_id": "APT_FP_0048c90e_17446941_u3",
+   "drawable": false,
+   "train_layout_freq": 14
+  },
+  {
+   "sim": 0.9615,
+   "train_id": "APT_FP_00b9bbcd_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": 95
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_00b9bbcd_17446927_u2",
+   "drawable": true,
+   "train_layout_freq": 97
+  },
+  {
+   "sim": 0.7288,
+   "train_id": "APT_FP_0384590b_17446927_u3",
+   "drawable": false,
+   "train_layout_freq": 64
+  },
+  {
+   "sim": 0.8774,
+   "train_id": "APT_FP_01d13a94_17446927_u1",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.8521,
+   "train_id": "APT_FP_007d138d_17447720_u2",
+   "drawable": false,
+   "train_layout_freq": 212
+  },
+  {
+   "sim": 0.9023,
+   "train_id": "APT_FP_36538367_17434935_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_00b9bbcd_17446927_u0",
+   "drawable": true,
+   "train_layout_freq": 95
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_9ce3dff1_17438443_u0",
+   "drawable": false,
+   "train_layout_freq": 2
+  },
+  {
+   "sim": 0.9986,
+   "train_id": "APT_FP_01a96ccb_17441513_u3",
+   "drawable": false,
+   "train_layout_freq": 118
+  },
+  {
+   "sim": 0.5881,
+   "train_id": "APT_FP_29198685_17434949_u1",
+   "drawable": false,
+   "train_layout_freq": 12
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0009c798_17446941_u3",
+   "drawable": false,
+   "train_layout_freq": 42
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_696735b4_17447720_u0",
+   "drawable": true,
+   "train_layout_freq": 5
+  },
+  {
+   "sim": 0.9564,
+   "train_id": "APT_FP_0163de0a_17446927_u1",
+   "drawable": true,
+   "train_layout_freq": 56
+  },
+  {
+   "sim": 0.2185,
+   "train_id": "APT_FP_45857a37_17438443_u1",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.9608,
+   "train_id": "APT_FP_033c6ac0_17446927_u2",
+   "drawable": true,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_59d98b34_17446941_u1",
+   "drawable": true,
+   "train_layout_freq": 5
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_01a96ccb_17441513_u4",
+   "drawable": true,
+   "train_layout_freq": 154
+  },
+  {
+   "sim": 0.8982,
+   "train_id": "APT_FP_0c08221a_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.9982,
+   "train_id": "APT_FP_02ab249b_17441513_u5",
+   "drawable": false,
+   "train_layout_freq": 35
+  },
+  {
+   "sim": 0.8464,
+   "train_id": "APT_FP_012576de_17446927_u1",
+   "drawable": false,
+   "train_layout_freq": 70
+  },
+  {
+   "sim": 0.9658,
+   "train_id": "APT_FP_087dd972_17456206_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.986,
+   "train_id": "APT_FP_07ae73d1_17441513_u2",
+   "drawable": false,
+   "train_layout_freq": 59
+  },
+  {
+   "sim": 0.9274,
+   "train_id": "APT_FP_081b8748_17447720_u3",
+   "drawable": true,
+   "train_layout_freq": 17
+  },
+  {
+   "sim": 0.9342,
+   "train_id": "APT_FP_10a1f8a5_17434935_u0",
+   "drawable": true,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_1151eb9c_17446941_u0",
+   "drawable": true,
+   "train_layout_freq": 10
+  },
+  {
+   "sim": 0.9988,
+   "train_id": "APT_FP_0e55ca0f_17446941_u0",
+   "drawable": false,
+   "train_layout_freq": 33
+  },
+  {
+   "sim": 0.9734,
+   "train_id": "APT_FP_ce029ae3_17447720_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.7933,
+   "train_id": "APT_FP_00788771_17447720_u0",
+   "drawable": false,
+   "train_layout_freq": 264
+  },
+  {
+   "sim": 0.3374,
+   "train_id": "APT_FP_4a6350bb_17434949_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.9731,
+   "train_id": "APT_FP_047ed440_17446927_u2",
+   "drawable": true,
+   "train_layout_freq": 16
+  },
+  {
+   "sim": 0.871,
+   "train_id": "APT_FP_0490047c_17446927_u2",
+   "drawable": false,
+   "train_layout_freq": 48
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_021d666b_17446927_u2",
+   "drawable": false,
+   "train_layout_freq": 45
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_007d138d_17447720_u2",
+   "drawable": true,
+   "train_layout_freq": 212
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_1ce93e4b_17446927_u3",
+   "drawable": true,
+   "train_layout_freq": 12
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_00b9bbcd_17446927_u3",
+   "drawable": true,
+   "train_layout_freq": 19
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_00788771_17447720_u0",
+   "drawable": true,
+   "train_layout_freq": 264
+  },
+  {
+   "sim": 0.8631,
+   "train_id": "APT_FP_012576de_17446927_u1",
+   "drawable": false,
+   "train_layout_freq": 70
+  },
+  {
+   "sim": 0.2082,
+   "train_id": "APT_FP_392f53d4_17447720_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0f759423_17446927_u2",
+   "drawable": true,
+   "train_layout_freq": 95
+  },
+  {
+   "sim": 0.993,
+   "train_id": "APT_FP_01f9e6b3_17446927_u1",
+   "drawable": false,
+   "train_layout_freq": 92
+  },
+  {
+   "sim": 0.9816,
+   "train_id": "APT_FP_19f14ddf_17447720_u3",
+   "drawable": false,
+   "train_layout_freq": 44
+  },
+  {
+   "sim": 0.4321,
+   "train_id": "APT_FP_096e4bdc_17446941_u0",
+   "drawable": false,
+   "train_layout_freq": 4
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_09f6c58d_17446927_u1",
+   "drawable": true,
+   "train_layout_freq": 26
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_07aa61bb_17446927_u3",
+   "drawable": false,
+   "train_layout_freq": 28
+  },
+  {
+   "sim": 0.3118,
+   "train_id": "APT_FP_22f27fa7_17434935_u2",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0f759423_17446927_u2",
+   "drawable": true,
+   "train_layout_freq": 95
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_06c966ea_17446927_u0",
+   "drawable": true,
+   "train_layout_freq": 42
+  },
+  {
+   "sim": 0.9977,
+   "train_id": "APT_FP_0163de0a_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": 46
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_012576de_17446927_u1",
+   "drawable": true,
+   "train_layout_freq": 70
+  },
+  {
+   "sim": 0.8821,
+   "train_id": "APT_FP_012531f9_17446927_u1",
+   "drawable": false,
+   "train_layout_freq": 49
+  },
+  {
+   "sim": 0.8286,
+   "train_id": "APT_FP_b0f2af6e_17441963_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.9,
+   "train_id": "APT_FP_16288831_17446927_u1",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_00b9bbcd_17446927_u3",
+   "drawable": true,
+   "train_layout_freq": 19
+  },
+  {
+   "sim": 0.9768,
+   "train_id": "APT_FP_0ce062f9_17446927_u2",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.8719,
+   "train_id": "APT_FP_0f759423_17446927_u2",
+   "drawable": false,
+   "train_layout_freq": 95
+  },
+  {
+   "sim": 0.3359,
+   "train_id": "APT_FP_00de3ab9_17446927_u3",
+   "drawable": false,
+   "train_layout_freq": 55
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_a265902b_17438514_u1",
+   "drawable": true,
+   "train_layout_freq": 1
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_012576de_17446927_u1",
+   "drawable": true,
+   "train_layout_freq": 70
+  },
+  {
+   "sim": 0.8139,
+   "train_id": "APT_FP_10e3bdb6_17438457_u1",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_82f5be54_17438443_u1",
+   "drawable": true,
+   "train_layout_freq": 1
+  },
+  {
+   "sim": 0.2409,
+   "train_id": "APT_FP_839215a4_17434949_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0f759423_17446927_u2",
+   "drawable": true,
+   "train_layout_freq": 95
+  },
+  {
+   "sim": 0.962,
+   "train_id": "APT_FP_3f9da1a4_17434935_u0",
+   "drawable": true,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_012576de_17446927_u2",
+   "drawable": false,
+   "train_layout_freq": 17
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_5aeb47ab_17434935_u0",
+   "drawable": true,
+   "train_layout_freq": 1
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_05643b91_17446927_u2",
+   "drawable": true,
+   "train_layout_freq": 40
+  },
+  {
+   "sim": 0.3103,
+   "train_id": "APT_FP_8f349b0c_17438457_u1",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.9269,
+   "train_id": "APT_FP_00b9bbcd_17446927_u3",
+   "drawable": false,
+   "train_layout_freq": 19
+  },
+  {
+   "sim": 0.854,
+   "train_id": "APT_FP_08755eca_17446941_u1",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.2218,
+   "train_id": "APT_FP_4c19bde9_17446941_u1",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_229fa110_17447720_u3",
+   "drawable": true,
+   "train_layout_freq": 3
+  },
+  {
+   "sim": 0.4334,
+   "train_id": "APT_FP_00de3ab9_17446927_u3",
+   "drawable": false,
+   "train_layout_freq": 55
+  },
+  {
+   "sim": 0.784,
+   "train_id": "APT_FP_2e5949fc_17447720_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.4585,
+   "train_id": "APT_FP_f6a1b046_17441977_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.764,
+   "train_id": "APT_FP_2eea9df1_17441963_u0",
+   "drawable": false,
+   "train_layout_freq": 1
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_2e0ce40b_17446927_u2",
+   "drawable": true,
+   "train_layout_freq": 27
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_53d5a05f_17446941_u3",
+   "drawable": true,
+   "train_layout_freq": 4
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_06a98b85_17446941_u1",
+   "drawable": true,
+   "train_layout_freq": 21
+  },
+  {
+   "sim": 0.8685,
+   "train_id": "APT_FP_00054188_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": 50
+  },
+  {
+   "sim": 0.305,
+   "train_id": "APT_FP_e410bf15_17441963_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_021d666b_17446927_u2",
+   "drawable": false,
+   "train_layout_freq": 45
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_007d138d_17447720_u2",
+   "drawable": true,
+   "train_layout_freq": 212
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_01d13a94_17446927_u3",
+   "drawable": true,
+   "train_layout_freq": 98
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_012f881c_17446927_u1",
+   "drawable": true,
+   "train_layout_freq": 84
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_01b11fc0_17446927_u1",
+   "drawable": false,
+   "train_layout_freq": 27
+  },
+  {
+   "sim": 0.9899,
+   "train_id": "APT_FP_0eaec309_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": 15
+  },
+  {
+   "sim": 0.9734,
+   "train_id": "APT_FP_3d4bd150_17446927_u1",
+   "drawable": true,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.2733,
+   "train_id": "APT_FP_e4d4e865_17446941_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.5264,
+   "train_id": "APT_FP_a3f6ec3a_17446927_u2",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.8039,
+   "train_id": "APT_FP_aa4cea16_17441963_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0f759423_17446927_u2",
+   "drawable": true,
+   "train_layout_freq": 95
+  },
+  {
+   "sim": 0.8861,
+   "train_id": "APT_FP_012f881c_17446927_u3",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.9983,
+   "train_id": "APT_FP_298405a1_17447720_u1",
+   "drawable": false,
+   "train_layout_freq": 6
+  },
+  {
+   "sim": 0.393,
+   "train_id": "APT_FP_268ad878_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.5179,
+   "train_id": "APT_FP_012576de_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": 37
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_989a1519_17447720_u1",
+   "drawable": true,
+   "train_layout_freq": 1
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_10130177_17447720_u3",
+   "drawable": true,
+   "train_layout_freq": 5
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_01f9e6b3_17446927_u1",
+   "drawable": true,
+   "train_layout_freq": 92
+  },
+  {
+   "sim": 0.9676,
+   "train_id": "APT_FP_2cf1896f_17447720_u0",
+   "drawable": true,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.3238,
+   "train_id": "APT_FP_5ed5bd33_17447720_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_01d13a94_17446927_u2",
+   "drawable": true,
+   "train_layout_freq": 50
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_01a96ccb_17441513_u4",
+   "drawable": true,
+   "train_layout_freq": 154
+  },
+  {
+   "sim": 0.8426,
+   "train_id": "APT_FP_021d666b_17446927_u2",
+   "drawable": false,
+   "train_layout_freq": 45
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_00054188_17446927_u3",
+   "drawable": true,
+   "train_layout_freq": 66
+  },
+  {
+   "sim": 0.9629,
+   "train_id": "APT_FP_007d138d_17447720_u2",
+   "drawable": false,
+   "train_layout_freq": 212
+  },
+  {
+   "sim": 0.9444,
+   "train_id": "APT_FP_696735b4_17447720_u0",
+   "drawable": false,
+   "train_layout_freq": 5
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_1314cee9_17438443_u1",
+   "drawable": true,
+   "train_layout_freq": 7
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0a3d6d1f_17447720_u3",
+   "drawable": false,
+   "train_layout_freq": 12
+  },
+  {
+   "sim": 0.8846,
+   "train_id": "APT_FP_03ae20da_17447720_u1",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0009c798_17446941_u3",
+   "drawable": false,
+   "train_layout_freq": 42
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_00788771_17447720_u0",
+   "drawable": true,
+   "train_layout_freq": 264
+  },
+  {
+   "sim": 0.976,
+   "train_id": "APT_FP_1401972b_17446927_u1",
+   "drawable": true,
+   "train_layout_freq": 12
+  },
+  {
+   "sim": 0.9678,
+   "train_id": "APT_FP_0e432f97_17446941_u0",
+   "drawable": false,
+   "train_layout_freq": 23
+  },
+  {
+   "sim": 0.9519,
+   "train_id": "APT_FP_012f881c_17446927_u1",
+   "drawable": false,
+   "train_layout_freq": 84
+  },
+  {
+   "sim": 0.9258,
+   "train_id": "APT_FP_057fb29e_17446941_u3",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.9522,
+   "train_id": "APT_FP_03ab01f8_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": 63
+  },
+  {
+   "sim": 0.3378,
+   "train_id": "APT_FP_6fdb7454_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.7116,
+   "train_id": "APT_FP_057fb29e_17446941_u3",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_00054188_17446927_u1",
+   "drawable": true,
+   "train_layout_freq": 31
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_09ad2910_17446941_u2",
+   "drawable": true,
+   "train_layout_freq": 30
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_01a96ccb_17441513_u3",
+   "drawable": true,
+   "train_layout_freq": 118
+  },
+  {
+   "sim": 0.3673,
+   "train_id": "APT_FP_7be16f1a_17446941_u3",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.9308,
+   "train_id": "APT_FP_07311aab_17434935_u2",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.3657,
+   "train_id": "APT_FP_0b94dae4_17441963_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_563eccc2_17438443_u0",
+   "drawable": false,
+   "train_layout_freq": 3
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_03ab01f8_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": 63
+  },
+  {
+   "sim": 0.3785,
+   "train_id": "APT_FP_d3b52bcd_17441977_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_06ebe408_17446927_u0",
+   "drawable": true,
+   "train_layout_freq": 78
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_047ed440_17446927_u2",
+   "drawable": true,
+   "train_layout_freq": 16
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_2cd515c9_17438443_u1",
+   "drawable": true,
+   "train_layout_freq": 7
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_2e0ce40b_17446927_u2",
+   "drawable": true,
+   "train_layout_freq": 27
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_045c99b7_17447720_u3",
+   "drawable": true,
+   "train_layout_freq": 22
+  },
+  {
+   "sim": 0.9757,
+   "train_id": "APT_FP_0f759423_17446927_u2",
+   "drawable": true,
+   "train_layout_freq": 95
+  },
+  {
+   "sim": 0.4046,
+   "train_id": "APT_FP_18e23530_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": 1
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_012c1aef_17446927_u2",
+   "drawable": true,
+   "train_layout_freq": 25
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0d2b98de_17446941_u3",
+   "drawable": true,
+   "train_layout_freq": 8
+  },
+  {
+   "sim": 0.2604,
+   "train_id": "APT_FP_35b7f5e8_17438457_u1",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.2911,
+   "train_id": "APT_FP_e4669255_17441963_u0",
+   "drawable": false,
+   "train_layout_freq": 2
+  },
+  {
+   "sim": 0.8263,
+   "train_id": "APT_FP_09dd4be6_17438514_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_22f27fa7_17434935_u1",
+   "drawable": true,
+   "train_layout_freq": 32
+  },
+  {
+   "sim": 0.9029,
+   "train_id": "APT_FP_68feb57b_17434935_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_01a96ccb_17441513_u4",
+   "drawable": true,
+   "train_layout_freq": 154
+  },
+  {
+   "sim": 0.2278,
+   "train_id": "APT_FP_20d9f62e_17438528_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.9579,
+   "train_id": "APT_FP_05ac585f_17446941_u2",
+   "drawable": true,
+   "train_layout_freq": 50
+  },
+  {
+   "sim": 0.8796,
+   "train_id": "APT_FP_05ac585f_17446941_u2",
+   "drawable": true,
+   "train_layout_freq": 50
+  },
+  {
+   "sim": 0.2185,
+   "train_id": "APT_FP_2b199b93_17447720_u1",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_01a96ccb_17441513_u3",
+   "drawable": true,
+   "train_layout_freq": 118
+  },
+  {
+   "sim": 0.9584,
+   "train_id": "APT_FP_11e7ee99_17447720_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.2211,
+   "train_id": "APT_FP_d84d8c1a_17434949_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_098eab64_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": 16
+  },
+  {
+   "sim": 0.2628,
+   "train_id": "APT_FP_3dce4e1e_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.7901,
+   "train_id": "APT_FP_85a6c60d_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0ce062f9_17446927_u0",
+   "drawable": true,
+   "train_layout_freq": 31
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_1151eb9c_17446941_u3",
+   "drawable": true,
+   "train_layout_freq": 62
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_00054188_17446927_u3",
+   "drawable": true,
+   "train_layout_freq": 66
+  },
+  {
+   "sim": 0.8305,
+   "train_id": "APT_FP_007d138d_17447720_u2",
+   "drawable": false,
+   "train_layout_freq": 212
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_0f759423_17446927_u2",
+   "drawable": true,
+   "train_layout_freq": 95
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_050c4aa1_17447720_u2",
+   "drawable": true,
+   "train_layout_freq": 30
+  },
+  {
+   "sim": 0.7653,
+   "train_id": "APT_FP_0e3882f4_17447720_u0",
+   "drawable": true,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.9675,
+   "train_id": "APT_FP_00b9bbcd_17446927_u2",
+   "drawable": false,
+   "train_layout_freq": 97
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_012f881c_17446927_u1",
+   "drawable": true,
+   "train_layout_freq": 84
+  },
+  {
+   "sim": 0.8891,
+   "train_id": "APT_FP_04736fad_17447720_u1",
+   "drawable": true,
+   "train_layout_freq": 42
+  },
+  {
+   "sim": 0.4945,
+   "train_id": "APT_FP_012531f9_17446927_u1",
+   "drawable": false,
+   "train_layout_freq": 49
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_00b9bbcd_17446927_u0",
+   "drawable": true,
+   "train_layout_freq": 95
+  },
+  {
+   "sim": 0.9753,
+   "train_id": "APT_FP_5e726dda_17446927_u2",
+   "drawable": true,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.7101,
+   "train_id": "APT_FP_00054188_17446927_u2",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.9056,
+   "train_id": "APT_FP_06bc788a_17447720_u2",
+   "drawable": false,
+   "train_layout_freq": 37
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_01b28c8c_17434935_u0",
+   "drawable": true,
+   "train_layout_freq": 13
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_012576de_17446927_u0",
+   "drawable": true,
+   "train_layout_freq": 37
+  },
+  {
+   "sim": 0.3099,
+   "train_id": "APT_FP_fcc896a3_17441963_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 0.2783,
+   "train_id": "APT_FP_839215a4_17434949_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_00054188_17446927_u1",
+   "drawable": true,
+   "train_layout_freq": 31
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_027504c1_17446927_u2",
+   "drawable": true,
+   "train_layout_freq": 41
+  },
+  {
+   "sim": 0.6608,
+   "train_id": "APT_FP_c1238f8c_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_00b9bbcd_17446927_u2",
+   "drawable": true,
+   "train_layout_freq": 97
+  },
+  {
+   "sim": 0.8057,
+   "train_id": "APT_FP_13d1ba1a_17434949_u3",
+   "drawable": false,
+   "train_layout_freq": null
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_494403a0_17446941_u0",
+   "drawable": true,
+   "train_layout_freq": 5
+  },
+  {
+   "sim": 0.5576,
+   "train_id": "APT_FP_06c966ea_17446927_u0",
+   "drawable": false,
+   "train_layout_freq": 42
+  },
+  {
+   "sim": 1.0,
+   "train_id": "APT_FP_1151eb9c_17446941_u3",
+   "drawable": true,
+   "train_layout_freq": 62
+  }
+ ],
+ "distinct_train_layouts_hit_ge099": 196
+}

@@ -17,7 +17,7 @@ from pathlib import Path
 #   OC = 신청 승인된 사용자 식별자. 개인 키이므로 환경변수 LAW_API_OC 우선,
 #   없으면 아래 기본값(사용자 제공). 공개 법령 데이터 read-only.
 # ─────────────────────────────────────────────────────────────────────────────
-LAW_API_OC = os.environ.get("LAW_API_OC", "juchul_law_engine")
+LAW_API_OC = os.environ.get("LAW_API_OC", "")
 LAW_API_BASE = "https://www.law.go.kr/DRF"
 
 

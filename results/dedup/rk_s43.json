@@ -1,0 +1,37 @@
+{
+ "ckpt": "ckpts/korplan_ar_rk_dedup_s43_ep180.pt",
+ "epoch": 180,
+ "n": 1000,
+ "eval_seed": 42,
+ "country": 0,
+ "thresholds": {
+  "aspect_max": 10.0,
+  "fp_fill": 0.6,
+  "fp_convex": 0.7,
+  "overlap": 0.25
+ },
+ "tally": {
+  "decoded": 998,
+  "single_strict": 787,
+  "single_2pct": 855,
+  "selfint0": 483,
+  "overlap_ok": 748,
+  "span_ok": 973,
+  "geo_clean": 475,
+  "drawable": 436
+ },
+ "sensitivity_shapeok": {
+  "ov0.1_asp6": 281,
+  "ov0.1_asp8": 369,
+  "ov0.1_asp10": 397,
+  "ov0.1_asp12": 397,
+  "ov0.25_asp6": 310,
+  "ov0.25_asp8": 406,
+  "ov0.25_asp10": 436,
+  "ov0.25_asp12": 436,
+  "ov0.5_asp6": 314,
+  "ov0.5_asp8": 412,
+  "ov0.5_asp10": 442,
+  "ov0.5_asp12": 442
+ }
+}

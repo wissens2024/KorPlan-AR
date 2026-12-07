@@ -1,0 +1,60 @@
+{
+ "ckpt": "ckpts/korplan_ar_rk_gated_roomperm_s44_ep180.pt",
+ "n": 1000,
+ "eval_seed": 42,
+ "thresholds": {
+  "aspect_max": 10.0,
+  "fp_fill": 0.6,
+  "fp_convex": 0.7,
+  "overlap": 0.25
+ },
+ "decoded": 1000,
+ "drawable": 525,
+ "legal_ok_before": 0,
+ "legal_ok_after": 337,
+ "rules": {
+  "L1_daylight_window": {
+   "applicable": 1000,
+   "before": 491,
+   "after": 770
+  },
+  "L2_ventilation_window": {
+   "applicable": 1000,
+   "before": 491,
+   "after": 770
+  },
+  "L3_egress_reachable": {
+   "applicable": 1000,
+   "before": 0,
+   "after": 920
+  },
+  "L1_daylight_ratio": {
+   "applicable": 1000,
+   "before": 1000,
+   "after": 1000
+  },
+  "L4_bedroom_min_area": {
+   "applicable": 1000,
+   "before": 403,
+   "after": 403
+  },
+  "L5_dwelling_min_area": {
+   "applicable": 1000,
+   "before": 1000,
+   "after": 1000
+  },
+  "L6_refuge_area": {
+   "applicable": 1000,
+   "before": 983,
+   "after": 983
+  }
+ },
+ "accepted": 224,
+ "accept_rate": 22.4,
+ "wilson95": [
+  19.9,
+  25.1
+ ],
+ "expected_draws": 4.5,
+ "B95": 12
+}

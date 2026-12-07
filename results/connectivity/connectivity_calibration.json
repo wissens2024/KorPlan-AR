@@ -1,0 +1,32 @@
+{
+ "rplan": {
+  "dir": "data/staging/tokens_rplan",
+  "n": 300,
+  "connected_pct": {
+   "0.0": 100.0,
+   "0.005": 100.0,
+   "0.01": 100.0,
+   "0.02": 100.0
+  }
+ },
+ "target_before_snap": {
+  "dir": "data/staging/tokens_korean_clean_nosnap",
+  "n": 300,
+  "connected_pct": {
+   "0.0": 0.0,
+   "0.005": 5.0,
+   "0.01": 36.3,
+   "0.02": 81.0
+  }
+ },
+ "target_serialized": {
+  "dir": "data/staging/tokens_korean_gated",
+  "n": 300,
+  "connected_pct": {
+   "0.0": 86.7,
+   "0.005": 91.3,
+   "0.01": 91.3,
+   "0.02": 96.3
+  }
+ }
+}
