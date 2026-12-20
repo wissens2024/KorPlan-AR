@@ -1,0 +1,60 @@
+{"source": "data/staging/tokens_korean_gated_grouped/val.jsonl", "eval": "results_rev/gt_grouped_val.json", "n": 492, "decoded": 491, "denominator": 491, "accept_C": 87.0, "accept_C_area": {"59": 9.4, "74": 32.0, "84": 50.3, "101": 73.5, "114": 81.5}, "L4_pass_pct": {"59": 9.8, "74": 34.6, "84": 55.4, "101": 86.4, "114": 93.7}, "L6_pass_pct": {"59": 39.2, "74": 52.9, "84": 58.8, "101": 76.5, "114": 94.1}, "L6_applicable": 51}
+{"source": "results_rev/samples/korplan_ar_rk_grp_s42_ep180.jsonl", "eval": "results_rev/ev_korplan_ar_rk_grp_s42_ep180.json", "n": 1000, "decoded": 998, "denominator": 1000, "accept_C": 39.8, "accept_C_area": {"59": 12.1, "74": 24.8, "84": 31.6, "101": 36.2, "114": 37.9}, "L4_pass_pct": {"59": 18.5, "74": 41.8, "84": 55.8, "101": 68.8, "114": 75.4}, "L6_pass_pct": {"59": 31.6, "74": 45.6, "84": 56.1, "101": 71.9, "114": 80.7}, "L6_applicable": 57, "mismatch_vs_acc": 0}
+{"source": "results_rev/samples/korplan_ar_k_grp_s42_ep80.jsonl", "eval": "results_rev/ev_korplan_ar_k_grp_s42_ep80.json", "n": 1000, "decoded": 999, "denominator": 1000, "accept_C": 8.1, "accept_C_area": {"59": 1.9, "74": 5.2, "84": 6.7, "101": 7.8, "114": 7.8}, "L4_pass_pct": {"59": 10.2, "74": 23.4, "84": 32.2, "101": 41.9, "114": 46.9}, "L6_pass_pct": {"59": 46.9, "74": 59.4, "84": 65.6, "101": 71.9, "114": 75.0}, "L6_applicable": 32, "mismatch_vs_acc": 0}
+{"source": "results_rev/samples/korplan_ar_k_grp_s42_ep100.jsonl", "eval": "results_rev/ev_korplan_ar_k_grp_s42_ep100.json", "n": 1000, "decoded": 997, "denominator": 1000, "accept_C": 17.6, "accept_C_area": {"59": 5.5, "74": 10.6, "84": 13.3, "101": 15.2, "114": 15.8}, "L4_pass_pct": {"59": 13.9, "74": 29.9, "84": 39.4, "101": 50.4, "114": 55.6}, "L6_pass_pct": {"59": 32.6, "74": 41.3, "84": 45.7, "101": 60.9, "114": 69.6}, "L6_applicable": 46, "mismatch_vs_acc": 0}
+{"source": "results_rev/samples/korplan_ar_rk_grp_s43_ep180.jsonl", "eval": "results_rev/ev_korplan_ar_rk_grp_s43_ep180.json", "n": 1000, "decoded": 997, "denominator": 1000, "accept_C": 36.3, "accept_C_area": {"59": 9.8, "74": 19.3, "84": 25.8, "101": 31.9, "114": 34.2}, "L4_pass_pct": {"59": 15.7, "74": 37.1, "84": 52.6, "101": 69.3, "114": 74.0}, "L6_pass_pct": {"59": 34.4, "74": 41.0, "84": 47.5, "101": 55.7, "114": 72.1}, "L6_applicable": 61, "mismatch_vs_acc": 0}
+{"source": "results_rev/samples/korplan_ar_rk_grp_s44_ep180.jsonl", "eval": "results_rev/ev_korplan_ar_rk_grp_s44_ep180.json", "n": 1000, "decoded": 997, "denominator": 1000, "accept_C": 43.5, "accept_C_area": {"59": 11.7, "74": 26.3, "84": 34.0, "101": 39.6, "114": 41.4}, "L4_pass_pct": {"59": 18.9, "74": 42.8, "84": 58.2, "101": 71.7, "114": 77.9}, "L6_pass_pct": {"59": 23.6, "74": 43.6, "84": 65.5, "101": 70.9, "114": 81.8}, "L6_applicable": 55, "mismatch_vs_acc": 0}
+{"source": "results_rev/samples/korplan_ar_rk_grp_s45_ep180.jsonl", "eval": "results_rev/ev_korplan_ar_rk_grp_s45_ep180.json", "n": 1000, "decoded": 1000, "denominator": 1000, "accept_C": 38.4, "accept_C_area": {"59": 10.4, "74": 22.5, "84": 28.7, "101": 34.3, "114": 36.3}, "L4_pass_pct": {"59": 16.7, "74": 40.0, "84": 53.3, "101": 67.9, "114": 73.6}, "L6_pass_pct": {"59": 29.3, "74": 51.2, "84": 58.5, "101": 65.9, "114": 80.5}, "L6_applicable": 41, "mismatch_vs_acc": 0}
+{"source": "results_rev/samples/korplan_ar_k_grp_s43_ep80.jsonl", "eval": "results_rev/ev_korplan_ar_k_grp_s43_ep80.json", "n": 1000, "decoded": 999, "denominator": 1000, "accept_C": 9.0, "accept_C_area": {"59": 2.9, "74": 6.3, "84": 7.2, "101": 7.9, "114": 8.5}, "L4_pass_pct": {"59": 12.0, "74": 24.5, "84": 31.8, "101": 42.4, "114": 48.1}, "L6_pass_pct": {"59": 47.8, "74": 59.4, "84": 62.3, "101": 76.8, "114": 78.3}, "L6_applicable": 69, "mismatch_vs_acc": 0}
+{"source": "results_rev/samples/korplan_ar_k_grp_s44_ep80.jsonl", "eval": "results_rev/ev_korplan_ar_k_grp_s44_ep80.json", "n": 1000, "decoded": 998, "denominator": 1000, "accept_C": 12.1, "accept_C_area": {"59": 3.8, "74": 7.9, "84": 10.1, "101": 11.4, "114": 11.4}, "L4_pass_pct": {"59": 12.2, "74": 26.0, "84": 34.4, "101": 43.3, "114": 48.4}, "L6_pass_pct": {"59": 44.2, "74": 51.9, "84": 58.4, "101": 67.5, "114": 75.3}, "L6_applicable": 77, "mismatch_vs_acc": 0}
+{"source": "results_rev/samples/korplan_ar_k_grp_s45_ep80.jsonl", "eval": "results_rev/ev_korplan_ar_k_grp_s45_ep80.json", "n": 1000, "decoded": 999, "denominator": 1000, "accept_C": 10.9, "accept_C_area": {"59": 3.7, "74": 6.8, "84": 8.1, "101": 9.8, "114": 10.4}, "L4_pass_pct": {"59": 11.4, "74": 24.1, "84": 32.5, "101": 44.3, "114": 50.1}, "L6_pass_pct": {"59": 50.0, "74": 60.0, "84": 68.3, "101": 80.0, "114": 85.0}, "L6_applicable": 60, "mismatch_vs_acc": 0}
+{"source": "results_rev/samples/korplan_ar_k_grp_s46_ep80.jsonl", "eval": "results_rev/ev_korplan_ar_k_grp_s46_ep80.json", "n": 1000, "decoded": 1000, "denominator": 1000, "accept_C": 5.9, "accept_C_area": {"59": 1.9, "74": 3.3, "84": 4.0, "101": 5.3, "114": 5.3}, "L4_pass_pct": {"59": 9.5, "74": 19.0, "84": 25.7, "101": 35.1, "114": 39.9}, "L6_pass_pct": {"59": 36.7, "74": 41.8, "84": 49.0, "101": 58.2, "114": 64.3}, "L6_applicable": 98, "mismatch_vs_acc": 0}
+{
+ "source": "data/staging/tokens_rplan/val.jsonl",
+ "gen_meta": {},
+ "thresholds": {
+  "aspect_max": 8.0,
+  "fp_fill": 0.6,
+  "fp_convex": 0.75,
+  "overlap": 0.25
+ },
+ "tally": {
+  "n": 4104,
+  "decoded": 4104,
+  "drawable": 3951,
+  "drawable_door": 3962,
+  "door_connected": 4101,
+  "drawable_legacy2pct": 3965,
+  "drawable_door_and_tau0.02": 3962,
+  "selfint0": 4075,
+  "connected_tau0.0": 4071,
+  "drawable_tau0.0": 3951,
+  "connected_tau0.005": 4075,
+  "drawable_tau0.005": 3953,
+  "connected_tau0.01": 4084,
+  "drawable_tau0.01": 3960,
+  "connected_tau0.015": 4088,
+  "drawable_tau0.015": 3962,
+  "connected_tau0.02": 4094,
+  "drawable_tau0.02": 3965,
+  "connected_tau0.025": 4098,
+  "drawable_tau0.025": 3965,
+  "connected_tau0.03": 4098,
+  "drawable_tau0.03": 3965,
+  "connected_tau0.04": 4098,
+  "drawable_tau0.04": 3965,
+  "connected_tau0.05": 4098,
+  "drawable_tau0.05": 3965,
+  "connected_tau0.06": 4098,
+  "drawable_tau0.06": 3965
+ },
+ "selfint_room_kinds": {
+  "spike": 26,
+  "repeat": 3
+ },
+ "selfint_plan_main_kind": {
+  "spike": 26,
+  "repeat": 3
+ }
+}
+ALLDONE

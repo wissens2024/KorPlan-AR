@@ -1,0 +1,78 @@
+tK42|-|$P scripts/train_wall_cycle.py $TR $BIG --epochs 100 --seed 42 --out ckpts/korplan_ar_k_grp_s42.pt
+tRK42|-|$P scripts/train_wall_cycle.py $TR $BIG --epochs 180 --seed 42 --resume ${R}_ep80.pt --out ckpts/korplan_ar_rk_grp_s42.pt
+pRshuf|-|$P scripts/train_wall_cycle.py --data data/staging/tokens_rplan_cornershuf/train.jsonl --vocab $RV $COMMON --country 1 $BIG --epochs 10 --diag-every 10 --ckpt-every 10 --seed 42 --out ckpts/korplan_ar_rshuf_s42.pt
+tK43|-|$P scripts/train_wall_cycle.py $TR $BIG --epochs 100 --seed 43 --out ckpts/korplan_ar_k_grp_s43.pt
+tRK43|-|$P scripts/train_wall_cycle.py $TR $BIG --epochs 180 --seed 43 --resume ${R}_ep80.pt --out ckpts/korplan_ar_rk_grp_s43.pt
+tK44|-|$P scripts/train_wall_cycle.py $TR $BIG --epochs 100 --seed 44 --out ckpts/korplan_ar_k_grp_s44.pt
+tRK44|-|$P scripts/train_wall_cycle.py $TR $BIG --epochs 180 --seed 44 --resume ${R}_ep80.pt --out ckpts/korplan_ar_rk_grp_s44.pt
+tK45|-|$P scripts/train_wall_cycle.py $TR $BIG --epochs 100 --seed 45 --out ckpts/korplan_ar_k_grp_s45.pt
+tRK45|-|$P scripts/train_wall_cycle.py $TR $BIG --epochs 180 --seed 45 --resume ${R}_ep80.pt --out ckpts/korplan_ar_rk_grp_s45.pt
+tK46|-|$P scripts/train_wall_cycle.py $TR $BIG --epochs 100 --seed 46 --out ckpts/korplan_ar_k_grp_s46.pt
+tKlong|tK42|$P scripts/train_wall_cycle.py $TR $BIG --epochs 300 --seed 42 --resume ckpts/korplan_ar_k_grp_s42_ep100.pt --out ckpts/korplan_ar_k_grp_s42_long.pt
+tRK46|-|$P scripts/train_wall_cycle.py $TR $BIG --epochs 180 --seed 46 --resume ${R}_ep80.pt --out ckpts/korplan_ar_rk_grp_s46.pt
+tKreg|-|$P scripts/train_wall_cycle.py $TR $BIG --weight-decay 0.1 --dropout 0.3 --epochs 100 --seed 42 --out ckpts/korplan_ar_k_grp_reg_s42.pt
+tKs21|-|$P scripts/train_wall_cycle.py $TR --d-model 384 --n-layer 12 --n-head 24 --dim-ff 1056 --epochs 100 --seed 42 --out ckpts/korplan_ar_k_grp_small21m_s42.pt
+tKs10|-|$P scripts/train_wall_cycle.py $TR --d-model 256 --n-layer 12 --n-head 16 --dim-ff 704 --epochs 100 --seed 42 --out ckpts/korplan_ar_k_grp_small10m_s42.pt
+tRKshuf10|pRshuf|$P scripts/train_wall_cycle.py $TR $BIG --epochs 110 --seed 42 --resume ckpts/korplan_ar_rshuf_s42_ep10.pt --out ckpts/korplan_ar_rk_grp_rshuf10_s42.pt
+pRsub10|-|$P scripts/train_wall_cycle.py --data data/staging/tokens_rplan_sub10/train.jsonl --vocab $RV $COMMON --country 1 $BIG --epochs 100 --diag-every 50 --ckpt-every 50 --seed 42 --out ckpts/korplan_ar_rsub10_s42.pt
+tRK_r10|-|$P scripts/train_wall_cycle.py $TR $BIG --epochs 110 --seed 42 --resume ${R}_ep10.pt --out ckpts/korplan_ar_rk_grp_r10_s42.pt
+tRK_r20|-|$P scripts/train_wall_cycle.py $TR $BIG --epochs 120 --seed 42 --resume ${R}_ep20.pt --out ckpts/korplan_ar_rk_grp_r20_s42.pt
+tRKlong|tRK42|$P scripts/train_wall_cycle.py $TR $BIG --epochs 380 --seed 42 --resume ckpts/korplan_ar_rk_grp_s42_ep180.pt --out ckpts/korplan_ar_rk_grp_s42_long.pt
+tRK_r40|-|$P scripts/train_wall_cycle.py $TR $BIG --epochs 140 --seed 42 --resume ${R}_ep40.pt --out ckpts/korplan_ar_rk_grp_r40_s42.pt
+tRKsub10|pRsub10|$P scripts/train_wall_cycle.py $TR $BIG --epochs 200 --seed 42 --resume ckpts/korplan_ar_rsub10_s42_ep100.pt --out ckpts/korplan_ar_rk_grp_rsub10_s42.pt
+t_ptfull|-|$P scripts/train_wall_cycle.py $TR $BIG --init-from ${R}_ep80.pt  --epochs 100 --seed 42 --out ckpts/korplan_ar_rk_grp_ptfull_s42.pt
+t_ptnoemb|-|$P scripts/train_wall_cycle.py $TR $BIG --init-from ${R}_ep80.pt --init-skip-embed --epochs 100 --seed 42 --out ckpts/korplan_ar_rk_grp_ptnoemb_s42.pt
+t_ptlow12|-|$P scripts/train_wall_cycle.py $TR $BIG --init-from ${R}_ep80.pt --init-layers 12 --epochs 100 --seed 42 --out ckpts/korplan_ar_rk_grp_ptlow12_s42.pt
+eK42|tK42|ge korplan_ar_k_grp_s42_ep80; ge korplan_ar_k_grp_s42_ep100
+eRK42|tRK42|ge korplan_ar_rk_grp_s42_ep180
+xK42|tK42|TAG=_xmask ge korplan_ar_k_grp_s42_ep80 --xmask
+xRK42|tRK42|TAG=_xmask ge korplan_ar_rk_grp_s42_ep180 --xmask
+eK43|tK43|ge korplan_ar_k_grp_s43_ep80; ge korplan_ar_k_grp_s43_ep100
+eRK43|tRK43|ge korplan_ar_rk_grp_s43_ep180
+eK44|tK44|ge korplan_ar_k_grp_s44_ep80; ge korplan_ar_k_grp_s44_ep100
+eRK44|tRK44|ge korplan_ar_rk_grp_s44_ep180
+eK45|tK45|ge korplan_ar_k_grp_s45_ep80; ge korplan_ar_k_grp_s45_ep100
+eRK45|tRK45|ge korplan_ar_rk_grp_s45_ep180
+eK46|tK46|ge korplan_ar_k_grp_s46_ep80; ge korplan_ar_k_grp_s46_ep100
+eRK46|tRK46|ge korplan_ar_rk_grp_s46_ep180
+eRKshuf10|tRKshuf10|ge korplan_ar_rk_grp_rshuf10_s42_ep110
+eRK_r10|tRK_r10|ge korplan_ar_rk_grp_r10_s42_ep110
+eRK_r20|tRK_r20|ge korplan_ar_rk_grp_r20_s42_ep120
+eRK_r40|tRK_r40|ge korplan_ar_rk_grp_r40_s42_ep140
+eRKsub10|tRKsub10|ge korplan_ar_rk_grp_rsub10_s42_ep200
+eKlong|tKlong|ge korplan_ar_k_grp_s42_long_ep180; ge korplan_ar_k_grp_s42_long_ep300
+cKlong|tKlong|ge korplan_ar_k_grp_s42_long_ep140; ge korplan_ar_k_grp_s42_long_ep240
+eRKlong|tRKlong|ge korplan_ar_rk_grp_s42_long_ep260; ge korplan_ar_rk_grp_s42_long_ep380
+cRKlong|tRKlong|ge korplan_ar_rk_grp_s42_long_ep220; ge korplan_ar_rk_grp_s42_long_ep320
+eKs10|tKs10|ge korplan_ar_k_grp_small10m_s42_ep80; ge korplan_ar_k_grp_small10m_s42_ep100
+eKs21|tKs21|ge korplan_ar_k_grp_small21m_s42_ep80; ge korplan_ar_k_grp_small21m_s42_ep100
+eKreg|tKreg|ge korplan_ar_k_grp_reg_s42_ep80; ge korplan_ar_k_grp_reg_s42_ep100
+e_ptfull|t_ptfull|ge korplan_ar_rk_grp_ptfull_s42_ep100
+e_ptnoemb|t_ptnoemb|ge korplan_ar_rk_grp_ptnoemb_s42_ep100
+e_ptlow12|t_ptlow12|ge korplan_ar_rk_grp_ptlow12_s42_ep100
+sT0.8k40|tRK42|TAG=_T0.8k40 ge korplan_ar_rk_grp_s42_ep180 --temperature 0.8 --top-k 40
+sT1.2k40|tRK42|TAG=_T1.2k40 ge korplan_ar_rk_grp_s42_ep180 --temperature 1.2 --top-k 40
+sT1.0k20|tRK42|TAG=_T1.0k20 ge korplan_ar_rk_grp_s42_ep180 --temperature 1.0 --top-k 20
+sT1.0k0|tRK42|TAG=_T1.0k0 ge korplan_ar_rk_grp_s42_ep180 --temperature 1.0 --top-k 0
+cK|tK42|ge korplan_ar_k_grp_s42_ep40; ge korplan_ar_k_grp_s42_ep60
+cRK|tRK42|ge korplan_ar_rk_grp_s42_ep120; ge korplan_ar_rk_grp_s42_ep140; ge korplan_ar_rk_grp_s42_ep160
+eOrigK80|-|ge korplan_ar_k_gated_targetonly_ep80
+eOrigRK180|-|ge korplan_ar_rk_gated_seed42_roomperm_ep180
+tKlong43|-|$P scripts/train_wall_cycle.py $TR $BIG --epochs 300 --seed 43 --resume ckpts/korplan_ar_k_grp_s43_ep100.pt --out ckpts/korplan_ar_k_grp_s43_long.pt
+tRKlong43|-|$P scripts/train_wall_cycle.py $TR $BIG --epochs 380 --seed 43 --resume ckpts/korplan_ar_rk_grp_s43_ep180.pt --out ckpts/korplan_ar_rk_grp_s43_long.pt
+tKlong44|-|$P scripts/train_wall_cycle.py $TR $BIG --epochs 300 --seed 44 --resume ckpts/korplan_ar_k_grp_s44_ep100.pt --out ckpts/korplan_ar_k_grp_s44_long.pt
+tRKlong44|-|$P scripts/train_wall_cycle.py $TR $BIG --epochs 380 --seed 44 --resume ckpts/korplan_ar_rk_grp_s44_ep180.pt --out ckpts/korplan_ar_rk_grp_s44_long.pt
+tKlong45|-|$P scripts/train_wall_cycle.py $TR $BIG --epochs 300 --seed 45 --resume ckpts/korplan_ar_k_grp_s45_ep100.pt --out ckpts/korplan_ar_k_grp_s45_long.pt
+tRKlong45|-|$P scripts/train_wall_cycle.py $TR $BIG --epochs 380 --seed 45 --resume ckpts/korplan_ar_rk_grp_s45_ep180.pt --out ckpts/korplan_ar_rk_grp_s45_long.pt
+tKlong46|-|$P scripts/train_wall_cycle.py $TR $BIG --epochs 300 --seed 46 --resume ckpts/korplan_ar_k_grp_s46_ep100.pt --out ckpts/korplan_ar_k_grp_s46_long.pt
+tRKlong46|-|$P scripts/train_wall_cycle.py $TR $BIG --epochs 380 --seed 46 --resume ckpts/korplan_ar_rk_grp_s46_ep180.pt --out ckpts/korplan_ar_rk_grp_s46_long.pt
+eK42more|-|ge korplan_ar_k_grp_s42_long_ep260; ge korplan_ar_k_grp_s42_long_ep280
+eRK42more|-|ge korplan_ar_rk_grp_s42_long_ep340; ge korplan_ar_rk_grp_s42_long_ep360
+eKlong43|tKlong43|ge korplan_ar_k_grp_s43_long_ep300
+eRKlong43|tRKlong43|ge korplan_ar_rk_grp_s43_long_ep380
+eKlong44|tKlong44|ge korplan_ar_k_grp_s44_long_ep300
+eRKlong44|tRKlong44|ge korplan_ar_rk_grp_s44_long_ep380
+eKlong45|tKlong45|ge korplan_ar_k_grp_s45_long_ep300
+eRKlong45|tRKlong45|ge korplan_ar_rk_grp_s45_long_ep380
+eKlong46|tKlong46|ge korplan_ar_k_grp_s46_long_ep300
+eRKlong46|tRKlong46|ge korplan_ar_rk_grp_s46_long_ep380

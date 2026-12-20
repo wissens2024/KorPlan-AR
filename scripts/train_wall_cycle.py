@@ -125,6 +125,12 @@ def main():
                     help="방-permutation 증강(FMLM Table6) — 방 순서 무작위화로 일반화↑. 품질 레버.")
     ap.add_argument("--room-perm-prob", type=float, default=0.5,
                     help="permute 확률(0.5=절반은 면적내림차순 prior 보존, 절반은 셔플).")
+    # Buildings revision controls (defaults = original behaviour)
+    ap.add_argument("--init-from", default="", help="weights only from a checkpoint (fresh optimizer, epoch 1)")
+    ap.add_argument("--init-skip-embed", action="store_true", help="with --init-from: keep token embedding/head random")
+    ap.add_argument("--init-layers", type=int, default=-1, help="with --init-from: copy only blocks 0..N-1 (-1 = all)")
+    ap.add_argument("--dropout", type=float, default=0.1, help="embedding dropout of WallCycleLM (default 0.1)")
+    ap.add_argument("--weight-decay", type=float, default=0.01)
     args = ap.parse_args()
 
     if args.seed > 0:                                # 재현성(같은 시드=같은 모델=같은 수치)
@@ -176,12 +182,20 @@ def main():
         dim_ff = args.dim_ff
     model = WallCycleLM(vocab["size"], d_model=args.d_model, n_layer=args.n_layer,
                         n_head=args.n_head, max_len=args.max_len, dim_ff=dim_ff,
-                        grad_ckpt=args.grad_ckpt).to(dev)
+                        grad_ckpt=args.grad_ckpt, dropout=args.dropout).to(dev)
     if ckpt:
         model.load_state_dict(ckpt["model"])
+    if args.init_from:
+        src = torch.load(args.init_from, map_location=dev)["model"]; own = model.state_dict(); n_cp = 0
+        for k, v in src.items():
+            if args.init_skip_embed and (k.startswith("tok.") or k.startswith("head.")): continue
+            if k.startswith("blocks.") and args.init_layers >= 0 and int(k.split(".")[1]) >= args.init_layers: continue
+            if k in own and own[k].shape == v.shape: own[k] = v; n_cp += 1
+        model.load_state_dict(own)
+        print(f"[init-from] {args.init_from}: {n_cp}/{len(own)} tensors copied (skip_embed={args.init_skip_embed}, layers={args.init_layers})", flush=True)
     nparam = sum(p.numel() for p in model.parameters())
     print(f"[model] {nparam/1e6:.1f}M params, d={args.d_model} L={args.n_layer} | grad_ckpt={args.grad_ckpt} amp={args.amp} dim_ff={dim_ff}")
-    opt = torch.optim.AdamW(model.parameters(), lr=args.lr, weight_decay=0.01)
+    opt = torch.optim.AdamW(model.parameters(), lr=args.lr, weight_decay=args.weight_decay)
     if ckpt and isinstance(ckpt, dict) and "opt" in ckpt:
         try:
             opt.load_state_dict(ckpt["opt"]); print("[init] 옵티마이저 상태 복원")

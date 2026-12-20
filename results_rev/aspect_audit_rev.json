@@ -1,0 +1,36 @@
+{
+ "n": 492,
+ "with_bbox_px": 492,
+ "aspect_long_over_short": {
+  "p10": 1.0833155990636303,
+  "median": 1.4642464468808825,
+  "p90": 1.606348472157532
+ },
+ "aspect_ge_1_2_pct": 78.65853658536585,
+ "aspect_ge_1_5_pct": 47.764227642276424,
+ "width_m_84": {
+  "p10": 9.893167070398388,
+  "median": 13.29275937395401,
+  "p90": 15.251802574299562
+ },
+ "height_m_84": {
+  "p10": 8.410166951592595,
+  "median": 10.217293720240894,
+  "p90": 12.888169240027459
+ },
+ "L_m_84": {
+  "p10": 11.787931039458247,
+  "median": 13.618842748506488,
+  "p90": 15.32649162739235
+ },
+ "tau002_m_at_median_L": 0.27237685497012976,
+ "tau001_m_at_median_L": 0.13618842748506488,
+ "grouped_train_orientation": {
+  "n": 1889,
+  "width_gt_height_pct": 68.8,
+  "W_over_H_median": 1.22,
+  "W_over_H_p10": 0.75,
+  "W_over_H_p90": 1.63
+ },
+ "serialized_frame": "tokens_korean_gated(_grouped): canonicalize quantizes x and y separately to bbox_px (tight room bbox), so every plan spans 124-128 cells on both axes (aspect and orientation not encoded); RPLAN tokens use a fixed frame (aspect preserved)"
+}

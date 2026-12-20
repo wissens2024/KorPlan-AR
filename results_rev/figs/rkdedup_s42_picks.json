@@ -1,0 +1,29 @@
+{
+ "accepted": [],
+ "corrected": [
+  9,
+  12,
+  13,
+  25
+ ],
+ "failed_selfint": [
+  4,
+  6
+ ],
+ "failed_connect": [
+  10,
+  14
+ ],
+ "failed_footprint": [
+  137,
+  188
+ ],
+ "accepted_near": [
+  0,
+  1
+ ],
+ "accepted_novel": [
+  15,
+  51
+ ]
+}

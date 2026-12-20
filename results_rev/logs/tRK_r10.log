@@ -1,0 +1,25 @@
+[seed] 고정 seed=42 (torch/cuda/numpy/random) — 재현 가능 학습
+[room-perm] 방-permutation 증강 ON (p=0.5)
+scripts/train_wall_cycle.py:162: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ckpt = torch.load(ckpt_path, map_location=dev)
+scripts/train_wall_cycle.py:203: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = torch.cuda.amp.GradScaler(enabled=args.amp)
+[data] 1889 seqs, vocab=520, device=cuda
+[CKPT-DEBUG] dim_ff=1408 from mlp_w1_shape=torch.Size([1408, 512])
+[ckpt] ckpts/korplan_ar_r_roomperm_seed42_ep10.pt → d=512 L=24 H=32 dim_ff=1408, ep11부터
+[model] 77.6M params, d=512 L=24 | grad_ckpt=True amp=True dim_ff=1408
+[init] 옵티마이저 상태 복원
+[constrained] decoding 마스크 ON (ADR-0012 §3)
+[DEBUG] ep11~110 학습 루프 시작
+ep  20 loss 1.0921 | valid 0.062 uniq 1.0 rooms~14.7(max23)
+  [ckpt] ep20 → ckpts/korplan_ar_rk_grp_r10_s42_ep20.pt
+ep  40 loss 0.3139 | valid 0.078 uniq 1.0 rooms~14.6(max20)
+  [ckpt] ep40 → ckpts/korplan_ar_rk_grp_r10_s42_ep40.pt
+ep  60 loss 0.1763 | valid 0.344 uniq 1.0 rooms~14.1(max20)
+  [ckpt] ep60 → ckpts/korplan_ar_rk_grp_r10_s42_ep60.pt
+ep  80 loss 0.1364 | valid 0.656 uniq 1.0 rooms~14.2(max22)
+  [ckpt] ep80 → ckpts/korplan_ar_rk_grp_r10_s42_ep80.pt
+ep 100 loss 0.1174 | valid 0.609 uniq 1.0 rooms~14.2(max21)
+  [ckpt] ep100 → ckpts/korplan_ar_rk_grp_r10_s42_ep100.pt
+ep 110 loss 0.1088 | valid 0.609 uniq 1.0 rooms~14.8(max25)
+  [ckpt] ep110 → ckpts/korplan_ar_rk_grp_r10_s42_ep110.pt

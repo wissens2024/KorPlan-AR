@@ -1,0 +1,122 @@
+{
+ "val": {
+  "plans": {
+   "n": 492,
+   "fail_L1_incl_master": 329,
+   "fail_L1_as_submitted": 222
+  },
+  "rooms": {
+   "hab_rooms": 2011,
+   "hab_rooms_안방": 397,
+   "hab_with_window": 1382,
+   "hab_with_window_안방": 182,
+   "hab_rooms_침실": 1120,
+   "hab_with_window_침실": 832,
+   "hab_rooms_거실": 494,
+   "hab_with_window_거실": 368,
+   "no_window_거실": 126,
+   "no_window_linked_to_balcony": 480,
+   "no_window_linked_to_balcony_with_window": 418,
+   "balcony_link_via_open": 427,
+   "no_window_침실": 288,
+   "no_window_no_balcony_link": 149,
+   "no_window_no_balcony_role_침실": 86,
+   "no_window_안방": 215,
+   "balcony_link_via_door": 88,
+   "no_window_no_balcony_role_안방": 27,
+   "no_window_no_balcony_role_거실": 36
+  },
+  "windows_by_room_type": {
+   "발코니": 2196,
+   "침실": 885,
+   "거실": 484,
+   "실외기실": 418,
+   "주방": 345,
+   "안방": 210,
+   "드레스룸": 112,
+   "복도": 83,
+   "대피공간": 58,
+   "다목적공간": 42,
+   "기타": 31,
+   "테라스": 10
+  },
+  "rooms_by_type": {
+   "침실": 1120,
+   "발코니": 1098,
+   "복도": 550,
+   "주방": 500,
+   "욕실": 495,
+   "거실": 494,
+   "현관": 491,
+   "화장실": 481,
+   "드레스룸": 431,
+   "실외기실": 423,
+   "안방": 397,
+   "기타": 290,
+   "전실": 83,
+   "다목적공간": 75,
+   "대피공간": 55,
+   "알파룸": 21
+  }
+ },
+ "samples": {
+  "plans": {
+   "n": 1000,
+   "fail_L1_incl_master": 756,
+   "fail_L1_as_submitted": 631
+  },
+  "rooms": {
+   "hab_rooms": 4033,
+   "hab_rooms_침실": 2272,
+   "hab_with_window": 2302,
+   "hab_with_window_침실": 1330,
+   "hab_rooms_거실": 1002,
+   "hab_with_window_거실": 625,
+   "hab_rooms_안방": 759,
+   "hab_with_window_안방": 347,
+   "no_window_침실": 942,
+   "no_window_linked_to_balcony": 1063,
+   "no_window_linked_to_balcony_with_window": 766,
+   "balcony_link_via_open": 1082,
+   "no_window_안방": 412,
+   "no_window_no_balcony_link": 668,
+   "no_window_no_balcony_role_안방": 119,
+   "no_window_no_balcony_role_침실": 423,
+   "no_window_거실": 377,
+   "no_window_no_balcony_role_거실": 126,
+   "balcony_link_via_door": 154
+  },
+  "windows_by_room_type": {
+   "발코니": 3226,
+   "침실": 1477,
+   "거실": 763,
+   "주방": 562,
+   "실외기실": 557,
+   "안방": 429,
+   "드레스룸": 208,
+   "기타": 122,
+   "다목적공간": 109,
+   "복도": 97,
+   "대피공간": 50,
+   "욕실": 49
+  },
+  "rooms_by_type": {
+   "발코니": 2381,
+   "침실": 2272,
+   "화장실": 1052,
+   "주방": 1022,
+   "복도": 1020,
+   "거실": 1002,
+   "현관": 983,
+   "기타": 825,
+   "욕실": 812,
+   "드레스룸": 789,
+   "안방": 759,
+   "실외기실": 679,
+   "다목적공간": 211,
+   "전실": 187,
+   "대피공간": 78,
+   "알파룸": 43
+  }
+ }
+}

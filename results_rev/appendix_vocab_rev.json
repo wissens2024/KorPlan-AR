@@ -1,0 +1,233 @@
+{
+ "classes": {
+  "special": {
+   "first": 0,
+   "last": 8,
+   "n": 9
+  },
+  "meta": {
+   "first": 9,
+   "last": 17,
+   "n": 9
+  },
+  "scope": {
+   "first": 18,
+   "last": 19,
+   "n": 2
+  },
+  "units": {
+   "first": 20,
+   "last": 28,
+   "n": 9
+  },
+  "coord": {
+   "first": 29,
+   "last": 157,
+   "n": 129
+  },
+  "cref": {
+   "first": 158,
+   "last": 413,
+   "n": 256
+  },
+  "role": {
+   "first": 414,
+   "last": 438,
+   "n": 25
+  },
+  "pos": {
+   "first": 439,
+   "last": 455,
+   "n": 17
+  },
+  "room": {
+   "first": 456,
+   "last": 519,
+   "n": 64
+  }
+ },
+ "size": 520,
+ "grid": 128,
+ "seq_len_grouped": {
+  "train": {
+   "n": 1889,
+   "mean": 322.1,
+   "median": 326,
+   "max": 570,
+   "min": 62
+  },
+  "val": {
+   "n": 492,
+   "mean": 338.7,
+   "median": 349.0,
+   "max": 501,
+   "min": 81
+  },
+  "test": {
+   "n": 541,
+   "mean": 336.4,
+   "median": 346,
+   "max": 503,
+   "min": 169
+  }
+ },
+ "toy_tokens": [
+  0,
+  9,
+  12,
+  15,
+  18,
+  21,
+  2,
+  29,
+  29,
+  29,
+  77,
+  29,
+  93,
+  93,
+  29,
+  93,
+  77,
+  157,
+  29,
+  157,
+  77,
+  157,
+  93,
+  3,
+  414,
+  158,
+  161,
+  162,
+  159,
+  5,
+  416,
+  161,
+  163,
+  164,
+  162,
+  5,
+  420,
+  159,
+  162,
+  164,
+  165,
+  160,
+  5,
+  4,
+  6,
+  161,
+  162,
+  447,
+  456,
+  457,
+  8,
+  456,
+  458,
+  7,
+  165,
+  160,
+  447,
+  1
+ ],
+ "toy_annotated": "<BOS> <META:KR> <META:apartment> <META:korean_13cat> <SCOPE:unit> <UNITS:1> <CORNERS> <C:0> <C:0> <C:0> <C:48> <C:0> <C:64> <C:64> <C:0> <C:64> <C:48> <C:128> <C:0> <C:128> <C:48> <C:128> <C:64> <ROOMS> <ROLE:living> <CREF:0> <CREF:3> <CREF:4> <CREF:1> <ROOM_END> <ROLE:bedroom> <CREF:3> <CREF:5> <CREF:6> <CREF:4> <ROOM_END> <ROLE:balcony> <CREF:1> <CREF:4> <CREF:6> <CREF:7> <CREF:2> <ROOM_END> <OPENINGS> <DOOR> <CREF:3> <CREF:4> <POS:8> <ROOM:0> <ROOM:1> <OPEN> <ROOM:0> <ROOM:2> <WINDOW> <CREF:7> <CREF:2> <POS:8> <EOS>",
+ "toy_roundtrip": {
+  "corners": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    48
+   ],
+   [
+    0,
+    64
+   ],
+   [
+    64,
+    0
+   ],
+   [
+    64,
+    48
+   ],
+   [
+    128,
+    0
+   ],
+   [
+    128,
+    48
+   ],
+   [
+    128,
+    64
+   ]
+  ],
+  "rooms": [
+   [
+    "거실",
+    [
+     0,
+     3,
+     4,
+     1
+    ]
+   ],
+   [
+    "침실",
+    [
+     3,
+     5,
+     6,
+     4
+    ]
+   ],
+   [
+    "발코니",
+    [
+     1,
+     4,
+     6,
+     7,
+     2
+    ]
+   ]
+  ],
+  "openings": [
+   {
+    "kind": "door",
+    "edge": [
+     3,
+     4
+    ],
+    "rooms": [
+     0,
+     1
+    ],
+    "pos": 8
+   },
+   {
+    "kind": "open",
+    "edge": null,
+    "rooms": [
+     0,
+     2
+    ],
+    "pos": 0
+   },
+   {
+    "kind": "window",
+    "edge": [
+     7,
+     2
+    ],
+    "rooms": [],
+    "pos": 8
+   }
+  ]
+ }
+}

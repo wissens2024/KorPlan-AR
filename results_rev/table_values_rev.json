@@ -1,0 +1,2290 @@
+{
+ "korplan_ar_k_grp_s42_ep80": {
+  "geo": {
+   "n": 1000,
+   "decoded": 99.9,
+   "conn0": 58.1,
+   "conn2": 62.8,
+   "door_conn": 52.5,
+   "selfint_free": 11.9,
+   "overlap_pass": 31.7,
+   "geo_clean": 10.4,
+   "drawable2": 9.2,
+   "drawable0": 8.8,
+   "drawable_door_and2": 5.1,
+   "selfint_main": {
+    "repeat": 616,
+    "spike": 251,
+    "degenerate": 3,
+    "cross": 10
+   },
+   "selfint_rooms": {
+    "repeat": 3904,
+    "spike": 1973,
+    "cross": 320,
+    "degenerate": 96
+   }
+  },
+  "rules_rev": {
+   "L12_opening": {
+    "applicable_before": 998,
+    "pass_before": 17.7,
+    "applicable_after": 998,
+    "pass_after": 78.9
+   },
+   "L12_own_window": {
+    "applicable_before": 998,
+    "pass_before": 9.7,
+    "applicable_after": 998,
+    "pass_after": 49.5
+   },
+   "L3_egress": {
+    "applicable_before": 999,
+    "pass_before": 51.6,
+    "applicable_after": 999,
+    "pass_after": 98.2
+   },
+   "L4_bedroom": {
+    "applicable_before": 997,
+    "pass_before": 32.3,
+    "applicable_after": 997,
+    "pass_after": 32.2
+   },
+   "L5_dwelling": {
+    "applicable_before": 999,
+    "pass_before": 100.0,
+    "applicable_after": 999,
+    "pass_after": 100.0
+   },
+   "L6_refuge": {
+    "applicable_before": 32,
+    "pass_before": 65.6,
+    "applicable_after": 32,
+    "pass_after": 65.6
+   }
+  },
+  "C_before": 3.0,
+  "C_after": 8.1,
+  "C_after_wilson": [
+   6.6,
+   10.0
+  ],
+  "C_after_ED_B95": [
+   12.3,
+   36
+  ],
+  "drawable_wilson": [
+   7.6,
+   11.2
+  ],
+  "drawable_ED_B95": [
+   10.9,
+   32
+  ],
+  "C_area84": 6.7,
+  "C_novel": 5.8,
+  "C_geo": {
+   "before": 0.3,
+   "after": 7.3
+  },
+  "links_not_geometric_pct": 58.4,
+  "targeted_actions": {
+   "window_ok": 1488,
+   "egress_door_ok": 956,
+   "window_failed": 269,
+   "balcony_door_ok": 84,
+   "egress_door_failed": 31,
+   "entrance_failed": 1,
+   "entrance_ok": 26
+  },
+  "plans_edited": 89.1,
+  "hab_no_ext_wall": 33.5,
+  "cost": {
+   "gen_seconds_per_1000": 1518,
+   "acceptance": "C",
+   "seconds_per_accepted": 18.7,
+   "energy_Wh_per_accepted_at_power_limit": 1.3,
+   "peak_mem_mb": 1457,
+   "sampler": "kv_cache"
+  },
+  "nov": {
+   "generated_all": {
+    "n": 999,
+    "near_label_ge0.99": 3.1,
+    "near_label_open_ge0.99": 3.0,
+    "graph_exact": 0.2,
+    "near_label_open_and_graph_exact": 0.0,
+    "exact_token_copy": 0.0,
+    "median_label": 0.4186,
+    "median_label_open": 0.4093,
+    "median_graph_cos": 0.5949
+   },
+   "generated_drawable_tau0.02": {
+    "n": 92,
+    "near_label_ge0.99": 26.1,
+    "near_label_open_ge0.99": 25.0,
+    "graph_exact": 0.0,
+    "near_label_open_and_graph_exact": 0.0,
+    "exact_token_copy": 0.0,
+    "median_label": 0.92335,
+    "median_label_open": 0.92255,
+    "median_graph_cos": 0.59775
+   },
+   "generated_drawable_tau0.02_novel_count": 69,
+   "diversity_drawable_tau0.02": {
+    "n": 92,
+    "distinct_layouts_label_open": 89,
+    "distinct_graphs": 92,
+    "mean_pairwise_graph_cos": 0.2513
+   },
+   "validation_ground_truth": {
+    "n": 491,
+    "near_label_ge0.99": 0.0,
+    "near_label_open_ge0.99": 0.0,
+    "graph_exact": 2.0,
+    "near_label_open_and_graph_exact": 0.0,
+    "exact_token_copy": 0.0,
+    "median_label": 0.8937,
+    "median_label_open": 0.8579,
+    "median_graph_cos": 0.599
+   }
+  }
+ },
+ "korplan_ar_k_grp_s42_ep100": {
+  "geo": {
+   "n": 1000,
+   "decoded": 99.7,
+   "conn0": 63.9,
+   "conn2": 67.7,
+   "door_conn": 48.0,
+   "selfint_free": 23.3,
+   "overlap_pass": 45.2,
+   "geo_clean": 22.4,
+   "drawable2": 20.2,
+   "drawable0": 19.4,
+   "drawable_door_and2": 12.4,
+   "selfint_main": {
+    "spike": 225,
+    "repeat": 524,
+    "cross": 12,
+    "degenerate": 3
+   },
+   "selfint_rooms": {
+    "repeat": 3107,
+    "spike": 1518,
+    "cross": 276,
+    "degenerate": 70
+   }
+  },
+  "rules_rev": {
+   "L12_opening": {
+    "applicable_before": 997,
+    "pass_before": 25.2,
+    "applicable_after": 997,
+    "pass_after": 79.5
+   },
+   "L12_own_window": {
+    "applicable_before": 997,
+    "pass_before": 14.3,
+    "applicable_after": 997,
+    "pass_after": 45.9
+   },
+   "L3_egress": {
+    "applicable_before": 997,
+    "pass_before": 47.8,
+    "applicable_after": 997,
+    "pass_after": 99.1
+   },
+   "L4_bedroom": {
+    "applicable_before": 997,
+    "pass_before": 39.4,
+    "applicable_after": 997,
+    "pass_after": 39.4
+   },
+   "L5_dwelling": {
+    "applicable_before": 997,
+    "pass_before": 100.0,
+    "applicable_after": 997,
+    "pass_after": 100.0
+   },
+   "L6_refuge": {
+    "applicable_before": 46,
+    "pass_before": 45.7,
+    "applicable_after": 46,
+    "pass_after": 45.7
+   }
+  },
+  "C_before": 7.3,
+  "C_after": 17.6,
+  "C_after_wilson": [
+   15.4,
+   20.1
+  ],
+  "C_after_ED_B95": [
+   5.7,
+   16
+  ],
+  "drawable_wilson": [
+   17.8,
+   22.8
+  ],
+  "drawable_ED_B95": [
+   5.0,
+   14
+  ],
+  "C_area84": 13.3,
+  "C_novel": 8.2,
+  "C_geo": {
+   "before": 3.2,
+   "after": 16.8
+  },
+  "links_not_geometric_pct": 55.2,
+  "targeted_actions": {
+   "window_ok": 1340,
+   "window_failed": 261,
+   "egress_door_ok": 1116,
+   "balcony_door_ok": 88,
+   "egress_door_failed": 23,
+   "entrance_ok": 19
+  },
+  "plans_edited": 85.7,
+  "hab_no_ext_wall": 34.0,
+  "cost": {
+   "gen_seconds_per_1000": 1476,
+   "acceptance": "C",
+   "seconds_per_accepted": 8.4,
+   "energy_Wh_per_accepted_at_power_limit": 0.58,
+   "peak_mem_mb": 1457,
+   "sampler": "kv_cache"
+  },
+  "nov": {
+   "generated_all": {
+    "n": 997,
+    "near_label_ge0.99": 12.3,
+    "near_label_open_ge0.99": 11.3,
+    "graph_exact": 2.6,
+    "near_label_open_and_graph_exact": 2.0,
+    "exact_token_copy": 1.5,
+    "median_label": 0.5977,
+    "median_label_open": 0.6054,
+    "median_graph_cos": 0.5966
+   },
+   "generated_drawable_tau0.02": {
+    "n": 202,
+    "near_label_ge0.99": 52.5,
+    "near_label_open_ge0.99": 48.5,
+    "graph_exact": 8.4,
+    "near_label_open_and_graph_exact": 7.9,
+    "exact_token_copy": 5.9,
+    "median_label": 1.0,
+    "median_label_open": 0.9874499999999999,
+    "median_graph_cos": 0.6162000000000001
+   },
+   "generated_drawable_tau0.02_novel_count": 103,
+   "diversity_drawable_tau0.02": {
+    "n": 202,
+    "distinct_layouts_label_open": 195,
+    "distinct_graphs": 202,
+    "mean_pairwise_graph_cos": 0.2509
+   },
+   "validation_ground_truth": {
+    "n": 491,
+    "near_label_ge0.99": 0.0,
+    "near_label_open_ge0.99": 0.0,
+    "graph_exact": 2.0,
+    "near_label_open_and_graph_exact": 0.0,
+    "exact_token_copy": 0.0,
+    "median_label": 0.8937,
+    "median_label_open": 0.8579,
+    "median_graph_cos": 0.599
+   }
+  }
+ },
+ "korplan_ar_rk_grp_s42_ep180": {
+  "geo": {
+   "n": 1000,
+   "decoded": 99.8,
+   "conn0": 80.8,
+   "conn2": 84.1,
+   "door_conn": 45.3,
+   "selfint_free": 46.8,
+   "overlap_pass": 76.2,
+   "geo_clean": 45.2,
+   "drawable2": 42.0,
+   "drawable0": 40.9,
+   "drawable_door_and2": 28.3,
+   "selfint_main": {
+    "spike": 229,
+    "repeat": 288,
+    "degenerate": 3,
+    "cross": 10
+   },
+   "selfint_rooms": {
+    "spike": 820,
+    "repeat": 1276,
+    "cross": 143,
+    "degenerate": 43
+   }
+  },
+  "rules_rev": {
+   "L12_opening": {
+    "applicable_before": 998,
+    "pass_before": 51.5,
+    "applicable_after": 998,
+    "pass_after": 90.2
+   },
+   "L12_own_window": {
+    "applicable_before": 998,
+    "pass_before": 23.7,
+    "applicable_after": 998,
+    "pass_after": 45.3
+   },
+   "L3_egress": {
+    "applicable_before": 998,
+    "pass_before": 45.1,
+    "applicable_after": 998,
+    "pass_after": 98.6
+   },
+   "L4_bedroom": {
+    "applicable_before": 998,
+    "pass_before": 55.8,
+    "applicable_after": 998,
+    "pass_after": 55.8
+   },
+   "L5_dwelling": {
+    "applicable_before": 998,
+    "pass_before": 100.0,
+    "applicable_after": 998,
+    "pass_after": 100.0
+   },
+   "L6_refuge": {
+    "applicable_before": 57,
+    "pass_before": 56.1,
+    "applicable_after": 57,
+    "pass_after": 56.1
+   }
+  },
+  "C_before": 22.1,
+  "C_after": 39.8,
+  "C_after_wilson": [
+   36.8,
+   42.9
+  ],
+  "C_after_ED_B95": [
+   2.5,
+   6
+  ],
+  "drawable_wilson": [
+   39.0,
+   45.1
+  ],
+  "drawable_ED_B95": [
+   2.4,
+   6
+  ],
+  "C_area84": 31.6,
+  "C_novel": 11.4,
+  "C_geo": {
+   "before": 16.4,
+   "after": 39.4
+  },
+  "links_not_geometric_pct": 26.0,
+  "targeted_actions": {
+   "egress_door_ok": 1255,
+   "window_ok": 838,
+   "balcony_door_ok": 50,
+   "window_failed": 120,
+   "entrance_ok": 22,
+   "egress_door_failed": 31
+  },
+  "plans_edited": 70.2,
+  "hab_no_ext_wall": 23.8,
+  "cost": {
+   "gen_seconds_per_1000": 1238,
+   "acceptance": "C",
+   "seconds_per_accepted": 3.1,
+   "energy_Wh_per_accepted_at_power_limit": 0.22,
+   "peak_mem_mb": 1457,
+   "sampler": "kv_cache"
+  },
+  "nov": {
+   "generated_all": {
+    "n": 998,
+    "near_label_ge0.99": 33.2,
+    "near_label_open_ge0.99": 32.0,
+    "graph_exact": 12.2,
+    "near_label_open_and_graph_exact": 11.3,
+    "exact_token_copy": 7.0,
+    "median_label": 0.92405,
+    "median_label_open": 0.92435,
+    "median_graph_cos": 0.62425
+   },
+   "generated_drawable_tau0.02": {
+    "n": 420,
+    "near_label_ge0.99": 70.2,
+    "near_label_open_ge0.99": 68.1,
+    "graph_exact": 25.2,
+    "near_label_open_and_graph_exact": 24.3,
+    "exact_token_copy": 15.7,
+    "median_label": 1.0,
+    "median_label_open": 1.0,
+    "median_graph_cos": 0.7171
+   },
+   "generated_drawable_tau0.02_novel_count": 130,
+   "diversity_drawable_tau0.02": {
+    "n": 420,
+    "distinct_layouts_label_open": 361,
+    "distinct_graphs": 404,
+    "mean_pairwise_graph_cos": 0.2739
+   },
+   "validation_ground_truth": {
+    "n": 491,
+    "near_label_ge0.99": 0.0,
+    "near_label_open_ge0.99": 0.0,
+    "graph_exact": 2.0,
+    "near_label_open_and_graph_exact": 0.0,
+    "exact_token_copy": 0.0,
+    "median_label": 0.8937,
+    "median_label_open": 0.8579,
+    "median_graph_cos": 0.599
+   }
+  }
+ },
+ "korplan_ar_k_grp_s42_ep80_xmask": {
+  "geo": {
+   "n": 1000,
+   "decoded": 100.0,
+   "conn0": 75.0,
+   "conn2": 77.8,
+   "door_conn": 69.0,
+   "selfint_free": 23.5,
+   "overlap_pass": 18.9,
+   "geo_clean": 16.1,
+   "drawable2": 14.0,
+   "drawable0": 13.4,
+   "drawable_door_and2": 8.6,
+   "selfint_main": {
+    "repeat": 397,
+    "cross": 82,
+    "spike": 282,
+    "degenerate": 4
+   },
+   "selfint_rooms": {
+    "repeat": 2310,
+    "cross": 671,
+    "spike": 1555,
+    "degenerate": 34
+   }
+  },
+  "rules_rev": {
+   "L12_opening": {
+    "applicable_before": 1000,
+    "pass_before": 17.2,
+    "applicable_after": 1000,
+    "pass_after": 79.6
+   },
+   "L12_own_window": {
+    "applicable_before": 1000,
+    "pass_before": 10.1,
+    "applicable_after": 1000,
+    "pass_after": 52.5
+   },
+   "L3_egress": {
+    "applicable_before": 1000,
+    "pass_before": 66.7,
+    "applicable_after": 1000,
+    "pass_after": 99.4
+   },
+   "L4_bedroom": {
+    "applicable_before": 995,
+    "pass_before": 29.1,
+    "applicable_after": 995,
+    "pass_after": 28.9
+   },
+   "L5_dwelling": {
+    "applicable_before": 1000,
+    "pass_before": 100.0,
+    "applicable_after": 1000,
+    "pass_after": 100.0
+   },
+   "L6_refuge": {
+    "applicable_before": 32,
+    "pass_before": 75.0,
+    "applicable_after": 32,
+    "pass_after": 75.0
+   }
+  },
+  "C_before": 3.7,
+  "C_after": 12.0,
+  "C_after_wilson": [
+   10.1,
+   14.2
+  ],
+  "C_after_ED_B95": [
+   8.3,
+   24
+  ],
+  "drawable_wilson": [
+   12.0,
+   16.3
+  ],
+  "drawable_ED_B95": [
+   7.1,
+   20
+  ],
+  "C_area84": 9.0,
+  "C_novel": 9.4,
+  "C_geo": {
+   "before": 0.6,
+   "after": 11.1
+  },
+  "links_not_geometric_pct": 48.0,
+  "targeted_actions": {
+   "window_ok": 1479,
+   "window_failed": 256,
+   "egress_door_ok": 594,
+   "balcony_door_ok": 87,
+   "entrance_ok": 39,
+   "egress_door_failed": 26
+  },
+  "plans_edited": 88.8,
+  "hab_no_ext_wall": 32.3,
+  "cost": {
+   "gen_seconds_per_1000": 1764,
+   "acceptance": "C",
+   "seconds_per_accepted": 14.7,
+   "energy_Wh_per_accepted_at_power_limit": 1.02,
+   "peak_mem_mb": 1457,
+   "sampler": "kv_cache"
+  },
+  "nov": {
+   "generated_all": {
+    "n": 1000,
+    "near_label_ge0.99": 3.5,
+    "near_label_open_ge0.99": 3.3,
+    "graph_exact": 0.2,
+    "near_label_open_and_graph_exact": 0.2,
+    "exact_token_copy": 0.1,
+    "median_label": 0.39690000000000003,
+    "median_label_open": 0.38754999999999995,
+    "median_graph_cos": 0.5894
+   },
+   "generated_drawable_tau0.02": {
+    "n": 140,
+    "near_label_ge0.99": 20.7,
+    "near_label_open_ge0.99": 20.0,
+    "graph_exact": 1.4,
+    "near_label_open_and_graph_exact": 1.4,
+    "exact_token_copy": 0.7,
+    "median_label": 0.9029,
+    "median_label_open": 0.9037,
+    "median_graph_cos": 0.58815
+   },
+   "generated_drawable_tau0.02_novel_count": 112,
+   "diversity_drawable_tau0.02": {
+    "n": 140,
+    "distinct_layouts_label_open": 139,
+    "distinct_graphs": 140,
+    "mean_pairwise_graph_cos": 0.2476
+   },
+   "validation_ground_truth": {
+    "n": 491,
+    "near_label_ge0.99": 0.0,
+    "near_label_open_ge0.99": 0.0,
+    "graph_exact": 2.0,
+    "near_label_open_and_graph_exact": 0.0,
+    "exact_token_copy": 0.0,
+    "median_label": 0.8937,
+    "median_label_open": 0.8579,
+    "median_graph_cos": 0.599
+   }
+  }
+ },
+ "korplan_ar_rk_grp_s42_ep180_xmask": {
+  "geo": {
+   "n": 1000,
+   "decoded": 99.6,
+   "conn0": 80.7,
+   "conn2": 82.7,
+   "door_conn": 47.2,
+   "selfint_free": 63.8,
+   "overlap_pass": 58.3,
+   "geo_clean": 53.1,
+   "drawable2": 48.0,
+   "drawable0": 46.9,
+   "drawable_door_and2": 31.0,
+   "selfint_main": {
+    "cross": 60,
+    "repeat": 139,
+    "spike": 159
+   },
+   "selfint_rooms": {
+    "cross": 303,
+    "spike": 773,
+    "repeat": 851,
+    "degenerate": 36
+   }
+  },
+  "rules_rev": {
+   "L12_opening": {
+    "applicable_before": 996,
+    "pass_before": 47.5,
+    "applicable_after": 996,
+    "pass_after": 88.8
+   },
+   "L12_own_window": {
+    "applicable_before": 996,
+    "pass_before": 22.6,
+    "applicable_after": 996,
+    "pass_after": 44.2
+   },
+   "L3_egress": {
+    "applicable_before": 996,
+    "pass_before": 46.3,
+    "applicable_after": 996,
+    "pass_after": 99.0
+   },
+   "L4_bedroom": {
+    "applicable_before": 996,
+    "pass_before": 51.0,
+    "applicable_after": 996,
+    "pass_after": 51.0
+   },
+   "L5_dwelling": {
+    "applicable_before": 996,
+    "pass_before": 100.0,
+    "applicable_after": 996,
+    "pass_after": 100.0
+   },
+   "L6_refuge": {
+    "applicable_before": 59,
+    "pass_before": 72.9,
+    "applicable_after": 59,
+    "pass_after": 72.9
+   }
+  },
+  "C_before": 23.3,
+  "C_after": 45.6,
+  "C_after_wilson": [
+   42.5,
+   48.7
+  ],
+  "C_after_ED_B95": [
+   2.2,
+   5
+  ],
+  "drawable_wilson": [
+   44.9,
+   51.1
+  ],
+  "drawable_ED_B95": [
+   2.1,
+   5
+  ],
+  "C_area84": 34.3,
+  "C_novel": 17.0,
+  "C_geo": {
+   "before": 17.1,
+   "after": 45.1
+  },
+  "links_not_geometric_pct": 23.6,
+  "targeted_actions": {
+   "window_ok": 890,
+   "egress_door_ok": 1109,
+   "balcony_door_ok": 52,
+   "entrance_ok": 41,
+   "window_failed": 153,
+   "egress_door_failed": 10,
+   "entrance_failed": 1
+  },
+  "plans_edited": 70.2,
+  "hab_no_ext_wall": 24.8,
+  "cost": {
+   "gen_seconds_per_1000": 1732,
+   "acceptance": "C",
+   "seconds_per_accepted": 3.8,
+   "energy_Wh_per_accepted_at_power_limit": 0.26,
+   "peak_mem_mb": 1457,
+   "sampler": "kv_cache"
+  },
+  "nov": {
+   "generated_all": {
+    "n": 996,
+    "near_label_ge0.99": 33.3,
+    "near_label_open_ge0.99": 31.8,
+    "graph_exact": 12.7,
+    "near_label_open_and_graph_exact": 11.9,
+    "exact_token_copy": 8.0,
+    "median_label": 0.9077500000000001,
+    "median_label_open": 0.9104,
+    "median_graph_cos": 0.6126
+   },
+   "generated_drawable_tau0.02": {
+    "n": 480,
+    "near_label_ge0.99": 62.3,
+    "near_label_open_ge0.99": 60.2,
+    "graph_exact": 22.5,
+    "near_label_open_and_graph_exact": 22.3,
+    "exact_token_copy": 14.6,
+    "median_label": 1.0,
+    "median_label_open": 0.9976,
+    "median_graph_cos": 0.69645
+   },
+   "generated_drawable_tau0.02_novel_count": 190,
+   "diversity_drawable_tau0.02": {
+    "n": 480,
+    "distinct_layouts_label_open": 420,
+    "distinct_graphs": 461,
+    "mean_pairwise_graph_cos": 0.2665
+   },
+   "validation_ground_truth": {
+    "n": 491,
+    "near_label_ge0.99": 0.0,
+    "near_label_open_ge0.99": 0.0,
+    "graph_exact": 2.0,
+    "near_label_open_and_graph_exact": 0.0,
+    "exact_token_copy": 0.0,
+    "median_label": 0.8937,
+    "median_label_open": 0.8579,
+    "median_graph_cos": 0.599
+   }
+  }
+ },
+ "korplan_ar_rk_grp_s42_ep180_T1.2k40": {
+  "geo": {
+   "n": 1000,
+   "decoded": 99.9,
+   "conn0": 76.5,
+   "conn2": 79.7,
+   "door_conn": 38.9,
+   "selfint_free": 28.2,
+   "overlap_pass": 56.8,
+   "geo_clean": 27.0,
+   "drawable2": 25.5,
+   "drawable0": 25.0,
+   "drawable_door_and2": 17.1,
+   "selfint_main": {
+    "repeat": 405,
+    "spike": 297,
+    "cross": 9,
+    "degenerate": 6
+   },
+   "selfint_rooms": {
+    "spike": 1437,
+    "repeat": 2162,
+    "cross": 225,
+    "degenerate": 76
+   }
+  },
+  "rules_rev": {
+   "L12_opening": {
+    "applicable_before": 999,
+    "pass_before": 33.9,
+    "applicable_after": 999,
+    "pass_after": 86.8
+   },
+   "L12_own_window": {
+    "applicable_before": 999,
+    "pass_before": 15.6,
+    "applicable_after": 999,
+    "pass_after": 45.4
+   },
+   "L3_egress": {
+    "applicable_before": 999,
+    "pass_before": 38.8,
+    "applicable_after": 999,
+    "pass_after": 97.8
+   },
+   "L4_bedroom": {
+    "applicable_before": 999,
+    "pass_before": 45.1,
+    "applicable_after": 999,
+    "pass_after": 45.0
+   },
+   "L5_dwelling": {
+    "applicable_before": 999,
+    "pass_before": 100.0,
+    "applicable_after": 999,
+    "pass_after": 100.0
+   },
+   "L6_refuge": {
+    "applicable_before": 73,
+    "pass_before": 58.9,
+    "applicable_after": 73,
+    "pass_after": 58.9
+   }
+  },
+  "C_before": 11.3,
+  "C_after": 24.4,
+  "C_after_wilson": [
+   21.8,
+   27.2
+  ],
+  "C_after_ED_B95": [
+   4.1,
+   11
+  ],
+  "drawable_wilson": [
+   22.9,
+   28.3
+  ],
+  "drawable_ED_B95": [
+   3.9,
+   11
+  ],
+  "C_area84": 20.0,
+  "C_novel": 9.0,
+  "C_geo": {
+   "before": 7.8,
+   "after": 24.0
+  },
+  "links_not_geometric_pct": 33.3,
+  "targeted_actions": {
+   "egress_door_ok": 1544,
+   "window_ok": 1204,
+   "balcony_door_ok": 64,
+   "window_failed": 156,
+   "entrance_ok": 43,
+   "egress_door_failed": 34
+  },
+  "plans_edited": 80.5,
+  "hab_no_ext_wall": 25.4,
+  "cost": {
+   "gen_seconds_per_1000": 3223,
+   "acceptance": "C",
+   "seconds_per_accepted": 13.2,
+   "energy_Wh_per_accepted_at_power_limit": 0.92,
+   "peak_mem_mb": 1457,
+   "sampler": "kv_cache"
+  },
+  "nov": {
+   "generated_all": {
+    "n": 999,
+    "near_label_ge0.99": 19.7,
+    "near_label_open_ge0.99": 18.1,
+    "graph_exact": 5.0,
+    "near_label_open_and_graph_exact": 4.7,
+    "exact_token_copy": 3.0,
+    "median_label": 0.7882,
+    "median_label_open": 0.791,
+    "median_graph_cos": 0.5958
+   },
+   "generated_drawable_tau0.02": {
+    "n": 255,
+    "near_label_ge0.99": 65.5,
+    "near_label_open_ge0.99": 60.8,
+    "graph_exact": 18.0,
+    "near_label_open_and_graph_exact": 17.6,
+    "exact_token_copy": 11.8,
+    "median_label": 1.0,
+    "median_label_open": 0.9975,
+    "median_graph_cos": 0.6845
+   },
+   "generated_drawable_tau0.02_novel_count": 99,
+   "diversity_drawable_tau0.02": {
+    "n": 255,
+    "distinct_layouts_label_open": 238,
+    "distinct_graphs": 254,
+    "mean_pairwise_graph_cos": 0.265
+   },
+   "validation_ground_truth": {
+    "n": 491,
+    "near_label_ge0.99": 0.0,
+    "near_label_open_ge0.99": 0.0,
+    "graph_exact": 2.0,
+    "near_label_open_and_graph_exact": 0.0,
+    "exact_token_copy": 0.0,
+    "median_label": 0.8937,
+    "median_label_open": 0.8579,
+    "median_graph_cos": 0.599
+   }
+  }
+ },
+ "korplan_ar_k_grp_s42_long_ep300": {
+  "geo": {
+   "n": 1000,
+   "decoded": 99.7,
+   "conn0": 81.8,
+   "conn2": 86.2,
+   "door_conn": 73.4,
+   "selfint_free": 59.1,
+   "overlap_pass": 81.0,
+   "geo_clean": 57.3,
+   "drawable2": 53.0,
+   "drawable0": 50.8,
+   "drawable_door_and2": 44.0,
+   "selfint_main": {
+    "spike": 172,
+    "repeat": 226,
+    "cross": 8
+   },
+   "selfint_rooms": {
+    "spike": 644,
+    "repeat": 1033,
+    "cross": 115,
+    "degenerate": 21
+   }
+  },
+  "rules_rev": {
+   "L12_opening": {
+    "applicable_before": 997,
+    "pass_before": 45.8,
+    "applicable_after": 997,
+    "pass_after": 90.5
+   },
+   "L12_own_window": {
+    "applicable_before": 997,
+    "pass_before": 20.7,
+    "applicable_after": 997,
+    "pass_after": 42.5
+   },
+   "L3_egress": {
+    "applicable_before": 997,
+    "pass_before": 72.9,
+    "applicable_after": 997,
+    "pass_after": 99.1
+   },
+   "L4_bedroom": {
+    "applicable_before": 997,
+    "pass_before": 59.4,
+    "applicable_after": 997,
+    "pass_after": 59.4
+   },
+   "L5_dwelling": {
+    "applicable_before": 997,
+    "pass_before": 100.0,
+    "applicable_after": 997,
+    "pass_after": 100.0
+   },
+   "L6_refuge": {
+    "applicable_before": 78,
+    "pass_before": 56.4,
+    "applicable_after": 78,
+    "pass_after": 56.4
+   }
+  },
+  "C_before": 26.7,
+  "C_after": 48.8,
+  "C_after_wilson": [
+   45.7,
+   51.9
+  ],
+  "C_after_ED_B95": [
+   2.0,
+   5
+  ],
+  "drawable_wilson": [
+   49.9,
+   56.1
+  ],
+  "drawable_ED_B95": [
+   1.9,
+   4
+  ],
+  "C_area84": 35.7,
+  "C_novel": 12.5,
+  "C_geo": {
+   "before": 15.5,
+   "after": 46.8
+  },
+  "links_not_geometric_pct": 39.7,
+  "targeted_actions": {
+   "window_ok": 918,
+   "balcony_door_ok": 84,
+   "window_failed": 124,
+   "egress_door_ok": 476,
+   "entrance_ok": 11,
+   "egress_door_failed": 10
+  },
+  "plans_edited": 63.2,
+  "hab_no_ext_wall": 25.6,
+  "cost": {
+   "gen_seconds_per_1000": 2289,
+   "acceptance": "C",
+   "seconds_per_accepted": 4.7,
+   "energy_Wh_per_accepted_at_power_limit": 0.33,
+   "peak_mem_mb": 1457,
+   "sampler": "kv_cache"
+  },
+  "nov": {
+   "generated_all": {
+    "n": 997,
+    "near_label_ge0.99": 44.4,
+    "near_label_open_ge0.99": 43.6,
+    "graph_exact": 23.2,
+    "near_label_open_and_graph_exact": 21.5,
+    "exact_token_copy": 18.8,
+    "median_label": 0.9655,
+    "median_label_open": 0.9658,
+    "median_graph_cos": 0.6292
+   },
+   "generated_drawable_tau0.02": {
+    "n": 530,
+    "near_label_ge0.99": 74.2,
+    "near_label_open_ge0.99": 72.5,
+    "graph_exact": 36.8,
+    "near_label_open_and_graph_exact": 36.4,
+    "exact_token_copy": 32.1,
+    "median_label": 1.0,
+    "median_label_open": 1.0,
+    "median_graph_cos": 0.69485
+   },
+   "generated_drawable_tau0.02_novel_count": 144,
+   "diversity_drawable_tau0.02": {
+    "n": 530,
+    "distinct_layouts_label_open": 436,
+    "distinct_graphs": 499,
+    "mean_pairwise_graph_cos": 0.2684
+   },
+   "validation_ground_truth": {
+    "n": 491,
+    "near_label_ge0.99": 0.0,
+    "near_label_open_ge0.99": 0.0,
+    "graph_exact": 2.0,
+    "near_label_open_and_graph_exact": 0.0,
+    "exact_token_copy": 0.0,
+    "median_label": 0.8937,
+    "median_label_open": 0.8579,
+    "median_graph_cos": 0.599
+   }
+  }
+ },
+ "korplan_ar_rk_grp_s42_long_ep380": {
+  "geo": {
+   "n": 1000,
+   "decoded": 100.0,
+   "conn0": 86.3,
+   "conn2": 90.0,
+   "door_conn": 69.5,
+   "selfint_free": 68.4,
+   "overlap_pass": 89.4,
+   "geo_clean": 67.3,
+   "drawable2": 63.4,
+   "drawable0": 61.8,
+   "drawable_door_and2": 52.6,
+   "selfint_main": {
+    "spike": 140,
+    "repeat": 162,
+    "degenerate": 3,
+    "cross": 11
+   },
+   "selfint_rooms": {
+    "spike": 428,
+    "repeat": 587,
+    "cross": 77,
+    "degenerate": 30
+   }
+  },
+  "rules_rev": {
+   "L12_opening": {
+    "applicable_before": 1000,
+    "pass_before": 65.4,
+    "applicable_after": 1000,
+    "pass_after": 91.9
+   },
+   "L12_own_window": {
+    "applicable_before": 1000,
+    "pass_before": 25.6,
+    "applicable_after": 1000,
+    "pass_after": 39.9
+   },
+   "L3_egress": {
+    "applicable_before": 1000,
+    "pass_before": 68.8,
+    "applicable_after": 1000,
+    "pass_after": 98.7
+   },
+   "L4_bedroom": {
+    "applicable_before": 1000,
+    "pass_before": 60.2,
+    "applicable_after": 1000,
+    "pass_after": 60.1
+   },
+   "L5_dwelling": {
+    "applicable_before": 1000,
+    "pass_before": 100.0,
+    "applicable_after": 1000,
+    "pass_after": 100.0
+   },
+   "L6_refuge": {
+    "applicable_before": 90,
+    "pass_before": 46.7,
+    "applicable_after": 90,
+    "pass_after": 46.7
+   }
+  },
+  "C_before": 39.6,
+  "C_after": 59.4,
+  "C_after_wilson": [
+   56.3,
+   62.4
+  ],
+  "C_after_ED_B95": [
+   1.7,
+   4
+  ],
+  "drawable_wilson": [
+   60.4,
+   66.3
+  ],
+  "drawable_ED_B95": [
+   1.6,
+   3
+  ],
+  "C_area84": 42.0,
+  "C_novel": 10.8,
+  "C_geo": {
+   "before": 32.2,
+   "after": 58.3
+  },
+  "links_not_geometric_pct": 13.9,
+  "targeted_actions": {
+   "balcony_door_ok": 27,
+   "egress_door_ok": 538,
+   "window_ok": 663,
+   "entrance_ok": 17,
+   "window_failed": 105,
+   "egress_door_failed": 14
+  },
+  "plans_edited": 49.7,
+  "hab_no_ext_wall": 24.3,
+  "cost": {
+   "gen_seconds_per_1000": 2006,
+   "acceptance": "C",
+   "seconds_per_accepted": 3.4,
+   "energy_Wh_per_accepted_at_power_limit": 0.23,
+   "peak_mem_mb": 1457,
+   "sampler": "kv_cache"
+  },
+  "nov": {
+   "generated_all": {
+    "n": 1000,
+    "near_label_ge0.99": 56.1,
+    "near_label_open_ge0.99": 55.9,
+    "graph_exact": 39.7,
+    "near_label_open_and_graph_exact": 38.5,
+    "exact_token_copy": 24.5,
+    "median_label": 1.0,
+    "median_label_open": 0.99925,
+    "median_graph_cos": 0.78395
+   },
+   "generated_drawable_tau0.02": {
+    "n": 634,
+    "near_label_ge0.99": 80.4,
+    "near_label_open_ge0.99": 80.1,
+    "graph_exact": 55.8,
+    "near_label_open_and_graph_exact": 55.8,
+    "exact_token_copy": 35.8,
+    "median_label": 1.0,
+    "median_label_open": 1.0,
+    "median_graph_cos": 1.0
+   },
+   "generated_drawable_tau0.02_novel_count": 126,
+   "diversity_drawable_tau0.02": {
+    "n": 634,
+    "distinct_layouts_label_open": 511,
+    "distinct_graphs": 565,
+    "mean_pairwise_graph_cos": 0.2711
+   },
+   "validation_ground_truth": {
+    "n": 491,
+    "near_label_ge0.99": 0.0,
+    "near_label_open_ge0.99": 0.0,
+    "graph_exact": 2.0,
+    "near_label_open_and_graph_exact": 0.0,
+    "exact_token_copy": 0.0,
+    "median_label": 0.8937,
+    "median_label_open": 0.8579,
+    "median_graph_cos": 0.599
+   }
+  }
+ },
+ "gt_val": {
+  "geo": {
+   "n": 491,
+   "decoded": 100.0,
+   "conn0": 86.8,
+   "conn2": 90.2,
+   "door_conn": 98.0,
+   "selfint_free": 100.0,
+   "overlap_pass": 100.0,
+   "geo_clean": 99.2,
+   "drawable2": 89.4,
+   "drawable0": 85.9,
+   "drawable_door_and2": 87.6,
+   "selfint_main": {},
+   "selfint_rooms": {}
+  },
+  "summary": {
+   "n_serialized": 492,
+   "n_decodable": 491,
+   "denominator": "decodable plans",
+   "drawable_tau002": 89.4,
+   "before_rev": {
+    "L12_opening": 83.9,
+    "L3_egress": 98.0,
+    "C": 73.1
+   },
+   "after_rev": {
+    "L12_opening": 97.8,
+    "L3_egress": 99.8,
+    "C": 87.0
+   },
+   "before_rev_geo": {
+    "L12_opening": 74.7,
+    "L3_egress": 72.7,
+    "C": 53.8
+   },
+   "after_rev_geo": {
+    "L12_opening": 97.8,
+    "L3_egress": 88.0,
+    "C": 84.9
+   },
+   "correction_v11": {
+    "plans_edited": 88,
+    "plans_edited_pct": 17.9,
+    "edits_total": 219,
+    "edit_types": {
+     "window_ok": 197,
+     "window_failed": 12,
+     "egress_door_ok": 20,
+     "egress_door_failed": 1,
+     "balcony_door_ok": 2
+    }
+   },
+   "submitted_correction_actions_total": 3026,
+   "links_not_geometric_pct": 7.8
+  }
+ },
+ "rules_scale_gt_val.json": {
+  "ground_truth": {
+   "source": "data/staging/tokens_korean_gated_grouped/val.jsonl",
+   "by_assumed_area_m2": {
+    "59": {
+     "n": 491,
+     "pass_all": 0.0,
+     "pass_all_without_L5": 0.0,
+     "rules": {
+      "L1_daylight_window": {
+       "applicable": 491,
+       "pass_pct": 54.8
+      },
+      "L2_ventilation_window": {
+       "applicable": 491,
+       "pass_pct": 54.8
+      },
+      "L3_egress_reachable": {
+       "applicable": 491,
+       "pass_pct": 0.0
+      },
+      "L1_daylight_ratio": {
+       "applicable": 491,
+       "pass_pct": 100.0
+      },
+      "L4_bedroom_min_area": {
+       "applicable": 491,
+       "pass_pct": 10.8
+      },
+      "L5_dwelling_min_area": {
+       "applicable": 491,
+       "pass_pct": 100.0
+      },
+      "L6_refuge_area": {
+       "applicable": 491,
+       "pass_pct": 93.7
+      }
+     }
+    },
+    "74": {
+     "n": 491,
+     "pass_all": 0.0,
+     "pass_all_without_L5": 0.0,
+     "rules": {
+      "L1_daylight_window": {
+       "applicable": 491,
+       "pass_pct": 54.8
+      },
+      "L2_ventilation_window": {
+       "applicable": 491,
+       "pass_pct": 54.8
+      },
+      "L3_egress_reachable": {
+       "applicable": 491,
+       "pass_pct": 0.0
+      },
+      "L1_daylight_ratio": {
+       "applicable": 491,
+       "pass_pct": 100.0
+      },
+      "L4_bedroom_min_area": {
+       "applicable": 491,
+       "pass_pct": 34.8
+      },
+      "L5_dwelling_min_area": {
+       "applicable": 491,
+       "pass_pct": 100.0
+      },
+      "L6_refuge_area": {
+       "applicable": 491,
+       "pass_pct": 95.1
+      }
+     }
+    },
+    "84": {
+     "n": 491,
+     "pass_all": 0.0,
+     "pass_all_without_L5": 0.0,
+     "rules": {
+      "L1_daylight_window": {
+       "applicable": 491,
+       "pass_pct": 54.8
+      },
+      "L2_ventilation_window": {
+       "applicable": 491,
+       "pass_pct": 54.8
+      },
+      "L3_egress_reachable": {
+       "applicable": 491,
+       "pass_pct": 0.0
+      },
+      "L1_daylight_ratio": {
+       "applicable": 491,
+       "pass_pct": 100.0
+      },
+      "L4_bedroom_min_area": {
+       "applicable": 491,
+       "pass_pct": 55.8
+      },
+      "L5_dwelling_min_area": {
+       "applicable": 491,
+       "pass_pct": 100.0
+      },
+      "L6_refuge_area": {
+       "applicable": 491,
+       "pass_pct": 95.7
+      }
+     }
+    },
+    "101": {
+     "n": 491,
+     "pass_all": 0.0,
+     "pass_all_without_L5": 0.0,
+     "rules": {
+      "L1_daylight_window": {
+       "applicable": 491,
+       "pass_pct": 54.8
+      },
+      "L2_ventilation_window": {
+       "applicable": 491,
+       "pass_pct": 54.8
+      },
+      "L3_egress_reachable": {
+       "applicable": 491,
+       "pass_pct": 0.0
+      },
+      "L1_daylight_ratio": {
+       "applicable": 491,
+       "pass_pct": 100.0
+      },
+      "L4_bedroom_min_area": {
+       "applicable": 491,
+       "pass_pct": 86.4
+      },
+      "L5_dwelling_min_area": {
+       "applicable": 491,
+       "pass_pct": 100.0
+      },
+      "L6_refuge_area": {
+       "applicable": 491,
+       "pass_pct": 97.6
+      }
+     }
+    },
+    "114": {
+     "n": 491,
+     "pass_all": 0.0,
+     "pass_all_without_L5": 0.0,
+     "rules": {
+      "L1_daylight_window": {
+       "applicable": 491,
+       "pass_pct": 54.8
+      },
+      "L2_ventilation_window": {
+       "applicable": 491,
+       "pass_pct": 54.8
+      },
+      "L3_egress_reachable": {
+       "applicable": 491,
+       "pass_pct": 0.0
+      },
+      "L1_daylight_ratio": {
+       "applicable": 491,
+       "pass_pct": 100.0
+      },
+      "L4_bedroom_min_area": {
+       "applicable": 491,
+       "pass_pct": 93.7
+      },
+      "L5_dwelling_min_area": {
+       "applicable": 491,
+       "pass_pct": 100.0
+      },
+      "L6_refuge_area": {
+       "applicable": 491,
+       "pass_pct": 99.4
+      }
+     }
+    }
+   }
+  }
+ },
+ "conn_negative_control.json": {
+  "n_plans": 1091,
+  "n_connected_at_2pct": 1006,
+  "tau_star_distribution": {
+   "0.0": 970,
+   "0.005": 36,
+   "0.04": 47,
+   "0.05": 7,
+   "0.06": 4,
+   "None": 27
+  },
+  "detach_one_room": {
+   "0.01": {
+    "n": 1006,
+    "rej_tau0.0": 100.0,
+    "rej_tau0.005": 100.0,
+    "rej_tau0.01": 89.7,
+    "rej_tau0.015": 3.0,
+    "rej_tau0.02": 3.0,
+    "rej_tau0.025": 2.7,
+    "rej_tau0.03": 2.4,
+    "rej_tau0.04": 2.0,
+    "rej_tau0.05": 0.9,
+    "rej_tau0.06": 0.4,
+    "rej_door": 2.2
+   },
+   "0.02": {
+    "n": 1006,
+    "rej_tau0.0": 100.0,
+    "rej_tau0.005": 100.0,
+    "rej_tau0.01": 100.0,
+    "rej_tau0.015": 99.4,
+    "rej_tau0.02": 52.5,
+    "rej_tau0.025": 2.6,
+    "rej_tau0.03": 2.4,
+    "rej_tau0.04": 2.0,
+    "rej_tau0.05": 1.4,
+    "rej_tau0.06": 0.4,
+    "rej_door": 2.2
+   },
+   "0.03": {
+    "n": 1006,
+    "rej_tau0.0": 100.0,
+    "rej_tau0.005": 100.0,
+    "rej_tau0.01": 100.0,
+    "rej_tau0.015": 100.0,
+    "rej_tau0.02": 99.7,
+    "rej_tau0.025": 82.9,
+    "rej_tau0.03": 20.3,
+    "rej_tau0.04": 2.0,
+    "rej_tau0.05": 1.4,
+    "rej_tau0.06": 0.6,
+    "rej_door": 2.2
+   },
+   "0.04": {
+    "n": 1006,
+    "rej_tau0.0": 100.0,
+    "rej_tau0.005": 100.0,
+    "rej_tau0.01": 100.0,
+    "rej_tau0.015": 100.0,
+    "rej_tau0.02": 100.0,
+    "rej_tau0.025": 100.0,
+    "rej_tau0.03": 92.6,
+    "rej_tau0.04": 8.6,
+    "rej_tau0.05": 1.3,
+    "rej_tau0.06": 0.8,
+    "rej_door": 2.2
+   },
+   "0.05": {
+    "n": 1006,
+    "rej_tau0.0": 100.0,
+    "rej_tau0.005": 100.0,
+    "rej_tau0.01": 100.0,
+    "rej_tau0.015": 100.0,
+    "rej_tau0.02": 100.0,
+    "rej_tau0.025": 100.0,
+    "rej_tau0.03": 99.7,
+    "rej_tau0.04": 78.6,
+    "rej_tau0.05": 6.6,
+    "rej_tau0.06": 0.8,
+    "rej_door": 2.2
+   },
+   "0.06": {
+    "n": 1006,
+    "rej_tau0.0": 100.0,
+    "rej_tau0.005": 100.0,
+    "rej_tau0.01": 100.0,
+    "rej_tau0.015": 100.0,
+    "rej_tau0.02": 100.0,
+    "rej_tau0.025": 100.0,
+    "rej_tau0.03": 99.6,
+    "rej_tau0.04": 97.3,
+    "rej_tau0.05": 62.5,
+    "rej_tau0.06": 5.5,
+    "rej_door": 2.2
+   },
+   "0.08": {
+    "n": 1006,
+    "rej_tau0.0": 100.0,
+    "rej_tau0.005": 100.0,
+    "rej_tau0.01": 100.0,
+    "rej_tau0.015": 100.0,
+    "rej_tau0.02": 100.0,
+    "rej_tau0.025": 100.0,
+    "rej_tau0.03": 99.6,
+    "rej_tau0.04": 99.3,
+    "rej_tau0.05": 98.0,
+    "rej_tau0.06": 79.2,
+    "rej_door": 2.2
+   },
+   "0.1": {
+    "n": 1006,
+    "rej_tau0.0": 100.0,
+    "rej_tau0.005": 100.0,
+    "rej_tau0.01": 100.0,
+    "rej_tau0.015": 100.0,
+    "rej_tau0.02": 100.0,
+    "rej_tau0.025": 99.9,
+    "rej_tau0.03": 99.7,
+    "rej_tau0.04": 99.3,
+    "rej_tau0.05": 98.9,
+    "rej_tau0.06": 97.9,
+    "rej_door": 2.2
+   }
+  },
+  "two_units_side_by_side": {
+   "0.01": {
+    "n": 300,
+    "rej_tau0.0": 100.0,
+    "rej_tau0.005": 100.0,
+    "rej_tau0.01": 18.0,
+    "rej_tau0.015": 4.0,
+    "rej_tau0.02": 3.3,
+    "rej_tau0.025": 3.3,
+    "rej_tau0.03": 2.0,
+    "rej_tau0.04": 0.7,
+    "rej_tau0.05": 0.7,
+    "rej_tau0.06": 0.7,
+    "rej_door": 100.0
+   },
+   "0.02": {
+    "n": 300,
+    "rej_tau0.0": 100.0,
+    "rej_tau0.005": 100.0,
+    "rej_tau0.01": 100.0,
+    "rej_tau0.015": 100.0,
+    "rej_tau0.02": 6.0,
+    "rej_tau0.025": 3.3,
+    "rej_tau0.03": 3.3,
+    "rej_tau0.04": 2.0,
+    "rej_tau0.05": 0.7,
+    "rej_tau0.06": 0.7,
+    "rej_door": 100.0
+   },
+   "0.03": {
+    "n": 300,
+    "rej_tau0.0": 100.0,
+    "rej_tau0.005": 100.0,
+    "rej_tau0.01": 100.0,
+    "rej_tau0.015": 100.0,
+    "rej_tau0.02": 100.0,
+    "rej_tau0.025": 100.0,
+    "rej_tau0.03": 4.0,
+    "rej_tau0.04": 2.7,
+    "rej_tau0.05": 2.0,
+    "rej_tau0.06": 0.7,
+    "rej_door": 100.0
+   },
+   "0.04": {
+    "n": 300,
+    "rej_tau0.0": 100.0,
+    "rej_tau0.005": 100.0,
+    "rej_tau0.01": 100.0,
+    "rej_tau0.015": 100.0,
+    "rej_tau0.02": 100.0,
+    "rej_tau0.025": 100.0,
+    "rej_tau0.03": 100.0,
+    "rej_tau0.04": 4.0,
+    "rej_tau0.05": 2.7,
+    "rej_tau0.06": 1.7,
+    "rej_door": 100.0
+   },
+   "0.05": {
+    "n": 300,
+    "rej_tau0.0": 100.0,
+    "rej_tau0.005": 100.0,
+    "rej_tau0.01": 100.0,
+    "rej_tau0.015": 100.0,
+    "rej_tau0.02": 100.0,
+    "rej_tau0.025": 100.0,
+    "rej_tau0.03": 100.0,
+    "rej_tau0.04": 100.0,
+    "rej_tau0.05": 3.3,
+    "rej_tau0.06": 2.7,
+    "rej_door": 100.0
+   },
+   "0.06": {
+    "n": 300,
+    "rej_tau0.0": 100.0,
+    "rej_tau0.005": 100.0,
+    "rej_tau0.01": 100.0,
+    "rej_tau0.015": 100.0,
+    "rej_tau0.02": 100.0,
+    "rej_tau0.025": 100.0,
+    "rej_tau0.03": 100.0,
+    "rej_tau0.04": 100.0,
+    "rej_tau0.05": 100.0,
+    "rej_tau0.06": 3.3,
+    "rej_door": 100.0
+   },
+   "0.08": {
+    "n": 300,
+    "rej_tau0.0": 100.0,
+    "rej_tau0.005": 100.0,
+    "rej_tau0.01": 100.0,
+    "rej_tau0.015": 100.0,
+    "rej_tau0.02": 100.0,
+    "rej_tau0.025": 100.0,
+    "rej_tau0.03": 100.0,
+    "rej_tau0.04": 100.0,
+    "rej_tau0.05": 100.0,
+    "rej_tau0.06": 100.0,
+    "rej_door": 100.0
+   },
+   "0.1": {
+    "n": 300,
+    "rej_tau0.0": 100.0,
+    "rej_tau0.005": 100.0,
+    "rej_tau0.01": 100.0,
+    "rej_tau0.015": 100.0,
+    "rej_tau0.02": 100.0,
+    "rej_tau0.025": 100.0,
+    "rej_tau0.03": 100.0,
+    "rej_tau0.04": 100.0,
+    "rej_tau0.05": 100.0,
+    "rej_tau0.06": 100.0,
+    "rej_door": 100.0
+   }
+  },
+  "tau_definition": "rooms connected when d <= tau*L (paper Sec. 4.2.1); legacy code value 0.02 = tau 0.04",
+  "note": "gap d is a fraction of the plan span (two-unit case: of twice the larger unit span); rej = share rejected"
+ },
+ "connectivity_calibration_rev.json": {
+  "rplan": {
+   "dir": "data/staging/tokens_rplan",
+   "first300": {
+    "n": 300,
+    "connected_pct": {
+     "0.0": 100.0,
+     "0.005": 100.0,
+     "0.01": 100.0,
+     "0.015": 100.0,
+     "0.02": 100.0,
+     "0.025": 100.0,
+     "0.03": 100.0,
+     "0.04": 100.0,
+     "0.05": 100.0,
+     "0.06": 100.0,
+     "0.08": 100.0,
+     "0.1": 100.0
+    },
+    "critical_tau_counts": {
+     "0.0": 300
+    }
+   },
+   "all": {
+    "n": 4104,
+    "connected_pct": {
+     "0.0": 99.2,
+     "0.005": 99.3,
+     "0.01": 99.5,
+     "0.015": 99.6,
+     "0.02": 99.8,
+     "0.025": 99.9,
+     "0.03": 99.9,
+     "0.04": 99.9,
+     "0.05": 99.9,
+     "0.06": 99.9,
+     "0.08": 99.9,
+     "0.1": 99.9
+    },
+    "critical_tau_counts": {
+     "0.0": 4071,
+     "0.01": 9,
+     "0.025": 4,
+     ">0.10": 6,
+     "0.005": 4,
+     "0.015": 4,
+     "0.02": 6
+    }
+   }
+  },
+  "target_before_snap": {
+   "dir": "data/staging/tokens_korean_clean_nosnap",
+   "first300": {
+    "n": 300,
+    "connected_pct": {
+     "0.0": 0.0,
+     "0.005": 0.0,
+     "0.01": 5.0,
+     "0.015": 5.0,
+     "0.02": 36.3,
+     "0.025": 60.0,
+     "0.03": 63.0,
+     "0.04": 81.0,
+     "0.05": 81.7,
+     "0.06": 83.3,
+     "0.08": 88.7,
+     "0.1": 93.0
+    },
+    "critical_tau_counts": {
+     "0.04": 54,
+     "0.1": 13,
+     "0.025": 71,
+     "0.02": 94,
+     "0.08": 16,
+     "0.01": 15,
+     ">0.10": 21,
+     "0.03": 9,
+     "0.06": 5,
+     "0.05": 2
+    }
+   },
+   "all": {
+    "n": 637,
+    "connected_pct": {
+     "0.0": 0.2,
+     "0.005": 0.2,
+     "0.01": 5.2,
+     "0.015": 5.3,
+     "0.02": 38.1,
+     "0.025": 60.9,
+     "0.03": 64.4,
+     "0.04": 82.3,
+     "0.05": 83.0,
+     "0.06": 84.8,
+     "0.08": 88.9,
+     "0.1": 94.0
+    },
+    "critical_tau_counts": {
+     "0.04": 114,
+     "0.1": 33,
+     "0.025": 145,
+     "0.02": 209,
+     "0.08": 26,
+     "0.01": 32,
+     ">0.10": 38,
+     "0.03": 22,
+     "0.06": 11,
+     "0.05": 5,
+     "0.015": 1,
+     "0.0": 1
+    }
+   }
+  },
+  "target_serialized": {
+   "dir": "data/staging/tokens_korean_gated",
+   "first300": {
+    "n": 300,
+    "connected_pct": {
+     "0.0": 86.7,
+     "0.005": 91.3,
+     "0.01": 91.3,
+     "0.015": 91.3,
+     "0.02": 91.3,
+     "0.025": 91.3,
+     "0.03": 91.3,
+     "0.04": 96.3,
+     "0.05": 96.7,
+     "0.06": 97.0,
+     "0.08": 97.7,
+     "0.1": 99.3
+    },
+    "critical_tau_counts": {
+     "0.0": 260,
+     "0.005": 14,
+     "0.04": 15,
+     "0.1": 5,
+     "0.08": 2,
+     "0.06": 1,
+     ">0.10": 2,
+     "0.05": 1
+    }
+   },
+   "all": {
+    "n": 491,
+    "connected_pct": {
+     "0.0": 86.8,
+     "0.005": 90.2,
+     "0.01": 90.2,
+     "0.015": 90.2,
+     "0.02": 90.2,
+     "0.025": 90.2,
+     "0.03": 90.2,
+     "0.04": 95.5,
+     "0.05": 96.3,
+     "0.06": 96.5,
+     "0.08": 97.4,
+     "0.1": 99.6
+    },
+    "critical_tau_counts": {
+     "0.0": 426,
+     "0.005": 17,
+     "0.04": 26,
+     "0.1": 11,
+     "0.08": 4,
+     "0.06": 1,
+     ">0.10": 2,
+     "0.05": 4
+    }
+   }
+  },
+  "target_grouped": {
+   "dir": "data/staging/tokens_korean_gated_grouped",
+   "first300": {
+    "n": 300,
+    "connected_pct": {
+     "0.0": 86.7,
+     "0.005": 91.3,
+     "0.01": 91.3,
+     "0.015": 91.3,
+     "0.02": 91.3,
+     "0.025": 91.3,
+     "0.03": 91.3,
+     "0.04": 96.3,
+     "0.05": 96.7,
+     "0.06": 97.0,
+     "0.08": 97.7,
+     "0.1": 99.3
+    },
+    "critical_tau_counts": {
+     "0.0": 260,
+     "0.005": 14,
+     "0.04": 15,
+     "0.1": 5,
+     "0.08": 2,
+     "0.06": 1,
+     ">0.10": 2,
+     "0.05": 1
+    }
+   },
+   "all": {
+    "n": 491,
+    "connected_pct": {
+     "0.0": 86.8,
+     "0.005": 90.2,
+     "0.01": 90.2,
+     "0.015": 90.2,
+     "0.02": 90.2,
+     "0.025": 90.2,
+     "0.03": 90.2,
+     "0.04": 95.5,
+     "0.05": 96.3,
+     "0.06": 96.5,
+     "0.08": 97.4,
+     "0.1": 99.6
+    },
+    "critical_tau_counts": {
+     "0.0": 426,
+     "0.005": 17,
+     "0.04": 26,
+     "0.1": 11,
+     "0.08": 4,
+     "0.06": 1,
+     ">0.10": 2,
+     "0.05": 4
+    }
+   }
+  }
+ },
+ "connectivity_calibration_cubicasa.json": {
+  "source": "CubiCasa5K model.svg Space polygons, per floor",
+  "n_samples": 3028,
+  "floors_per_sample": {
+   "1": 2820,
+   "2": 197,
+   "3": 11
+  },
+  "skipped": {
+   "status_not_success": 1730,
+   "rooms_lt2": 52,
+   "all_spaces_lt2": 6
+  },
+  "taus": [
+   0.0,
+   0.005,
+   0.01,
+   0.015,
+   0.02,
+   0.025,
+   0.03,
+   0.04,
+   0.05,
+   0.06,
+   0.08,
+   0.1
+  ],
+  "rooms": {
+   "n_plans": 3195,
+   "mean_rooms": 7.49,
+   "connected_pct": {
+    "0": 1.2,
+    "0.005": 1.4,
+    "0.01": 23.1,
+    "0.015": 61.4,
+    "0.02": 76.7,
+    "0.025": 81.8,
+    "0.03": 85.1,
+    "0.04": 87.0,
+    "0.05": 87.4,
+    "0.06": 88.0,
+    "0.08": 88.9,
+    "0.1": 89.7
+   }
+  },
+  "all_spaces": {
+   "n_plans": 3241,
+   "mean_rooms": 10.44,
+   "connected_pct": {
+    "0": 0.2,
+    "0.005": 0.3,
+    "0.01": 4.1,
+    "0.015": 20.5,
+    "0.02": 44.3,
+    "0.025": 66.0,
+    "0.03": 78.3,
+    "0.04": 90.2,
+    "0.05": 94.5,
+    "0.06": 96.0,
+    "0.08": 96.8,
+    "0.1": 97.5
+   }
+  }
+ },
+ "descriptive_stats.json": {
+  "RPLAN train": {
+   "n": 72555,
+   "rooms_mean": 6.8,
+   "rooms_sd": 0.9,
+   "per_plan_by_category": {
+    "living": 1.0,
+    "bedroom": 2.29,
+    "kitchen_dining": 0.96,
+    "bathroom": 1.2,
+    "balcony_outdoor": 1.07,
+    "entrance": 0.0,
+    "circulation": 0.0,
+    "storage_utility": 0.21,
+    "other": 0.04
+   },
+   "area_share_pct_by_category": {
+    "living": 42.3,
+    "bedroom": 35.7,
+    "kitchen_dining": 7.1,
+    "bathroom": 6.2,
+    "balcony_outdoor": 6.4,
+    "entrance": 0.0,
+    "circulation": 0.0,
+    "storage_utility": 2.1,
+    "other": 0.1
+   },
+   "bedrooms_distribution_pct": {
+    "0": 0.0,
+    "1": 2.6,
+    "2": 66.0,
+    "3": 31.0,
+    "4": 0.3,
+    "5+": 0.0
+   },
+   "doors_mean": 0,
+   "windows_mean": 0,
+   "open_boundaries_mean": 10.2,
+   "mean_degree_door_open_graph": 2.97
+  },
+  "RPLAN val": {
+   "n": 4104,
+   "rooms_mean": 6.8,
+   "rooms_sd": 0.9,
+   "per_plan_by_category": {
+    "living": 1.0,
+    "bedroom": 2.3,
+    "kitchen_dining": 0.96,
+    "bathroom": 1.2,
+    "balcony_outdoor": 1.08,
+    "entrance": 0.0,
+    "circulation": 0.0,
+    "storage_utility": 0.21,
+    "other": 0.05
+   },
+   "area_share_pct_by_category": {
+    "living": 42.5,
+    "bedroom": 35.8,
+    "kitchen_dining": 7.1,
+    "bathroom": 6.2,
+    "balcony_outdoor": 6.3,
+    "entrance": 0.0,
+    "circulation": 0.0,
+    "storage_utility": 2.0,
+    "other": 0.2
+   },
+   "bedrooms_distribution_pct": {
+    "0": 0.0,
+    "1": 2.4,
+    "2": 65.8,
+    "3": 31.6,
+    "4": 0.2
+   },
+   "doors_mean": 0,
+   "windows_mean": 0,
+   "open_boundaries_mean": 10.1,
+   "mean_degree_door_open_graph": 2.96
+  },
+  "RPLAN test": {
+   "n": 4070,
+   "rooms_mean": 6.8,
+   "rooms_sd": 0.9,
+   "per_plan_by_category": {
+    "living": 1.0,
+    "bedroom": 2.31,
+    "kitchen_dining": 0.97,
+    "bathroom": 1.2,
+    "balcony_outdoor": 1.08,
+    "entrance": 0.0,
+    "circulation": 0.0,
+    "storage_utility": 0.22,
+    "other": 0.04
+   },
+   "area_share_pct_by_category": {
+    "living": 42.3,
+    "bedroom": 35.7,
+    "kitchen_dining": 7.1,
+    "bathroom": 6.1,
+    "balcony_outdoor": 6.5,
+    "entrance": 0.0,
+    "circulation": 0.0,
+    "storage_utility": 2.1,
+    "other": 0.1
+   },
+   "bedrooms_distribution_pct": {
+    "0": 0.0,
+    "1": 2.9,
+    "2": 63.6,
+    "3": 32.9,
+    "4": 0.5
+   },
+   "doors_mean": 0,
+   "windows_mean": 0,
+   "open_boundaries_mean": 10.2,
+   "mean_degree_door_open_graph": 2.97
+  },
+  "Korean grouped train": {
+   "n": 1888,
+   "rooms_mean": 14.1,
+   "rooms_sd": 2.8,
+   "per_plan_by_category": {
+    "living": 1.01,
+    "bedroom": 3.0,
+    "kitchen_dining": 1.01,
+    "bathroom": 1.91,
+    "balcony_outdoor": 2.99,
+    "entrance": 1.19,
+    "circulation": 1.07,
+    "storage_utility": 0.95,
+    "other": 0.93
+   },
+   "area_share_pct_by_category": {
+    "living": 21.3,
+    "bedroom": 31.0,
+    "kitchen_dining": 11.9,
+    "bathroom": 6.9,
+    "balcony_outdoor": 14.8,
+    "entrance": 3.7,
+    "circulation": 4.8,
+    "storage_utility": 3.5,
+    "other": 2.0
+   },
+   "bedrooms_distribution_pct": {
+    "1": 2.3,
+    "2": 11.8,
+    "3": 70.8,
+    "4": 14.1,
+    "5+": 1.0
+   },
+   "doors_mean": 7.7,
+   "windows_mean": 8.6,
+   "open_boundaries_mean": 11.6,
+   "mean_degree_door_open_graph": 2.73
+  },
+  "Korean grouped val": {
+   "n": 491,
+   "rooms_mean": 14.3,
+   "rooms_sd": 2.2,
+   "per_plan_by_category": {
+    "living": 1.01,
+    "bedroom": 3.09,
+    "kitchen_dining": 1.02,
+    "bathroom": 2.01,
+    "balcony_outdoor": 3.22,
+    "entrance": 1.17,
+    "circulation": 1.12,
+    "storage_utility": 1.1,
+    "other": 0.59
+   },
+   "area_share_pct_by_category": {
+    "living": 20.2,
+    "bedroom": 30.1,
+    "kitchen_dining": 12.8,
+    "bathroom": 7.3,
+    "balcony_outdoor": 14.1,
+    "entrance": 3.4,
+    "circulation": 5.8,
+    "storage_utility": 4.6,
+    "other": 1.7
+   },
+   "bedrooms_distribution_pct": {
+    "1": 0.2,
+    "2": 10.2,
+    "3": 72.3,
+    "4": 16.1,
+    "5+": 1.2
+   },
+   "doors_mean": 9.0,
+   "windows_mean": 10.0,
+   "open_boundaries_mean": 11.7,
+   "mean_degree_door_open_graph": 2.87
+  },
+  "Korean grouped test": {
+   "n": 541,
+   "rooms_mean": 14.2,
+   "rooms_sd": 2.0,
+   "per_plan_by_category": {
+    "living": 1.0,
+    "bedroom": 3.08,
+    "kitchen_dining": 1.02,
+    "bathroom": 1.99,
+    "balcony_outdoor": 3.14,
+    "entrance": 1.15,
+    "circulation": 1.22,
+    "storage_utility": 1.1,
+    "other": 0.5
+   },
+   "area_share_pct_by_category": {
+    "living": 20.3,
+    "bedroom": 30.2,
+    "kitchen_dining": 12.6,
+    "bathroom": 7.2,
+    "balcony_outdoor": 13.8,
+    "entrance": 3.3,
+    "circulation": 6.3,
+    "storage_utility": 4.8,
+    "other": 1.4
+   },
+   "bedrooms_distribution_pct": {
+    "1": 0.9,
+    "2": 9.6,
+    "3": 71.7,
+    "4": 16.6,
+    "5+": 1.1
+   },
+   "doors_mean": 8.8,
+   "windows_mean": 9.8,
+   "open_boundaries_mean": 11.8,
+   "mean_degree_door_open_graph": 2.89
+  },
+  "Korean original train": {
+   "n": 9393,
+   "rooms_mean": 14.3,
+   "rooms_sd": 2.2,
+   "per_plan_by_category": {
+    "living": 1.0,
+    "bedroom": 3.07,
+    "kitchen_dining": 1.02,
+    "bathroom": 2.0,
+    "balcony_outdoor": 3.16,
+    "entrance": 1.15,
+    "circulation": 1.18,
+    "storage_utility": 1.11,
+    "other": 0.57
+   },
+   "area_share_pct_by_category": {
+    "living": 20.2,
+    "bedroom": 29.9,
+    "kitchen_dining": 12.6,
+    "bathroom": 7.3,
+    "balcony_outdoor": 14.2,
+    "entrance": 3.3,
+    "circulation": 6.2,
+    "storage_utility": 4.7,
+    "other": 1.6
+   },
+   "bedrooms_distribution_pct": {
+    "1": 0.8,
+    "2": 10.3,
+    "3": 71.6,
+    "4": 16.3,
+    "5+": 1.0
+   },
+   "doors_mean": 9.0,
+   "windows_mean": 10.0,
+   "open_boundaries_mean": 11.7,
+   "mean_degree_door_open_graph": 2.88
+  }
+ },
+ "snap_shift_rev.json": {
+  "tol_cells": 3.5,
+  "n_plans": 492,
+  "n_corners": 37080,
+  "corner_shift_cells_euclid": {
+   "mean": 2.06,
+   "median": 2.0,
+   "p95": 5.1,
+   "p99": 8.0,
+   "max": 15.03
+  },
+  "corner_shift_cells_per_axis_max": {
+   "median": 2.0,
+   "p95": 5.0,
+   "p99": 7.0,
+   "max": 15.0,
+   "share_zero": 11.6,
+   "share_le_2": 75.6,
+   "share_le_3.5": 88.0
+  },
+  "plan_max_shift_cells": {
+   "median": 5.1,
+   "p95": 9.07,
+   "max": 15.03
+  },
+  "note": "1 cell = 1/128 of the plan's longer side (about 0.12 m for a 15 m plan)"
+ },
+ "funnel_gate_breakdown.json": {
+  "n_clean": 13325,
+  "passed": 10485,
+  "reference_gated": 10485,
+  "same_as_reference": 10485,
+  "only_here": 0,
+  "only_reference": 0,
+  "fail_first_criterion": {
+   "invalid_room_polygon": 1552,
+   "core_rooms_not_connected": 1280,
+   "overlap_ge_5pct": 8
+  },
+  "fail_any_criterion": {
+   "invalid_room_polygon": 1552,
+   "core_rooms_not_connected": 1630,
+   "overlap_ge_5pct": 34
+  },
+  "n_fail_multi": null
+ }
+}

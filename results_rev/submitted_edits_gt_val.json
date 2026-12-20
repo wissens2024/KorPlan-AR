@@ -1,0 +1,16 @@
+{
+ "source": "data/staging/tokens_korean_gated_grouped/val.jsonl",
+ "n": 492,
+ "decoded": 491,
+ "successful_edits": 2919,
+ "failed_actions": 112,
+ "errors": 0,
+ "plans_edited": 491,
+ "plans_edited_pct_of_decoded": 100.0,
+ "successful_by_kind": {
+  "door_or_other": 2374,
+  "window": 545
+ },
+ "legacy_sum_len_actions_trunc20": 3026,
+ "all_submitted_checks_after_pct_of_decoded": 44.6
+}

@@ -1,0 +1,13 @@
+parsed APT 39117 clean in parsed 13325
+('success', 'unit', 1, 1, False) 18317
+('success', 'unit', 1, 1, True) 13307
+('success', 'unit', 1, 2, False) 3889
+('quarantine', 'unit', 1, 1, False) 2111
+('success', 'unit', 1, '>2', False) 1387
+('quarantine', 'unit', 1, 2, False) 74
+('quarantine', 'unit', 1, 1, True) 17
+('quarantine', 'unit', 1, 0, False) 10
+('quarantine', 'unit', 1, '>2', False) 4
+('success', 'unit', 1, 2, True) 1
+validation.ok present 0 Counter()
+sample validation {"passed": true, "reasons": [], "warnings": ["역할미상"], "info": ["문폭없음"]}

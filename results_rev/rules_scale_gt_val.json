@@ -1,0 +1,182 @@
+{
+ "ground_truth": {
+  "source": "data/staging/tokens_korean_gated_grouped/val.jsonl",
+  "by_assumed_area_m2": {
+   "59": {
+    "n": 491,
+    "pass_all": 0.0,
+    "pass_all_without_L5": 0.0,
+    "rules": {
+     "L1_daylight_window": {
+      "applicable": 491,
+      "pass_pct": 54.8
+     },
+     "L2_ventilation_window": {
+      "applicable": 491,
+      "pass_pct": 54.8
+     },
+     "L3_egress_reachable": {
+      "applicable": 491,
+      "pass_pct": 0.0
+     },
+     "L1_daylight_ratio": {
+      "applicable": 491,
+      "pass_pct": 100.0
+     },
+     "L4_bedroom_min_area": {
+      "applicable": 491,
+      "pass_pct": 10.8
+     },
+     "L5_dwelling_min_area": {
+      "applicable": 491,
+      "pass_pct": 100.0
+     },
+     "L6_refuge_area": {
+      "applicable": 491,
+      "pass_pct": 93.7
+     }
+    }
+   },
+   "74": {
+    "n": 491,
+    "pass_all": 0.0,
+    "pass_all_without_L5": 0.0,
+    "rules": {
+     "L1_daylight_window": {
+      "applicable": 491,
+      "pass_pct": 54.8
+     },
+     "L2_ventilation_window": {
+      "applicable": 491,
+      "pass_pct": 54.8
+     },
+     "L3_egress_reachable": {
+      "applicable": 491,
+      "pass_pct": 0.0
+     },
+     "L1_daylight_ratio": {
+      "applicable": 491,
+      "pass_pct": 100.0
+     },
+     "L4_bedroom_min_area": {
+      "applicable": 491,
+      "pass_pct": 34.8
+     },
+     "L5_dwelling_min_area": {
+      "applicable": 491,
+      "pass_pct": 100.0
+     },
+     "L6_refuge_area": {
+      "applicable": 491,
+      "pass_pct": 95.1
+     }
+    }
+   },
+   "84": {
+    "n": 491,
+    "pass_all": 0.0,
+    "pass_all_without_L5": 0.0,
+    "rules": {
+     "L1_daylight_window": {
+      "applicable": 491,
+      "pass_pct": 54.8
+     },
+     "L2_ventilation_window": {
+      "applicable": 491,
+      "pass_pct": 54.8
+     },
+     "L3_egress_reachable": {
+      "applicable": 491,
+      "pass_pct": 0.0
+     },
+     "L1_daylight_ratio": {
+      "applicable": 491,
+      "pass_pct": 100.0
+     },
+     "L4_bedroom_min_area": {
+      "applicable": 491,
+      "pass_pct": 55.8
+     },
+     "L5_dwelling_min_area": {
+      "applicable": 491,
+      "pass_pct": 100.0
+     },
+     "L6_refuge_area": {
+      "applicable": 491,
+      "pass_pct": 95.7
+     }
+    }
+   },
+   "101": {
+    "n": 491,
+    "pass_all": 0.0,
+    "pass_all_without_L5": 0.0,
+    "rules": {
+     "L1_daylight_window": {
+      "applicable": 491,
+      "pass_pct": 54.8
+     },
+     "L2_ventilation_window": {
+      "applicable": 491,
+      "pass_pct": 54.8
+     },
+     "L3_egress_reachable": {
+      "applicable": 491,
+      "pass_pct": 0.0
+     },
+     "L1_daylight_ratio": {
+      "applicable": 491,
+      "pass_pct": 100.0
+     },
+     "L4_bedroom_min_area": {
+      "applicable": 491,
+      "pass_pct": 86.4
+     },
+     "L5_dwelling_min_area": {
+      "applicable": 491,
+      "pass_pct": 100.0
+     },
+     "L6_refuge_area": {
+      "applicable": 491,
+      "pass_pct": 97.6
+     }
+    }
+   },
+   "114": {
+    "n": 491,
+    "pass_all": 0.0,
+    "pass_all_without_L5": 0.0,
+    "rules": {
+     "L1_daylight_window": {
+      "applicable": 491,
+      "pass_pct": 54.8
+     },
+     "L2_ventilation_window": {
+      "applicable": 491,
+      "pass_pct": 54.8
+     },
+     "L3_egress_reachable": {
+      "applicable": 491,
+      "pass_pct": 0.0
+     },
+     "L1_daylight_ratio": {
+      "applicable": 491,
+      "pass_pct": 100.0
+     },
+     "L4_bedroom_min_area": {
+      "applicable": 491,
+      "pass_pct": 93.7
+     },
+     "L5_dwelling_min_area": {
+      "applicable": 491,
+      "pass_pct": 100.0
+     },
+     "L6_refuge_area": {
+      "applicable": 491,
+      "pass_pct": 99.4
+     }
+    }
+   }
+  }
+ }
+}

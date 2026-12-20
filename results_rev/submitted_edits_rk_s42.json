@@ -1,0 +1,16 @@
+{
+ "source": "results_rev/samples/korplan_ar_rk_grp_s42_ep180.jsonl",
+ "n": 1000,
+ "decoded": 998,
+ "successful_edits": 7559,
+ "failed_actions": 401,
+ "errors": 0,
+ "plans_edited": 997,
+ "plans_edited_pct_of_decoded": 99.9,
+ "successful_by_kind": {
+  "door_or_other": 6076,
+  "window": 1483
+ },
+ "legacy_sum_len_actions_trunc20": 7951,
+ "all_submitted_checks_after_pct_of_decoded": 38.5
+}

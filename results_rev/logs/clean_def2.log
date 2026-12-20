@@ -1,0 +1,3 @@
+status,passed,in_clean [(('success', True, False), 18317), (('success', True, True), 13307), (('quarantine', False, False), 2111), (('quarantine', False, True), 17)]
+warnings [(('역할미상', False), 10169), (('역할미상', True), 6367)]
+reasons [(('필수공간없음', False), 2111), (('방부족', False), 693), (('필수공간없음', True), 17)]

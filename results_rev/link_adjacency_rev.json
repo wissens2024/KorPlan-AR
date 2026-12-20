@@ -1,0 +1,59 @@
+{
+ "data/staging/tokens_korean_gated_grouped/val.jsonl": {
+  "plans": 491,
+  "door": {
+   "n": 4359,
+   "self_or_missing_ref": 55,
+   "adjacent_tau0.0": 94.0,
+   "adjacent_tau0.02": 94.0,
+   "adjacent_tau0.04": 94.9,
+   "adjacent_tau0.06": 95.3
+  },
+  "open": {
+   "n": 5732,
+   "self_or_missing_ref": 0,
+   "adjacent_tau0.0": 91.7,
+   "adjacent_tau0.02": 91.7,
+   "adjacent_tau0.04": 95.6,
+   "adjacent_tau0.06": 96.7
+  }
+ },
+ "results_rev/samples/korplan_ar_rk_grp_s42_ep180.jsonl": {
+  "plans": 998,
+  "door": {
+   "n": 7151,
+   "self_or_missing_ref": 468,
+   "adjacent_tau0.0": 80.6,
+   "adjacent_tau0.02": 80.8,
+   "adjacent_tau0.04": 81.6,
+   "adjacent_tau0.06": 82.4
+  },
+  "open": {
+   "n": 11038,
+   "self_or_missing_ref": 229,
+   "adjacent_tau0.0": 77.9,
+   "adjacent_tau0.02": 78.0,
+   "adjacent_tau0.04": 79.2,
+   "adjacent_tau0.06": 80.0
+  }
+ },
+ "results_rev/samples/korplan_ar_k_grp_s42_ep80.jsonl": {
+  "plans": 999,
+  "door": {
+   "n": 7388,
+   "self_or_missing_ref": 299,
+   "adjacent_tau0.0": 48.5,
+   "adjacent_tau0.02": 48.7,
+   "adjacent_tau0.04": 49.6,
+   "adjacent_tau0.06": 50.6
+  },
+  "open": {
+   "n": 13064,
+   "self_or_missing_ref": 409,
+   "adjacent_tau0.0": 48.4,
+   "adjacent_tau0.02": 48.6,
+   "adjacent_tau0.04": 49.5,
+   "adjacent_tau0.06": 50.4
+  }
+ }
+}

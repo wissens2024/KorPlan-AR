@@ -1,0 +1,18 @@
+[seed] 고정 seed=45 (torch/cuda/numpy/random) — 재현 가능 학습
+[room-perm] 방-permutation 증강 ON (p=0.5)
+scripts/train_wall_cycle.py:203: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = torch.cuda.amp.GradScaler(enabled=args.amp)
+[data] 1889 seqs, vocab=520, device=cuda
+[model] 77.6M params, d=512 L=24 | grad_ckpt=True amp=True dim_ff=1408
+[constrained] decoding 마스크 ON (ADR-0012 §3)
+[DEBUG] ep1~100 학습 루프 시작
+ep  20 loss 1.2100 | valid 0.094 uniq 1.0 rooms~12.4(max19)
+  [ckpt] ep20 → ckpts/korplan_ar_k_grp_s45_ep20.pt
+ep  40 loss 0.3810 | valid 0.078 uniq 1.0 rooms~13.0(max18)
+  [ckpt] ep40 → ckpts/korplan_ar_k_grp_s45_ep40.pt
+ep  60 loss 0.2597 | valid 0.25 uniq 1.0 rooms~13.5(max19)
+  [ckpt] ep60 → ckpts/korplan_ar_k_grp_s45_ep60.pt
+ep  80 loss 0.2148 | valid 0.391 uniq 1.0 rooms~13.7(max21)
+  [ckpt] ep80 → ckpts/korplan_ar_k_grp_s45_ep80.pt
+ep 100 loss 0.1862 | valid 0.422 uniq 1.0 rooms~14.4(max20)
+  [ckpt] ep100 → ckpts/korplan_ar_k_grp_s45_ep100.pt

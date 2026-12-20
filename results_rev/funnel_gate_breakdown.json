@@ -1,0 +1,19 @@
+{
+ "n_clean": 13325,
+ "passed": 10485,
+ "reference_gated": 10485,
+ "same_as_reference": 10485,
+ "only_here": 0,
+ "only_reference": 0,
+ "fail_first_criterion": {
+  "invalid_room_polygon": 1552,
+  "core_rooms_not_connected": 1280,
+  "overlap_ge_5pct": 8
+ },
+ "fail_any_criterion": {
+  "invalid_room_polygon": 1552,
+  "core_rooms_not_connected": 1630,
+  "overlap_ge_5pct": 34
+ },
+ "n_fail_multi": null
+}

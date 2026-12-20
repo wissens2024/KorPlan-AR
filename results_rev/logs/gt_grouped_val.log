@@ -1,0 +1,42 @@
+{
+ "source": "data/staging/tokens_korean_gated_grouped/val.jsonl",
+ "gen_meta": {},
+ "thresholds": {
+  "aspect_max": 10.0,
+  "fp_fill": 0.6,
+  "fp_convex": 0.7,
+  "overlap": 0.25
+ },
+ "tally": {
+  "n": 492,
+  "decoded": 491,
+  "drawable": 422,
+  "drawable_door": 477,
+  "door_connected": 481,
+  "drawable_legacy2pct": 465,
+  "drawable_door_and_tau0.02": 430,
+  "selfint0": 491,
+  "connected_tau0.0": 426,
+  "drawable_tau0.0": 422,
+  "connected_tau0.005": 443,
+  "drawable_tau0.005": 439,
+  "connected_tau0.01": 443,
+  "drawable_tau0.01": 439,
+  "connected_tau0.015": 443,
+  "drawable_tau0.015": 439,
+  "connected_tau0.02": 443,
+  "drawable_tau0.02": 439,
+  "connected_tau0.025": 443,
+  "drawable_tau0.025": 439,
+  "connected_tau0.03": 443,
+  "drawable_tau0.03": 439,
+  "connected_tau0.04": 469,
+  "drawable_tau0.04": 465,
+  "connected_tau0.05": 473,
+  "drawable_tau0.05": 469,
+  "connected_tau0.06": 474,
+  "drawable_tau0.06": 470
+ },
+ "selfint_room_kinds": {},
+ "selfint_plan_main_kind": {}
+}

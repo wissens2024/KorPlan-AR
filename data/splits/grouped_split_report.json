@@ -1,0 +1,15 @@
+{
+ "src": "data/staging/tokens_korean_gated_dedup",
+ "thr": 0.99,
+ "metric": "label IoU 64x64, max over 8 dihedral variants (novelty_nn.py)",
+ "train_in": 2324,
+ "train_not_rasterisable_kept": 0,
+ "clusters": 1962,
+ "dropped_cluster_near_heldout": 249,
+ "merged_within_train": 186,
+ "train_out": 1889,
+ "val": 492,
+ "test": 541,
+ "heldout_with_train_ge_thr_after": 0,
+ "cluster_size_max": 18
+}

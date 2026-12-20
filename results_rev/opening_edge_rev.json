@@ -1,0 +1,40 @@
+{
+ "definition": "opening off-edge = codec on_wall is None (corner pair is not an edge of any room polygon)",
+ "vocab": "data/staging/tokens_korean_gated_grouped/vocab.json",
+ "results_rev/samples/korplan_ar_rk_grp_s42_ep180.jsonl": {
+  "plans_decoded": 1000,
+  "undecodable": 1,
+  "doors": 7619,
+  "doors_off_edge": 716,
+  "doors_off_edge_pct": 9.4,
+  "windows": 8319,
+  "windows_off_edge": 1107,
+  "windows_off_edge_pct": 13.3,
+  "plans_with_any_off_edge": 430,
+  "plans_with_any_off_edge_pct": 43.0
+ },
+ "results_rev/samples/korplan_ar_k_grp_s42_ep80.jsonl": {
+  "plans_decoded": 1000,
+  "undecodable": 1,
+  "doors": 7687,
+  "doors_off_edge": 2237,
+  "doors_off_edge_pct": 29.1,
+  "windows": 8207,
+  "windows_off_edge": 3088,
+  "windows_off_edge_pct": 37.6,
+  "plans_with_any_off_edge": 833,
+  "plans_with_any_off_edge_pct": 83.3
+ },
+ "data/staging/tokens_korean_gated_grouped/val.jsonl": {
+  "plans_decoded": 492,
+  "undecodable": 0,
+  "doors": 4419,
+  "doors_off_edge": 0,
+  "doors_off_edge_pct": 0.0,
+  "windows": 4903,
+  "windows_off_edge": 0,
+  "windows_off_edge_pct": 0.0,
+  "plans_with_any_off_edge": 0,
+  "plans_with_any_off_edge_pct": 0.0
+ }
+}

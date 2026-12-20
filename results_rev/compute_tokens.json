@@ -1,0 +1,31 @@
+{
+ "rplan": {
+  "file": "data/staging/tokens_rplan/train.jsonl",
+  "log": "logs_ar_r_roomperm_seed42.log",
+  "seqs": 72555,
+  "seqs_in_log": 72555,
+  "mean_tokens": 131.6,
+  "tokens_per_epoch": 9551586
+ },
+ "korean": {
+  "file": "data/staging/tokens_korean_gated_grouped/train.jsonl",
+  "log": "results_rev/logs/tK42.log",
+  "seqs": 1889,
+  "seqs_in_log": 1889,
+  "mean_tokens": 322.1,
+  "tokens_per_epoch": 608354
+ },
+ "r_epochs": 80,
+ "pretrain_tokens": 764126880,
+ "run_tokens": {
+  "K_ep100": 60835400,
+  "K_ep300": 182506200,
+  "RK_ft100": 824962280,
+  "RK_ft300": 946633080
+ },
+ "ratio": {
+  "RK_ft100_over_K_ep300": 4.52,
+  "RK_ft300_over_K_ep300": 5.19,
+  "RK_ft100_over_K_ep100": 13.56
+ }
+}

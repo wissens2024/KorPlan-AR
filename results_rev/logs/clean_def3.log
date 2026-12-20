@@ -1,0 +1,32 @@
+n Counter({False: 18317, True: 13307})
+schema_version [(('g-0.4', False), 18317), (('g-0.4', True), 13307)]
+house_type [(('APT', False), 18317), (('APT', True), 13307)]
+country [(('KR', False), 18317), (('KR', True), 13307)]
+dataset [(('AIHUB_KR', False), 18317), (('AIHUB_KR', True), 13307)]
+housing_type [(('apartment', False), 18317), (('apartment', True), 13307)]
+label_schema [(('korean_13cat', False), 18317), (('korean_13cat', True), 13307)]
+plan_scope [(('unit', False), 18317), (('unit', True), 13307)]
+units [(('1', False), 18317), (('1', True), 13307)]
+unit_index [(('0', False), 7754), (('0', True), 5448), (('1', False), 5009), (('1', True), 3231), (('2', False), 3025), (('3', False), 2324), (('2', True), 2231), (('3', True), 2183), (('4', False), 128), (('4', True), 110), (('5', True), 75), (('5', False), 50)]
+source_sheet_id many values 15382
+n_entrance [(('1', False), 18317), (('1', True), 13307)]
+scale_mm_per_px [(('None', False), 18317), (('None', True), 13307)]
+status [(('success', False), 18317), (('success', True), 13307)]
+reason [(('', False), 18317), (('', True), 13307)]
+n_rooms [(('16', False), 3446), (('15', True), 2937), (('14', True), 2252), (('17', False), 2207), (('13', True), 2187), (('15', False), 2038), (('14', False), 1529), (('16', True), 1502), (('18', False), 1413), (('13', False), 1283), (('17', True), 1249), (('20', False), 1201)]
+n_edges many values 79
+n_walls many values 585
+n_doors [(('11', False), 3857), (('12', False), 2916), (('10', True), 2861), (('10', False), 2330), (('9', False), 2057), (('11', True), 2056), (('9', True), 1817), (('8', False), 1628), (('13', False), 1542), (('12', True), 1524), (('7', False), 1343), (('8', True), 1216)]
+n_windows [(('11', False), 3063), (('10', False), 2343), (('9', False), 1812), (('13', True), 1624), (('10', True), 1619), (('9', True), 1557), (('11', True), 1441), (('12', True), 1208), (('14', False), 1185), (('16', False), 1016), (('12', False), 968), (('13', False), 960)]
+top:schema_version [(('g-0.4', False), 18317), (('g-0.4', True), 13307)]
+top:plan_id many values 31624
+top:house [(('APT', False), 18317), (('APT', True), 13307)]
+top:scale_mm_per_px [(('None', False), 18317), (('None', True), 13307)]
+top:n_rooms [(('16', False), 3446), (('15', True), 2937), (('14', True), 2252), (('17', False), 2207), (('13', True), 2187), (('15', False), 2038), (('14', False), 1529), (('16', True), 1502), (('18', False), 1413), (('13', False), 1283), (('17', True), 1249), (('20', False), 1201)]
+top:n_edges many values 79
+top:n_walls many values 585
+top:n_doors [(('11', False), 3857), (('12', False), 2916), (('10', True), 2861), (('10', False), 2330), (('9', False), 2057), (('11', True), 2056), (('9', True), 1817), (('8', False), 1628), (('13', False), 1542), (('12', True), 1524), (('7', False), 1343), (('8', True), 1216)]
+top:n_windows [(('11', False), 3063), (('10', False), 2343), (('9', False), 1812), (('13', True), 1624), (('10', True), 1619), (('9', True), 1557), (('11', True), 1441), (('12', True), 1208), (('14', False), 1185), (('16', False), 1016), (('12', False), 968), (('13', False), 960)]
+top:n_fixtures [(('0', False), 11267), (('0', True), 7533), (('7', False), 5836), (('7', True), 5186), (('9', False), 437), (('8', False), 320), (('8', True), 165), (('6', False), 152), (('5', False), 150), (('5', True), 146), (('6', True), 114), (('4', False), 110)]
+top:unit_id many values 31624
+top:corrected [(('False', False), 18317), (('False', True), 13307)]

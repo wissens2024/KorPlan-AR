@@ -1,0 +1,24 @@
+scripts/gen_save.py:30: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ck = torch.load(a.ckpt, map_location=dev); ca = ck["args"]
+  gen 200/1000 606s
+  gen 400/1000 1186s
+  gen 600/1000 1722s
+  gen 800/1000 2174s
+  gen 1000/1000 2559s
+[saved] results_rev/samples/korplan_ar_rk_grp_s42_ep120.jsonl 1000 rows 2559s
+scripts/gen_save.py:30: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ck = torch.load(a.ckpt, map_location=dev); ca = ck["args"]
+  gen 200/1000 418s
+  gen 400/1000 752s
+  gen 600/1000 1099s
+  gen 800/1000 1512s
+  gen 1000/1000 1854s
+[saved] results_rev/samples/korplan_ar_rk_grp_s42_ep140.jsonl 1000 rows 1854s
+scripts/gen_save.py:30: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  ck = torch.load(a.ckpt, map_location=dev); ca = ck["args"]
+  gen 200/1000 417s
+  gen 400/1000 762s
+  gen 600/1000 1116s
+  gen 800/1000 1524s
+  gen 1000/1000 1880s
+[saved] results_rev/samples/korplan_ar_rk_grp_s42_ep160.jsonl 1000 rows 1880s

@@ -1,0 +1,42 @@
+{
+ "results_rev/samples/korplan_ar_rk_grp_s42_ep180.jsonl": {
+  "n": 1000,
+  "plans_with_raw_diagonal_pct": 41.7,
+  "drawable_tau2_rectified": 42.0,
+  "drawable_tau2_without_rectification": 40.2,
+  "C_rectified": 39.8,
+  "C_without_rectification": 38.2
+ },
+ "results_rev/samples/korplan_ar_k_grp_s42_ep80.jsonl": {
+  "n": 1000,
+  "plans_with_raw_diagonal_pct": 83.8,
+  "drawable_tau2_rectified": 9.2,
+  "drawable_tau2_without_rectification": 8.2,
+  "C_rectified": 8.1,
+  "C_without_rectification": 7.2
+ },
+ "results_rev/samples/korplan_ar_k_grp_s42_ep100.jsonl": {
+  "n": 1000,
+  "plans_with_raw_diagonal_pct": 70.1,
+  "drawable_tau2_rectified": 20.2,
+  "drawable_tau2_without_rectification": 18.6,
+  "C_rectified": 17.6,
+  "C_without_rectification": 16.0
+ },
+ "results_rev/samples/korplan_ar_rk_grp_s42_ep180_xmask.jsonl": {
+  "n": 1000,
+  "plans_with_raw_diagonal_pct": 45.0,
+  "drawable_tau2_rectified": 48.0,
+  "drawable_tau2_without_rectification": 44.4,
+  "C_rectified": 45.6,
+  "C_without_rectification": 42.2
+ },
+ "/tmp/gt_val_as_samples.jsonl": {
+  "n": 492,
+  "plans_with_raw_diagonal_pct": 0.8,
+  "drawable_tau2_rectified": 89.2,
+  "drawable_tau2_without_rectification": 88.6,
+  "C_rectified": 86.8,
+  "C_without_rectification": 86.2
+ }
+}

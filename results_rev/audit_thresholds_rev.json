@@ -1,0 +1,14 @@
+{
+ "rplan_val": {
+  "n": 4104,
+  "span_p99": 7.37849999999999,
+  "span_ge8_pct": 0.8284600389863548,
+  "fill_p10": 0.6879346092503987,
+  "convex_p10": 0.8222232066930943,
+  "fill_lt060_pct": 2.022417153996101,
+  "convex_lt075_pct": 1.3401559454191032,
+  "overlap_max": 0.0259,
+  "overlap_mean": 0.00012205165692007797
+ },
+ "note": "target plan dimensions: results_rev/aspect_audit_rev.json (source graphs); the serialized target frame normalizes x and y separately"
+}

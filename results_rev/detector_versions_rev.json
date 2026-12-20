@@ -1,0 +1,20 @@
+{
+ "1024": {
+  "run": "runs/segment/v2v_runs/str_yolov8n-seg_1024_e50",
+  "ultralytics_version": "8.4.60",
+  "model": "yolov8n-seg.pt",
+  "imgsz": 1024,
+  "epochs": 50,
+  "batch": 4,
+  "seed": 0
+ },
+ "768": {
+  "run": "runs/segment/v2v_runs/str_e50",
+  "ultralytics_version": "8.4.60",
+  "model": "yolov8n-seg.pt",
+  "imgsz": 768,
+  "epochs": 50,
+  "batch": 8,
+  "seed": 0
+ }
+}
