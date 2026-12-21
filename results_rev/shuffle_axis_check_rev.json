@@ -1,0 +1,9 @@
+{
+ "n_original": 72555,
+ "n_shuffled": 72555,
+ "axis_parallel_pct_original": 99.99,
+ "axis_parallel_pct_shuffled": 21.23,
+ "room_and_opening_sections_identical": 72555,
+ "edges_original": 2446192,
+ "edges_shuffled": 2446192
+}

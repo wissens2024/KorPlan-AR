@@ -37,11 +37,11 @@
     "revised": {
      "L12_opening": {
       "applicable": 491,
-      "pass_pct": 83.9
+      "pass_pct": 85.3
      },
      "L12_own_window": {
       "applicable": 491,
-      "pass_pct": 33.0
+      "pass_pct": 70.5
      },
      "L3_egress": {
       "applicable": 491,
@@ -63,10 +63,10 @@
     "pass_all_pct": {
      "submitted_all": 0.0,
      "submitted_all_without_L5": 0.0,
-     "revised_all": 6.9,
-     "revised_all_own_window": 3.5
+     "revised_all": 7.1,
+     "revised_all_own_window": 5.7
     },
-    "rooms_credited_via_balcony": 418
+    "rooms_credited_via_balcony": 111
    },
    "after": {
     "n": 491,
@@ -103,11 +103,11 @@
     "revised": {
      "L12_opening": {
       "applicable": 491,
-      "pass_pct": 96.9
+      "pass_pct": 98.0
      },
      "L12_own_window": {
       "applicable": 491,
-      "pass_pct": 77.4
+      "pass_pct": 84.3
      },
      "L3_egress": {
       "applicable": 491,
@@ -130,9 +130,9 @@
      "submitted_all": 10.0,
      "submitted_all_without_L5": 10.0,
      "revised_all": 9.6,
-     "revised_all_own_window": 9.2
+     "revised_all_own_window": 9.4
     },
-    "rooms_credited_via_balcony": 152
+    "rooms_credited_via_balcony": 90
    },
    "correction_actions": {
     "ok": 2919,
@@ -143,11 +143,11 @@
     "submitted": {
      "L1_daylight_window": {
       "applicable": 491,
-      "pass_pct": 66.4
+      "pass_pct": 66.0
      },
      "L2_ventilation_window": {
       "applicable": 491,
-      "pass_pct": 66.4
+      "pass_pct": 66.0
      },
      "L3_egress_reachable": {
       "applicable": 491,
@@ -173,11 +173,11 @@
     "revised": {
      "L12_opening": {
       "applicable": 491,
-      "pass_pct": 97.8
+      "pass_pct": 98.4
      },
      "L12_own_window": {
       "applicable": 491,
-      "pass_pct": 43.4
+      "pass_pct": 81.1
      },
      "L3_egress": {
       "applicable": 491,
@@ -200,16 +200,16 @@
      "submitted_all": 0.0,
      "submitted_all_without_L5": 0.0,
      "revised_all": 9.6,
-     "revised_all_own_window": 5.9
+     "revised_all_own_window": 8.1
     },
-    "rooms_credited_via_balcony": 420
+    "rooms_credited_via_balcony": 112
    },
    "targeted_actions": {
-    "window_ok": 197,
-    "window_failed": 12,
+    "window_ok": 190,
+    "window_failed": 9,
     "egress_door_ok": 20,
     "egress_door_failed": 1,
-    "balcony_door_ok": 2
+    "balcony_door_ok": 1
    }
   },
   "74": {
@@ -248,11 +248,11 @@
     "revised": {
      "L12_opening": {
       "applicable": 491,
-      "pass_pct": 83.9
+      "pass_pct": 85.3
      },
      "L12_own_window": {
       "applicable": 491,
-      "pass_pct": 33.0
+      "pass_pct": 70.5
      },
      "L3_egress": {
       "applicable": 491,
@@ -274,10 +274,10 @@
     "pass_all_pct": {
      "submitted_all": 0.0,
      "submitted_all_without_L5": 0.0,
-     "revised_all": 23.6,
-     "revised_all_own_window": 10.8
+     "revised_all": 24.0,
+     "revised_all_own_window": 19.8
     },
-    "rooms_credited_via_balcony": 418
+    "rooms_credited_via_balcony": 111
    },
    "after": {
     "n": 491,
@@ -314,11 +314,11 @@
     "revised": {
      "L12_opening": {
       "applicable": 491,
-      "pass_pct": 96.9
+      "pass_pct": 98.0
      },
      "L12_own_window": {
       "applicable": 491,
-      "pass_pct": 77.4
+      "pass_pct": 84.3
      },
      "L3_egress": {
       "applicable": 491,
@@ -340,10 +340,10 @@
     "pass_all_pct": {
      "submitted_all": 30.5,
      "submitted_all_without_L5": 30.5,
-     "revised_all": 32.4,
-     "revised_all_own_window": 31.0
+     "revised_all": 32.8,
+     "revised_all_own_window": 31.6
     },
-    "rooms_credited_via_balcony": 152
+    "rooms_credited_via_balcony": 90
    },
    "correction_actions": {
     "ok": 2919,
@@ -354,11 +354,11 @@
     "submitted": {
      "L1_daylight_window": {
       "applicable": 491,
-      "pass_pct": 66.4
+      "pass_pct": 66.0
      },
      "L2_ventilation_window": {
       "applicable": 491,
-      "pass_pct": 66.4
+      "pass_pct": 66.0
      },
      "L3_egress_reachable": {
       "applicable": 491,
@@ -384,11 +384,11 @@
     "revised": {
      "L12_opening": {
       "applicable": 491,
-      "pass_pct": 97.8
+      "pass_pct": 98.4
      },
      "L12_own_window": {
       "applicable": 491,
-      "pass_pct": 43.4
+      "pass_pct": 81.1
      },
      "L3_egress": {
       "applicable": 491,
@@ -410,17 +410,17 @@
     "pass_all_pct": {
      "submitted_all": 0.0,
      "submitted_all_without_L5": 0.0,
-     "revised_all": 32.6,
-     "revised_all_own_window": 18.5
+     "revised_all": 32.8,
+     "revised_all_own_window": 27.9
     },
-    "rooms_credited_via_balcony": 420
+    "rooms_credited_via_balcony": 112
    },
    "targeted_actions": {
-    "window_ok": 197,
-    "window_failed": 12,
+    "window_ok": 190,
+    "window_failed": 9,
     "egress_door_ok": 20,
     "egress_door_failed": 1,
-    "balcony_door_ok": 2
+    "balcony_door_ok": 1
    }
   },
   "84": {
@@ -459,11 +459,11 @@
     "revised": {
      "L12_opening": {
       "applicable": 491,
-      "pass_pct": 83.9
+      "pass_pct": 85.3
      },
      "L12_own_window": {
       "applicable": 491,
-      "pass_pct": 33.0
+      "pass_pct": 70.5
      },
      "L3_egress": {
       "applicable": 491,
@@ -485,10 +485,10 @@
     "pass_all_pct": {
      "submitted_all": 0.0,
      "submitted_all_without_L5": 0.0,
-     "revised_all": 39.7,
-     "revised_all_own_window": 17.5
+     "revised_all": 40.5,
+     "revised_all_own_window": 34.0
     },
-    "rooms_credited_via_balcony": 418
+    "rooms_credited_via_balcony": 111
    },
    "after": {
     "n": 491,
@@ -525,11 +525,11 @@
     "revised": {
      "L12_opening": {
       "applicable": 491,
-      "pass_pct": 96.9
+      "pass_pct": 98.0
      },
      "L12_own_window": {
       "applicable": 491,
-      "pass_pct": 77.4
+      "pass_pct": 84.3
      },
      "L3_egress": {
       "applicable": 491,
@@ -551,10 +551,10 @@
     "pass_all_pct": {
      "submitted_all": 44.6,
      "submitted_all_without_L5": 44.6,
-     "revised_all": 50.9,
-     "revised_all_own_window": 45.0
+     "revised_all": 51.3,
+     "revised_all_own_window": 47.0
     },
-    "rooms_credited_via_balcony": 152
+    "rooms_credited_via_balcony": 90
    },
    "correction_actions": {
     "ok": 2919,
@@ -565,11 +565,11 @@
     "submitted": {
      "L1_daylight_window": {
       "applicable": 491,
-      "pass_pct": 66.4
+      "pass_pct": 66.0
      },
      "L2_ventilation_window": {
       "applicable": 491,
-      "pass_pct": 66.4
+      "pass_pct": 66.0
      },
      "L3_egress_reachable": {
       "applicable": 491,
@@ -595,11 +595,11 @@
     "revised": {
      "L12_opening": {
       "applicable": 491,
-      "pass_pct": 97.8
+      "pass_pct": 98.4
      },
      "L12_own_window": {
       "applicable": 491,
-      "pass_pct": 43.4
+      "pass_pct": 81.1
      },
      "L3_egress": {
       "applicable": 491,
@@ -621,17 +621,17 @@
     "pass_all_pct": {
      "submitted_all": 0.0,
      "submitted_all_without_L5": 0.0,
-     "revised_all": 51.1,
-     "revised_all_own_window": 27.5
+     "revised_all": 51.3,
+     "revised_all_own_window": 44.0
     },
-    "rooms_credited_via_balcony": 420
+    "rooms_credited_via_balcony": 112
    },
    "targeted_actions": {
-    "window_ok": 197,
-    "window_failed": 12,
+    "window_ok": 190,
+    "window_failed": 9,
     "egress_door_ok": 20,
     "egress_door_failed": 1,
-    "balcony_door_ok": 2
+    "balcony_door_ok": 1
    }
   },
   "101": {
@@ -670,11 +670,11 @@
     "revised": {
      "L12_opening": {
       "applicable": 491,
-      "pass_pct": 83.9
+      "pass_pct": 85.3
      },
      "L12_own_window": {
       "applicable": 491,
-      "pass_pct": 33.0
+      "pass_pct": 70.5
      },
      "L3_egress": {
       "applicable": 491,
@@ -696,10 +696,10 @@
     "pass_all_pct": {
      "submitted_all": 0.0,
      "submitted_all_without_L5": 0.0,
-     "revised_all": 67.4,
-     "revised_all_own_window": 28.1
+     "revised_all": 68.6,
+     "revised_all_own_window": 57.4
     },
-    "rooms_credited_via_balcony": 418
+    "rooms_credited_via_balcony": 111
    },
    "after": {
     "n": 491,
@@ -736,11 +736,11 @@
     "revised": {
      "L12_opening": {
       "applicable": 491,
-      "pass_pct": 96.9
+      "pass_pct": 98.0
      },
      "L12_own_window": {
       "applicable": 491,
-      "pass_pct": 77.4
+      "pass_pct": 84.3
      },
      "L3_egress": {
       "applicable": 491,
@@ -762,10 +762,10 @@
     "pass_all_pct": {
      "submitted_all": 67.6,
      "submitted_all_without_L5": 67.6,
-     "revised_all": 82.3,
-     "revised_all_own_window": 71.7
+     "revised_all": 83.1,
+     "revised_all_own_window": 75.2
     },
-    "rooms_credited_via_balcony": 152
+    "rooms_credited_via_balcony": 90
    },
    "correction_actions": {
     "ok": 2919,
@@ -776,11 +776,11 @@
     "submitted": {
      "L1_daylight_window": {
       "applicable": 491,
-      "pass_pct": 66.4
+      "pass_pct": 66.0
      },
      "L2_ventilation_window": {
       "applicable": 491,
-      "pass_pct": 66.4
+      "pass_pct": 66.0
      },
      "L3_egress_reachable": {
       "applicable": 491,
@@ -806,11 +806,11 @@
     "revised": {
      "L12_opening": {
       "applicable": 491,
-      "pass_pct": 97.8
+      "pass_pct": 98.4
      },
      "L12_own_window": {
       "applicable": 491,
-      "pass_pct": 43.4
+      "pass_pct": 81.1
      },
      "L3_egress": {
       "applicable": 491,
@@ -832,17 +832,17 @@
     "pass_all_pct": {
      "submitted_all": 0.0,
      "submitted_all_without_L5": 0.0,
-     "revised_all": 82.9,
-     "revised_all_own_window": 39.7
+     "revised_all": 83.3,
+     "revised_all_own_window": 69.5
     },
-    "rooms_credited_via_balcony": 420
+    "rooms_credited_via_balcony": 112
    },
    "targeted_actions": {
-    "window_ok": 197,
-    "window_failed": 12,
+    "window_ok": 190,
+    "window_failed": 9,
     "egress_door_ok": 20,
     "egress_door_failed": 1,
-    "balcony_door_ok": 2
+    "balcony_door_ok": 1
    }
   },
   "114": {
@@ -881,11 +881,11 @@
     "revised": {
      "L12_opening": {
       "applicable": 491,
-      "pass_pct": 83.9
+      "pass_pct": 85.3
      },
      "L12_own_window": {
       "applicable": 491,
-      "pass_pct": 33.0
+      "pass_pct": 70.5
      },
      "L3_egress": {
       "applicable": 491,
@@ -907,10 +907,10 @@
     "pass_all_pct": {
      "submitted_all": 0.0,
      "submitted_all_without_L5": 0.0,
-     "revised_all": 76.2,
-     "revised_all_own_window": 30.3
+     "revised_all": 77.6,
+     "revised_all_own_window": 64.4
     },
-    "rooms_credited_via_balcony": 418
+    "rooms_credited_via_balcony": 111
    },
    "after": {
     "n": 491,
@@ -947,11 +947,11 @@
     "revised": {
      "L12_opening": {
       "applicable": 491,
-      "pass_pct": 96.9
+      "pass_pct": 98.0
      },
      "L12_own_window": {
       "applicable": 491,
-      "pass_pct": 77.4
+      "pass_pct": 84.3
      },
      "L3_egress": {
       "applicable": 491,
@@ -973,10 +973,10 @@
     "pass_all_pct": {
      "submitted_all": 71.3,
      "submitted_all_without_L5": 71.3,
-     "revised_all": 91.2,
-     "revised_all_own_window": 75.6
+     "revised_all": 92.1,
+     "revised_all_own_window": 80.2
     },
-    "rooms_credited_via_balcony": 152
+    "rooms_credited_via_balcony": 90
    },
    "correction_actions": {
     "ok": 2919,
@@ -987,11 +987,11 @@
     "submitted": {
      "L1_daylight_window": {
       "applicable": 491,
-      "pass_pct": 66.4
+      "pass_pct": 66.0
      },
      "L2_ventilation_window": {
       "applicable": 491,
-      "pass_pct": 66.4
+      "pass_pct": 66.0
      },
      "L3_egress_reachable": {
       "applicable": 491,
@@ -1017,11 +1017,11 @@
     "revised": {
      "L12_opening": {
       "applicable": 491,
-      "pass_pct": 97.8
+      "pass_pct": 98.4
      },
      "L12_own_window": {
       "applicable": 491,
-      "pass_pct": 43.4
+      "pass_pct": 81.1
      },
      "L3_egress": {
       "applicable": 491,
@@ -1043,17 +1043,17 @@
     "pass_all_pct": {
      "submitted_all": 0.0,
      "submitted_all_without_L5": 0.0,
-     "revised_all": 91.9,
-     "revised_all_own_window": 42.0
+     "revised_all": 92.5,
+     "revised_all_own_window": 76.4
     },
-    "rooms_credited_via_balcony": 420
+    "rooms_credited_via_balcony": 112
    },
    "targeted_actions": {
-    "window_ok": 197,
-    "window_failed": 12,
+    "window_ok": 190,
+    "window_failed": 9,
     "egress_door_ok": 20,
     "egress_door_failed": 1,
-    "balcony_door_ok": 2
+    "balcony_door_ok": 1
    }
   }
  }

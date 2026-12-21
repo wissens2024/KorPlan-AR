@@ -1,5 +1,7 @@
 """Revision figures (Buildings R1 6.4 / 13): generated plans drawn as decoded, with only the diagonal-edge rectification
-that the evaluation itself applies, a legend, a scale bar, room labels with areas, and failure / correction panels.
+that the evaluation itself applies, a legend, a scale bar, numbered rooms with an area schedule, and failure / correction
+panels. No per-plan notes or footnotes; all text is 7 pt at the printed width, and the failing checks and added
+openings are described in the figure captions.
 Selection, verification and correction run in the normalized frame used by the evaluation; for drawing only, each plan
 is given the median width-to-depth ratio of the validation plans (envelope_rev.set_aspect, audit A4) and the assumed
 84 m2 exclusive area (estimate_scale).
@@ -26,6 +28,7 @@ import envelope_rev
 from fig_v2_render import ROLE_GROUP, V2_COLOR, GROUP_EN, LEGEND_ORDER, ROLE_EN, WIN_COLOR, DOOR_COLOR
 
 EDIT = "#D62728"
+FS = 7.0          # every label is drawn at the printed size (figures are 5.4 in wide = 13.7 cm)
 
 
 def D(g):
@@ -76,7 +79,7 @@ def draw(ax, g, title, scale=None, labels=True, new_win_from=None, new_door_from
     xs = [p[0] for r in rooms.values() for p in (r.get("polygon") or [])]
     ys = [p[1] for r in rooms.values() for p in (r.get("polygon") or [])]
     if not xs:
-        ax.axis("off"); ax.set_title(title, fontsize=8); return
+        ax.axis("off"); ax.set_title(title, fontsize=FS); return
     x0, x1, y0, y1 = min(xs), max(xs), min(ys), max(ys); span = max(x1 - x0, y1 - y0, 1)
     for k, r in rooms.items():
         p = r.get("polygon") or []
@@ -110,7 +113,7 @@ def draw(ax, g, title, scale=None, labels=True, new_win_from=None, new_door_from
             p = rooms[k].get("polygon") or []
             try: c = Polygon(p).representative_point()
             except Exception: continue
-            ax.text(c.x, c.y, str(no), ha="center", va="center", fontsize=6, zorder=7, fontweight="bold",
+            ax.text(c.x, c.y, str(no), ha="center", va="center", fontsize=FS, zorder=7, fontweight="bold",
                     bbox=dict(boxstyle="circle,pad=0.12", fc="white", ec="#161616", lw=0.4, alpha=0.85))
     elif labels and scale:
         for r in rooms.values():
@@ -127,10 +130,10 @@ def draw(ax, g, title, scale=None, labels=True, new_win_from=None, new_door_from
         L = 2000.0 / scale                                     # 2 m in drawing units
         bx0, by0 = x0, y1 + span * 0.06
         ax.plot([bx0, bx0 + L], [by0, by0], color="black", lw=2, zorder=8)
-        ax.text(bx0 + L / 2, by0 + span * 0.035, "2 m", ha="center", va="top", fontsize=5.5)
+        ax.text(bx0 + L / 2, by0 + span * 0.035, "2 m", ha="center", va="top", fontsize=FS)
     m = span * 0.04
     ax.set_xlim(x0 - m, x1 + m); ax.set_ylim(y1 + span * 0.13, y0 - m); ax.set_aspect("equal"); ax.axis("off")
-    ax.set_title(title, fontsize=7, linespacing=1.1)
+    ax.set_title(title, fontsize=FS, linespacing=1.1, pad=2)
     if note: ax.text(0.5, -0.02, note, transform=ax.transAxes, ha="center", va="top", fontsize=5.2, color="#333",
                      linespacing=1.2)
 
@@ -138,8 +141,9 @@ def draw(ax, g, title, scale=None, labels=True, new_win_from=None, new_door_from
 def legend(fig, y=0.005):
     h = [Patch(facecolor=V2_COLOR[k], edgecolor="#161616", label=GROUP_EN[k]) for k in LEGEND_ORDER]
     h += [Line2D([0], [0], color=DOOR_COLOR, lw=2.4, label="Door"), Line2D([0], [0], color=WIN_COLOR, lw=1.4, label="Window"),
-          Line2D([0], [0], color=EDIT, lw=2.0, label="Added by correction / invalid room")]
-    fig.legend(handles=h, loc="lower center", ncol=6, fontsize=6, frameon=False, bbox_to_anchor=(0.5, y))
+          ]                                   # red edits and invalid rooms are explained in the captions
+    fig.legend(handles=h, loc="lower center", ncol=4, fontsize=FS, frameon=False, bbox_to_anchor=(0.5, y),
+               handlelength=1.4, columnspacing=1.0, borderaxespad=0.2)
 
 
 def main():
@@ -196,9 +200,9 @@ def main():
             break
     # Figure A: accepted plans, numbered rooms + room-area schedule (assumed 84 m2 exclusive area)
     acc = (cats.get("accepted_novel", []) + cats.get("accepted_near", [])) if nov else cats["accepted"][:4]
-    fig = plt.figure(figsize=(7.2, 6.2))
-    gs = fig.add_gridspec(2, 4, width_ratios=[1.35, 0.85, 1.35, 0.85], wspace=0.04, hspace=0.22,
-                          left=0.01, right=0.99, top=0.95, bottom=0.10)
+    fig = plt.figure(figsize=(5.4, 4.35))
+    gs = fig.add_gridspec(2, 4, width_ratios=[1.3, 0.9, 1.3, 0.9], wspace=0.06, hspace=0.12,
+                          left=0.01, right=0.99, top=0.95, bottom=0.15)
     for n, (i, g, _) in enumerate(acc[:4]):
         g = D(g)
         rr, cc = divmod(n, 2)
@@ -207,22 +211,17 @@ def main():
         tag = ""
         if nov and i in nov:
             q = nov[i]
-            tag = ("below near-copy threshold" if is_novel(i) else "near-copy of a training plan") + f" (label IoU {q['sim_label_open']:.2f})"
-        draw(axp, g, f"Sample #{i}\n{tag}" if tag else f"Sample #{i}", scale=s_, numbers=sch)
-        lines = [f"{no:>2}  {nm:<16s}{a_:5.1f}" for no, nm, a_, k in sch]
-        rooms_ = g.get("rooms") or {}
-        exc = sum(a_ for no, nm, a_, k in sch if rooms_[k].get("role") not in ("발코니", "실외기실"))
-        bal = sum(a_ for no, nm, a_, k in sch if rooms_[k].get("role") in ("발코니", "실외기실"))
-        lines += ["", f"    Exclusive*      {exc:5.1f}", f"    Balcony/service {bal:5.1f}"]
-        axs_.text(0.0, 0.93, "No. Room             m²\n" + "\n".join(lines), fontsize=5.6, family="monospace",
-                  transform=axs_.transAxes, va="top", linespacing=1.15)
+            tag = ("not a near copy" if is_novel(i) else "near copy") + f" (IoU {q['sim_label_open']:.2f})"
+        draw(axp, g, f"#{i}: {tag.replace(' (', chr(10) + '(')}" if tag else f"#{i}", scale=s_, numbers=sch)
+        col = lambda x, ha, txt: axs_.text(x, 0.93, txt, fontsize=FS, transform=axs_.transAxes, va="top", ha=ha,
+                                           linespacing=1.18)
+        col(0.13, "right", "No.\n" + "\n".join(str(no) for no, nm, a_, k in sch))
+        col(0.19, "left", "Room\n" + "\n".join(nm for no, nm, a_, k in sch))
+        col(0.98, "right", "m²\n" + "\n".join(f"{a_:.1f}" for no, nm, a_, k in sch))
     legend(fig, y=0.0)
-    fig.text(0.01, 0.075, f"* Generated plans carry no scale or aspect ratio; drawn with the median width-to-depth ratio of the validation plans "
-             f"({envelope_rev.ASPECT:.2f})\nand an assumed exclusive floor area of 84 m² (balconies and service rooms excluded); dimensions and areas are for reading only.",
-             fontsize=5.6, color="#333")
     fa = os.path.join(a.out_dir, f"{a.prefix}_accepted.png"); fig.savefig(fa, dpi=a.dpi, facecolor="white"); plt.close(fig)
     # Figure B: corrected (before / after) and failures
-    fig, axs = plt.subplots(3, 4, figsize=(7.2, 6.4))
+    fig, axs = plt.subplots(3, 4, figsize=(5.4, 5.3))
     for c, (i, g, extra) in enumerate(cats["corrected"][:2]):
         g2, nw, nd, rb, acts = extra
         g, g2 = D(g), D(g2)
@@ -230,20 +229,18 @@ def main():
         why = []
         if not rb["L12_opening"].get("pass", True): why.append(f"opening: {rb['L12_opening']['fail_rooms']} room(s)")
         if not rb["L3_egress"].get("pass", True): why.append(f"unreachable from entrance: {rb['L3_egress'].get('unreached', 0)} room(s)")
-        draw(axs[0, 2 * c], g, f"#{i} before correction", scale=s, labels=False, note="\n".join(why))
+        draw(axs[0, 2 * c], g, f"#{i} before correction", scale=s, labels=False)
         s2, _ = estimate_scale(g2)
-        draw(axs[0, 2 * c + 1], g2, f"#{i} after correction", scale=s2, labels=False, new_win_from=nw, new_door_from=nd,
-             note=f"added: {len(g2.get('windows') or []) - nw} window(s),\n{len(g2.get('doors') or []) - nd} door(s)")
+        draw(axs[0, 2 * c + 1], g2, f"#{i} after correction", scale=s2, labels=False, new_win_from=nw, new_door_from=nd)
     for c, (i, g, extra) in enumerate(cats["corrected"][2:4]):
         g2, nw, nd, rb, acts = extra
         g, g2 = D(g), D(g2)
         why = []
         if not rb["L12_opening"].get("pass", True): why.append(f"opening: {rb['L12_opening']['fail_rooms']} room(s)")
         if not rb["L3_egress"].get("pass", True): why.append(f"unreachable from entrance: {rb['L3_egress'].get('unreached', 0)} room(s)")
-        s, _ = estimate_scale(g); draw(axs[1, 2 * c], g, f"#{i} before correction", scale=s, labels=False, note="\n".join(why))
+        s, _ = estimate_scale(g); draw(axs[1, 2 * c], g, f"#{i} before correction", scale=s, labels=False)
         s2, _ = estimate_scale(g2); draw(axs[1, 2 * c + 1], g2, f"#{i} after correction", scale=s2, labels=False,
-                                         new_win_from=nw, new_door_from=nd,
-                                         note=f"added: {len(g2.get('windows') or []) - nw} window(s),\n{len(g2.get('doors') or []) - nd} door(s)")
+                                         new_win_from=nw, new_door_from=nd)
     KN = {"repeat": "self-intersecting room (repeated corner)", "spike": "self-intersecting room (spike)"}
     fails = [(KN[x[2]], x) for x in sorted(cats["failed_selfint"], key=lambda x: x[2])] + [("disconnected at τ = 2%", x) for x in cats["failed_connect"]]
     fails += [("footprint fill/convexity", x) for x in cats["failed_footprint"]]
@@ -258,7 +255,7 @@ def main():
         s, _ = estimate_scale(g); draw(ax, g, f"#{i} rejected:\n{lab.replace(' (', chr(10) + '(')}", scale=s, labels=False, bad_rooms=bad)
     for ax in axs.flat:
         if not ax.has_data(): ax.axis("off")
-    legend(fig, y=0.0); fig.subplots_adjust(bottom=0.08, top=0.96, wspace=0.05, hspace=0.25)
+    legend(fig, y=0.0); fig.subplots_adjust(left=0.01, right=0.99, bottom=0.13, top=0.95, wspace=0.06, hspace=0.42)
     fb = os.path.join(a.out_dir, f"{a.prefix}_corrected_failed.png"); fig.savefig(fb, dpi=a.dpi, facecolor="white"); plt.close(fig)
     meta = {k: [x[0] for x in v] for k, v in cats.items()}
     json.dump(meta, open(os.path.join(a.out_dir, f"{a.prefix}_picks.json"), "w"), indent=1)

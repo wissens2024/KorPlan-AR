@@ -19,18 +19,18 @@
    "n": 1000
   },
   "total": {
-   "mean_ms": 4.6,
-   "median_ms": 4.5,
-   "p95_ms": 8.2,
+   "mean_ms": 4.9,
+   "median_ms": 4.6,
+   "p95_ms": 9.4,
    "n": 1000
   }
  },
  "rules_per_drawable_plan": {
-  "mean_ms": 2.1,
-  "median_ms": 2.1,
-  "p95_ms": 3.0,
+  "mean_ms": 2.7,
+  "median_ms": 2.3,
+  "p95_ms": 6.4,
   "n": 420
  },
  "drawable_per_pass": 420,
- "accepted_per_pass": 398
+ "accepted_per_pass": 407
 }

@@ -14,7 +14,10 @@ Per checkpoint/variant (one saved file of 1,000 samples each):
                              balcony-mediated openings, L3 egress over door/open boundaries) pass after the targeted
                              correction (scripts/rules_rev.py); C_area84 adds L4/L6 at the assumed 84 m2; C_novel = C
                              and not a near copy
-  cost       : generation seconds, peak GPU memory, seconds and estimated energy per accepted plan (board power limit).
+  cost       : generation seconds, peak GPU memory, seconds and energy per accepted plan. Where a clean re-measurement
+               exists (results_rev/timing_rev, scripts/timing_rev.sh: same checkpoint and seed on an otherwise idle GPU,
+               regenerated samples identical to the saved ones), its seconds are used and energy = mean GPU board power
+               over the run (nvidia-smi, 1-s samples) x generation seconds; otherwise the saved file's seconds.
 Across seeds (K = k_grp_s{S}_ep80, RK = rk_grp_s{S}_ep180): per-seed values, mean, SD, 95% t interval over seeds, the
 paired RK - K difference, and a two-level bootstrap (seeds, then layout clusters within a seed; a cluster = the nearest
 training plan by label+openings, so samples that copy the same training plan are resampled together).
@@ -29,7 +32,43 @@ RULES = ["L1_daylight_window", "L2_ventilation_window", "L1_daylight_ratio", "L3
          "L4_bedroom_min_area", "L5_dwelling_min_area", "L6_refuge_area"]
 BY_CONSTRUCTION = {"L5_dwelling_min_area"}
 T975 = {1: 12.706, 2: 4.303, 3: 3.182, 4: 2.776, 5: 2.571, 6: 2.447, 7: 2.365, 8: 2.306, 9: 2.262}
-POWER_W = 250.0
+POWER_W = 250.0                       # power limit; used only where no clean timing exists (flagged in the output)
+TIMING_DIR = "timing_rev"
+
+
+def clean_timing(d, name):
+    """Clean generation time and measured GPU energy for variant `name`, or None."""
+    import csv, datetime as dt
+    p = f"{d}/{TIMING_DIR}/{name}.jsonl"
+    pm = f"{d}/{TIMING_DIR}/{name}.meta.json"       # header line of the .jsonl (released; the samples are not)
+    if os.path.exists(p):
+        meta = json.loads(open(p, encoding="utf-8").readline())["_meta"]
+    elif os.path.exists(pm):
+        meta = json.load(open(pm, encoding="utf-8"))["_meta"]
+    else:
+        return None
+    t0 = t1 = None
+    for line in open(f"{d}/{TIMING_DIR}/timing.log", encoding="utf-8"):
+        m = re.match(r"\[(\d\d-\d\d \d\d:\d\d:\d\d)\] (start|end) (\S+)", line)
+        if m and m.group(3) == name:
+            t = dt.datetime.strptime("2026-" + m.group(1), "%Y-%m-%d %H:%M:%S")
+            if m.group(2) == "start": t0 = t
+            else: t1 = t
+    ws = []
+    for r in csv.reader(open(f"{d}/{TIMING_DIR}/gpu0_power.csv", encoding="utf-8")):
+        if not r or r[0].startswith("timestamp"):
+            continue
+        try:
+            t = dt.datetime.strptime(r[0].strip()[:19], "%Y/%m/%d %H:%M:%S")
+        except ValueError:
+            continue
+        if t0 and t1 and t0 <= t <= t1:
+            ws.append(float(r[2].strip().split()[0]))
+    if not ws:
+        return None
+    return {"gen_seconds": meta["gen_seconds"], "peak_mem_mb": meta.get("peak_mem_mb"), "device": meta.get("device"),
+            "mean_board_power_W": round(sum(ws) / len(ws), 1), "power_samples": len(ws),
+            "energy_Wh_run": sum(ws) / len(ws) * meta["gen_seconds"] / 3600}
 
 
 def load(p):
@@ -138,8 +177,17 @@ def per_variant(d, name):
             out["targeted_actions"] = dict(actr); out["plans_edited_by_targeted_correction"] = pct(nact)
         g = out["gen"]
         AC = C if ra_app else B
-        if g.get("gen_seconds") and AC:
-            out["cost"] = {"gen_seconds_per_1000": round(g["gen_seconds"] * 1000 / n), "acceptance": "C" if ra_app else "B",
+        ct = clean_timing(d, name)
+        if ct and AC:
+            out["cost"] = {"source": "clean re-measurement (timing_rev)", "gen_seconds_per_1000": round(ct["gen_seconds"] * 1000 / n),
+                           "acceptance": "C" if ra_app else "B", "seconds_per_candidate": round(ct["gen_seconds"] / n, 2),
+                           "seconds_per_accepted": round(ct["gen_seconds"] / AC, 1),
+                           "mean_board_power_W": ct["mean_board_power_W"], "power_samples": ct["power_samples"],
+                           "energy_Wh_run": round(ct["energy_Wh_run"], 2), "energy_Wh_per_accepted_measured": round(ct["energy_Wh_run"] / AC, 3),
+                           "peak_mem_mb": ct["peak_mem_mb"], "device": ct["device"], "sampler": g.get("sampler", "uncached")}
+        elif g.get("gen_seconds") and AC:
+            out["cost"] = {"source": "saved file (GPU possibly shared)", "gen_seconds_per_1000": round(g["gen_seconds"] * 1000 / n),
+                           "acceptance": "C" if ra_app else "B",
                            "seconds_per_accepted": round(g["gen_seconds"] / AC, 1),
                            "energy_Wh_per_accepted_at_power_limit": round(POWER_W * g["gen_seconds"] / AC / 3600, 2),
                            "peak_mem_mb": g.get("peak_mem_mb"), "sampler": g.get("sampler", "uncached")}
@@ -233,7 +281,7 @@ def main():
     seeds = {}
     for label, pat in (("K_ep80", r"^korplan_ar_k_grp_s(\d+)_ep80$"), ("K_ep100", r"^korplan_ar_k_grp_s(\d+)_ep100$"),
                        ("RK_ep180", r"^korplan_ar_rk_grp_s(\d+)_ep180$"),
-                       # longer training, both at 300 target-domain epochs (RK: R epoch 80 + 300); Table 8
+                       # longer training, both at 300 target-domain epochs (RK: R epoch 80 + 300); CONTROLS_INTERPRETATION.md section 6
                        ("K_long300", r"^korplan_ar_k_grp_s(\d+)_long_ep300$"), ("RK_long300", r"^korplan_ar_rk_grp_s(\d+)_long_ep380$")):
         its = sorted(((int(re.match(pat, k).group(1)), v) for k, v in V.items() if re.match(pat, k)), key=lambda x: x[0])
         if not its: continue

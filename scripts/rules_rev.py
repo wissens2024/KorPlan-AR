@@ -24,6 +24,14 @@ Checks (all on the decoded typed graph; adjacency = door and open-boundary edges
   L5_dwelling   reported only
   L6_refuge     every refuge space >= 2 m2 under the assumed scale; applicable only when a refuge space exists
 pass_all = L12_opening and L3_egress and L4_bedroom and L6_refuge (when applicable).
+
+Window credit (2026-12-21): a window counts for every room whose edge carries it. The codec records a decoded window on
+the first room (by id) of its corner-pair edge only, so a window on an edge shared by two rooms counted for one of them,
+chosen by room numbering; window_credit() adds the other rooms of that edge (graph walls[].rooms / walls[].openings).
+Correction (2026-12-21): a window is added on the longest exterior part of the room's edges, found geometrically
+(exterior_runs: no room within LINK_TAU * L outside the edge). gen_verify._room_exterior_edges, used before, treated
+every edge not repeated identically by another room as exterior, so an edge meeting another room at a T-junction counted
+as exterior and some added windows sat on interior walls.
 """
 from __future__ import annotations
 import networkx as nx
@@ -109,16 +117,87 @@ def link_graph(g: dict, geom: bool = False) -> nx.Graph:
     return G
 
 
+def window_credit(g: dict) -> dict:
+    """room key (str) -> set of window ids on the room's edges: the room a window is recorded on (belongs_to,
+    window_ids) and, for a decoded window, every room whose cycle contains its corner-pair edge (walls[].rooms).
+    Only windows present in g['windows'] are taken from walls, so removing a window from g['windows'] removes its credit."""
+    rooms = g.get("rooms") or {}
+    wins = {str(w.get("id")) for w in g.get("windows") or []}
+    cred = {str(k): set() for k in rooms}
+    for w in g.get("windows") or []:
+        b = str(w.get("belongs_to"))
+        if b in cred:
+            cred[b].add(str(w.get("id")))
+    for wall in g.get("walls") or []:
+        ws = [str(o) for o in wall.get("openings") or [] if str(o) in wins]
+        if ws:
+            for rid in wall.get("rooms") or []:
+                if str(rid) in cred:
+                    cred[str(rid)].update(ws)
+    for k, r in rooms.items():                                   # repairs may record windows only on the room
+        cred[str(k)].update(str(x) for x in (r.get("window_ids") or []))
+    return cred
+
+
+def _win_counts(g: dict) -> dict:
+    cred = window_credit(g)
+    return {str(k): max(len(cred[str(k)]), r.get("n_windows") or 0) for k, r in (g.get("rooms") or {}).items()}
+
+
+def exterior_runs(g: dict, k) -> list:
+    """Exterior parts of room k's boundary: parts of its edges with no room (including k itself) inside the outward
+    strip of depth LINK_TAU * L (L = longer side of the plan's room bounding box). Returns [(length, a, b, edge_a, edge_b)]."""
+    from shapely.geometry.polygon import orient
+    from shapely.ops import unary_union
+    P = {}
+    for kk, r in (g.get("rooms") or {}).items():
+        p = r.get("polygon") or []
+        if len(p) >= 3:
+            try:
+                q = Polygon(p)
+                q = q if q.is_valid else q.buffer(0)
+                if not q.is_empty:
+                    P[str(kk)] = q
+            except Exception:
+                pass
+    if str(k) not in P:
+        return []
+    bb = [q.bounds for q in P.values()]
+    L = max(max(x[2] for x in bb) - min(x[0] for x in bb), max(x[3] for x in bb) - min(x[1] for x in bb))
+    tol = LINK_TAU * L
+    occ = unary_union(list(P.values()))
+    eps_a = 1e-9 * max(L, 1.0) ** 2
+    runs = []
+    for part in getattr(P[str(k)], "geoms", [P[str(k)]]):
+        cs = list(orient(part, sign=1.0).exterior.coords)       # counter-clockwise: the outside is to the right
+        for a, b in zip(cs[:-1], cs[1:]):
+            dx, dy = b[0] - a[0], b[1] - a[1]
+            ln = (dx * dx + dy * dy) ** 0.5
+            if ln <= 1e-9:
+                continue
+            ux, uy = dx / ln, dy / ln
+            nx_, ny_ = uy, -ux
+            strip = Polygon([a, b, (b[0] + nx_ * tol, b[1] + ny_ * tol), (a[0] + nx_ * tol, a[1] + ny_ * tol)])
+            hit = strip.intersection(occ)
+            cov = []
+            for h in getattr(hit, "geoms", [hit]):
+                if h.is_empty or h.area <= eps_a:
+                    continue
+                ts = [(x - a[0]) * ux + (y - a[1]) * uy for x, y in h.exterior.coords]
+                cov.append((max(0.0, min(ts)), min(ln, max(ts))))
+            cov.sort()
+            t = 0.0
+            for c0, c1 in cov + [(ln, ln)]:
+                if c0 > t + 1e-6 * L:
+                    runs.append((c0 - t, (a[0] + ux * t, a[1] + uy * t), (a[0] + ux * c0, a[1] + uy * c0), a, b))
+                t = max(t, c1)
+    return runs
+
+
 def verify_rev(g: dict, geom: bool = False) -> dict:
     rooms = {str(k): v for k, v in (g.get("rooms") or {}).items()}
     scale = g.get("scale_mm_per_px")
-    nwin = {k: 0 for k in rooms}
-    for w in g.get("windows") or []:
-        b = str(w.get("belongs_to"))
-        if b in nwin:
-            nwin[b] += 1
-    for k, r in rooms.items():                                   # repairs may record windows only on the room
-        nwin[k] = max(nwin[k], len(r.get("window_ids") or []), r.get("n_windows") or 0)
+    nwin = _win_counts(g)
     G = link_graph(g, geom)
     res = {}
     hab = [k for k, r in rooms.items() if _role(r) in HAB]
@@ -169,8 +248,9 @@ def _nk(k):
 def correct_rev(g: dict, geom: bool = False) -> list[dict]:
     """Targeted localized correction for the revised profile: only rooms/plans that fail a revised check are edited.
       entrance missing      -> reconstruct an entrance (gen_verify._ensure_entrance, as in the submitted correction)
-      L12 room fails        -> add a window at the midpoint of the room's longest exterior edge; if the room has no
-                               exterior edge, add a door to an adjacent balcony that has a window; otherwise unresolved
+      L12 room fails        -> add a window at the midpoint of the longest exterior part of the room's edges
+                               (exterior_runs); if there is none, add a door to an adjacent balcony that has a window;
+                               otherwise unresolved
       L3 unreached rooms    -> add a door to an adjacent reached room (shared wall), repeated until nothing changes
     Returns the list of actions (kind, room, ok)."""
     import math
@@ -188,9 +268,7 @@ def correct_rev(g: dict, geom: bool = False) -> list[dict]:
     S = {str(k): k for k in rooms}
 
     def nwin(k):
-        r = rooms[k]
-        n = sum(1 for w in g["windows"] if str(w.get("belongs_to")) == str(k))
-        return max(n, len(r.get("window_ids") or []), r.get("n_windows") or 0)
+        return _win_counts(g).get(str(k), 0)
 
     def graph():
         return link_graph(g, geom)
@@ -201,14 +279,14 @@ def correct_rev(g: dict, geom: bool = False) -> list[dict]:
             continue
         if any(_role(rooms[S[j]]) == "발코니" and nwin(S[j]) >= 1 for j in G[str(k)]):
             continue
-        ext = GV._room_exterior_edges(rooms, k)
+        ext = exterior_runs(g, k)
         if ext:
-            a, b = max(ext, key=lambda e: (e[0][0] - e[1][0]) ** 2 + (e[0][1] - e[1][1]) ** 2)
-            wl = max(24.0, min(80.0, math.hypot(b[0] - a[0], b[1] - a[1]) * 0.6))
+            ln, a, b, ea, eb = max(ext, key=lambda e: e[0])
+            wl = max(24.0, min(80.0, ln * 0.6))
             name = f"winV{wid}"; wid += 1
             g["windows"].append({"id": name, "belongs_to": k, "position": [(a[0] + b[0]) / 2.0, (a[1] + b[1]) / 2.0],
                                  "width_px": round(wl, 1), "on_wall": None,
-                                 "orientation_deg": 90.0 if abs(b[0] - a[0]) < abs(b[1] - a[1]) else 0.0})
+                                 "orientation_deg": 90.0 if abs(eb[0] - ea[0]) < abs(eb[1] - ea[1]) else 0.0})
             r.setdefault("window_ids", []).append(name)
             acts.append({"kind": "window", "room": str(k), "ok": True}); continue
         done = False

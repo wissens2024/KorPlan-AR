@@ -2,7 +2,7 @@
 
 Open markers: checkpoints at epochs 260 and 280, evaluated after the epoch-300 results had been seen.
 x = target-domain training epochs (RK: fine-tuning epochs after R epoch 80, i.e. cumulative epoch - 80).
-Panels: (a) drawable-clean rate (tau = 2%), (b) acceptance after correction (C). Values from results_rev/numbers_rev.json
+Default: one panel, geometric-validity rate (tau = 2%); --both adds (b) acceptance after correction (C). Values from results_rev/numbers_rev.json
 (n = 1,000 generated plans per checkpoint, T = 1.0, top-k 40). Points without results are skipped and listed.
 Usage: python scripts/fig_learning_curve_rev.py [--out results_rev/figs/fig_learning_curve_rev.png]
 """
@@ -35,14 +35,20 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--numbers", default="results_rev/numbers_rev.json")
     ap.add_argument("--out", default="results_rev/figs/fig_learning_curve_rev.png")
+    ap.add_argument("--both", action="store_true", help="two panels (validity and acceptance); default: validity only")
     a = ap.parse_args()
     V = json.load(open(a.numbers, encoding="utf-8"))["variants"]
     plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 7.5, "axes.edgecolor": MUTED, "axes.linewidth": 0.6,
                          "xtick.color": MUTED, "ytick.color": MUTED, "xtick.major.width": 0.6, "ytick.major.width": 0.6})
-    fig, axes = plt.subplots(1, 2, figsize=(7.0, 2.7), sharey=True)
+    if a.both:
+        fig, axes = plt.subplots(1, 2, figsize=(7.0, 2.7), sharey=True)
+        panels = ((axes[0], "drawable_tau2", "(a) Geometrically valid plans (τ = 2%)"),
+                  (axes[1], "accept_C_primary", "(b) Acceptance after correction"))
+    else:                       # printed at 13.7 cm: figsize in inches = print size, so fonts print at their size
+        fig, ax0 = plt.subplots(1, 1, figsize=(5.4, 2.6)); axes = [ax0]
+        panels = ((ax0, "drawable_tau2", None),)
     missing = []; ymax = 0
-    for ax, key, title in ((axes[0], "drawable_tau2", "(a) Drawable-clean rate (τ = 2%)"),
-                           (axes[1], "accept_C_primary", "(b) Acceptance after correction")):
+    for ax, key, title in panels:
         for pts, col, mk, lab in ((K_PTS, BLUE, "o", "K"), (RK_PTS, ORANGE, "s", "RK")):
             xs, ys, miss = series(V, pts, key); missing += [f"{key}:{m}" for m in miss]
             if not xs: continue
@@ -53,12 +59,12 @@ def main():
                         fontsize=8, fontweight="bold", color=INK)
             ymax = max(ymax, max(ys))
         ax.axvline(100, color=MUTED, lw=0.6, ls=(0, (2, 2)), zorder=1)
-        ax.set_title(title, fontsize=8, loc="left", color=INK)
+        if title: ax.set_title(title, fontsize=8, loc="left", color=INK)
         ax.set_xlabel("Target-domain training epochs", color=INK)
         ax.set_xticks([40, 80, 100, 140, 180, 240, 300]); ax.set_xlim(25, 325)
         ax.grid(axis="y", color=GRID, lw=0.6); ax.set_axisbelow(True)
         for s in ("top", "right"): ax.spines[s].set_visible(False)
-    axes[0].set_ylabel("% of 1,000 generated plans", color=INK)
+    axes[0].set_ylabel("% of 1,000 generated plans" if a.both else "Geometrically valid plans (%)", color=INK)
     top = 10 * (int(ymax // 10) + 1)
     axes[0].set_ylim(0, top)
     axes[0].text(102, top * 0.97, "end of the\nstandard schedule", fontsize=6.2, color=MUTED, va="top", ha="left")

@@ -10,7 +10,8 @@ eligible opening and circulation violations are corrected locally, and other fai
 > Clean-room implementation; no third-party generator source code is reused.
 
 This repository has been public since 7 December 2026. Releases: `v1.0-buildings` and `v1.0.1-buildings` belong to the
-original submission; `rev1-buildings` (this version) belongs to the revised manuscript.
+original submission; `rev1-buildings` and `rev1.1-buildings` (this version) belong to the revised manuscript, rev1.1
+with the changes of 21 December 2026 listed under [What changed](#what-changed).
 
 * [Revised manuscript (rev1)](#revised-manuscript-rev1): layout-grouped split, revised rule profile, controls
 * [Original submission (v1.0)](#original-submission-v10): the three reproduction levels of the submitted version
@@ -27,20 +28,23 @@ export PYTHONPATH=src
 ## Revised manuscript (rev1)
 
 The revised manuscript re-evaluates all models on a layout-grouped split with a revised rule profile and adds control
-experiments. Its results are in `results_rev/`; the per-sample evaluation files (213 files, 322 MB unpacked) are
-attached to the `rev1-buildings` release as `korplan_ar_rev1_results_per_sample.zip`.
+experiments. Its results are in `results_rev/`; the per-sample evaluation files (204 files, 300 MB unpacked) are
+attached to the `rev1.1-buildings` release as `korplan_ar_rev1.1_results_per_sample.zip`.
 
 ### What changed
 
 * **Layout-grouped split.** Built from the deduplicated training set (2,324 plans): training plans whose room-type maps
   (64 × 64, best of the eight rotations and reflections) have a similarity of at least 0.99 are clustered, one plan per
-  cluster is kept, and clusters similar to a validation or evaluation plan are dropped. 1,889 / 492 / 541 plans
-  (`data/splits/korean_grouped_train.txt`, `data/splits/grouped_split_report.json`, `scripts/build_grouped_tokens.py`).
+  cluster is kept, and clusters similar to a validation or evaluation plan are dropped; evaluation plans with a
+  similarity of at least 0.99 to a validation plan are then removed (269). 1,889 / 492 / 272 plans
+  (`data/splits/korean_grouped_train.txt`, `korean_val.txt`, `korean_grouped_test.txt`, `grouped_split_report.json`;
+  `scripts/build_grouped_tokens.py`, `scripts/group_heldout_rev.py`).
 * **Connectivity with a calibrated allowance.** Rooms count as connected when every gap satisfies d ≤ τL with τ = 0.02
   (L = longer side of the plan's bounding box), calibrated on real plans of both corpora and on CubiCasa5K.
-* **Revised rule profile v1.1 and targeted correction** (`scripts/rules_rev.py`). Acceptance C = drawable-clean
-  (τ = 2%) ∧ L1/L2 opening presence ∧ L3 entrance reachability; area checks are reported separately under an assumed
-  floor area. The submitted profile is still evaluated for comparison (Appendix C).
+* **Revised rule profile v1.1 and localized correction** (`scripts/rules_rev.py`). Acceptance C = geometrically valid
+  before correction (τ = 2%) ∧ L1/L2 opening presence ∧ L3 entrance reachability after correction (Equation (9));
+  area checks are reported separately under an assumed floor area. The submitted profile is still evaluated for
+  comparison.
 * **Sampling with a key/value cache** (`scripts/kvgen.py`), giving the same tokens as the uncached sampler under the
   same random state. Plans are generated once (`scripts/gen_save.py`) and scored on the CPU (`scripts/eval_saved.py`,
   `scripts/novelty_saved.py`, `scripts/accept_saved.py`).
@@ -50,11 +54,22 @@ attached to the `rev1-buildings` release as `korplan_ar_rev1_results_per_sample.
   (`scripts/xmask.py`). Every run is listed in `results_rev/jobs.txt`.
 * **RPLAN exclusions.** The 59 RPLAN records that are not in the serialized corpus, with partition and reason
   (`data/splits/rplan_excluded.csv`, `scripts/rplan_excluded_rev.py`).
+* **Changes of 21 December 2026 (rev1.1).** (i) The evaluation partition is reduced from 541 to 272 plans (layout-grouped
+  split above). (ii) A window counts for every room whose edge carries it; before, a decoded window on an edge shared by
+  two rooms counted only for the first of them by room number. (iii) A window added by correction is placed on the
+  longest exterior part of the room's edges, found geometrically; before, an edge meeting another room at a T-junction
+  could be taken as exterior. All acceptance files and the analyses that depend on them were recomputed with
+  `PYTHONHASHSEED=0` (`scripts/rerun_accept_1221.sh`, `scripts/rerun_deps_1221.sh`; logs in `results_rev/logs/acc1221/`).
+  (iv) Added checks: the geometry of accepted plans after entrance reconstruction, the only edit that changes room
+  geometry (`postcorr_geom_rev.py`); the window side of L12 (`window_side_rev.py`); independence of accepted samples
+  (`runs_test_rev.py`); connectivity before snapping on the same plans (`calib_presnap_same_rev.py`); corpus statistics
+  (`data_stats_rev.py`); the corner-shuffle control (`shuffle_axis_check_rev.py`); generation time re-measured on an
+  idle GPU (`timing_rev.sh`).
 
 ### Level 1: no data (CPU)
 
 ```bash
-unzip korplan_ar_rev1_results_per_sample.zip -d results_rev   # from the rev1-buildings release
+unzip korplan_ar_rev1.1_results_per_sample.zip -d results_rev   # from the rev1.1-buildings release
 python scripts/numbers_rev.py --dir results_rev --boot 2000   # rewrites results_rev/numbers_rev.json and numbers_rev.md
 python scripts/table_values_rev.py                            # rewrites results_rev/table_values_rev.json
 git status --short results_rev                                # expected: only the unpacked per-sample files are new
@@ -70,18 +85,19 @@ identical to the released versions.
 V=data/vocab/tokens_korean_gated.json; M=korplan_ar_rk_grp_s42_ep180; O=results_repro; mkdir -p $O
 export PYTHONHASHSEED=0                                                     # see "Expected differences"
 python scripts/gen_save.py --ckpt <checkpoint $M.pt> --vocab $V --out $O/$M.jsonl          # 1000 plans, seed 42 (GPU)
-python scripts/eval_saved.py --samples $O/$M.jsonl --vocab $V --json-out $O/ev_$M.json     # Table 6
+python scripts/eval_saved.py --samples $O/$M.jsonl --vocab $V --json-out $O/ev_$M.json     # Table 5
 python scripts/accept_saved.py --samples $O/$M.jsonl --eval $O/ev_$M.json --vocab $V \
-       --json-out $O/acc_$M.json                                                           # Tables 10 and 11
+       --json-out $O/acc_$M.json                                                           # Tables 9 and 10
 python scripts/novelty_saved.py --samples $O/$M.jsonl --eval $O/ev_$M.json --vocab $V \
-       --data <grouped token corpus> --json-out $O/nov_$M.json                             # Table 8
+       --data <grouped token corpus> --json-out $O/nov_$M.json                             # Table 7
 python scripts/numbers_rev.py --dir $O                                      # compare with results_rev/numbers_rev.json
 ```
 
 Generation of 1000 plans takes about 20 minutes on one RTX 3080; scoring takes about 8 minutes on the CPU, most of
 it the similarity search of `novelty_saved.py`. Options for the
 controls: `--xmask`, `--temperature`, `--top-k` (`results_rev/jobs.txt`). For the real-plan reference values, score the
-validation plans themselves: `scripts/gt_as_samples_rev.py` writes them in the sample format (usage in its header).
+validation plans themselves: `scripts/gt_as_samples_rev.py` writes them in the sample format (usage in its header);
+the commands for the evaluation plans are in `scripts/rerun_accept_1221.sh`.
 
 ### Level 3: retrain from the token corpora
 
@@ -104,11 +120,13 @@ settings (model size, batch, learning rate, evaluation thresholds) and the `ge` 
 * Level 1: identical values.
 * Level 2, same software stack (Python 3.11, PyTorch 2.5.1 with CUDA 12.1): the generated tokens (checked on 16 plans) and
   the `ev_` and `nov_` files (checked on all 1000 plans of RK seed 42) are identical. In `acc_`, the correction step breaks ties between equally suitable
-  neighbouring rooms in an order that depends on Python's hash seed, and the released files were produced without a
-  fixed seed. Which room receives an added door can therefore differ in individual plans; the reported values do not
-  change (checked for RK seed 42 under three hash seeds: all 24 summary rates, the rule pass rates and the edit counts
-  identical). Set
-  `PYTHONHASHSEED` for repeatable runs.
+  neighbouring rooms in an order that depends on Python's hash seed; the released files were produced with
+  `PYTHONHASHSEED=0` (rescoring the saved samples of RK seed 42 under it reproduces its `acc_` file byte for byte). Under
+  another hash seed, which room receives an added door can differ in individual
+  plans (rev1 check, RK seed 42 under three hash seeds: all 24 summary rates, the rule pass rates and the edit counts
+  identical).
+* Figure 5 depends on the hash seed through the same tie-breaking; the manuscript figure was rendered with
+  `PYTHONHASHSEED=39` and `--dpi 400`.
 * Retraining, or a different GPU, CUDA or PyTorch version: individual rates change by a few percentage points.
 
 ### Paper ↔ scripts (revised manuscript)
@@ -116,22 +134,26 @@ settings (model size, batch, learning rate, evaluation thresholds) and the `ge` 
 | Result in the revised manuscript | Script | Result file in `results_rev/` |
 |---|---|---|
 | Figure 1 | `fig_pipeline_rev.py` | `figs/fig_pipeline_rev.png` (release) |
-| Figure 2, data selection; RPLAN exclusions | `fig_funnel_rev.py`, `funnel_breakdown_rev.py`, `rplan_excluded_rev.py` | `funnel_gate_breakdown.json`, `data/splits/rplan_excluded.csv` |
-| Table 3, descriptive statistics | `descriptive_stats_rev.py` | `descriptive_stats.json` |
-| Table 5, rule profile v1.1; targeted correction | `rules_rev.py` | – |
-| Tables 6, 7 and 11, D1, E1 (rows 2–5), F1, F2, G3 | `gen_save.py`, `eval_saved.py`, `novelty_saved.py`, `accept_saved.py`; `numbers_rev.py`, `table_values_rev.py` | `numbers_rev.json`, `table_values_rev.json` |
-| Figure 3, learning curves | `fig_learning_curve_rev.py` | `figs/fig_learning_curve_rev.png` (release) |
-| Table 8, similarity to the training plans | `novelty_saved.py` | `nov_*.json` (release) |
+| Figure 2, data selection; RPLAN exclusions; held-out grouping | `fig_funnel_rev.py`, `funnel_breakdown_rev.py`, `rplan_excluded_rev.py`, `group_heldout_rev.py` | `funnel_gate_breakdown.json`, `data/splits/rplan_excluded.csv`, `data/splits/grouped_split_report.json` |
+| Table 4, rule profile v1.1; localized correction | `rules_rev.py` | – |
+| Tables 5, 6, C1, D1, D2 and E2 | `gen_save.py`, `eval_saved.py`, `novelty_saved.py`, `accept_saved.py`; `numbers_rev.py`, `table_values_rev.py` | `numbers_rev.json`, `table_values_rev.json` |
+| Section 4.4.1, references under the RPLAN criteria (R, public GSDiff checkpoint, RPLAN validation plans) | `eval_3seed.py`; the GSDiff evaluation runs the GSDiff code and is not included | `../results/main_3seed/r_s42.json`, `gsdiff_drawable.json`, `ev_gt_rplan_val_rplancrit.json` (release) |
+| Figure 3, learning curve | `fig_learning_curve_rev.py` | `figs/fig_learning_curve_rev.png` (release) |
+| Table 7, similarity to the training plans | `novelty_saved.py` | `nov_*.json` (release) |
 | Figures 4 and 5 | `fig_rev.py` | `figs/*_picks.json` |
-| Table 9, connectivity calibration | `calib_connectivity_rev.py`, `calib_cubicasa_rev.py` | `connectivity_calibration_rev.json`, `connectivity_calibration_cubicasa.json` |
-| Table 10 and Table C1, rule pass rates | `accept_saved.py`; real plans: `gt_as_samples_rev.py`, `rules_gt_rev.py`, `gt_summary_rev.py` | `acc_*.json`, `gt_acc_grouped_val.json` (release), `rules_gt_rev_val.json`, `gt_summary_rev.json` |
-| Figure 6, DXF export | `dxf_export_rev.py`, `envelope_rev.py` | `figs/*.dxf` (release) |
+| Table 8, connectivity calibration | `calib_connectivity_rev.py`, `calib_cubicasa_rev.py`, `calib_presnap_same_rev.py` | `connectivity_calibration_rev.json`, `connectivity_calibration_cubicasa.json`, `connectivity_presnap_val_rev.json` |
+| Table 9, rule pass rates | `accept_saved.py`; real plans: `gt_as_samples_rev.py`, `rules_gt_rev.py`, `gt_summary_rev.py` | `acc_*.json`, `gt_acc_grouped_val.json` (release), `rules_gt_rev_val.json`, `gt_summary_rev.json` |
+| Table 10, acceptance and sampling budgets; independence of samples; geometry after correction | `accept_saved.py`, `numbers_rev.py`, `runs_test_rev.py`, `postcorr_geom_rev.py` | `numbers_rev.json`, `table_values_rev.json`, `runs_test_rev.json`, `postcorr_geom_rev.json` |
+| Real plans of the evaluation partition (272) | `eval_saved.py`, `accept_saved.py`, `gt_summary_rev.py` (commands in `rerun_accept_1221.sh`) | `gt_grouped_test.json`, `gt_acc_grouped_test.json` (release), `gt_summary_rev_test.json` |
+| Window side of L12 (Section 4.4.3) | `window_side_rev.py`, `window_side_all_rev.sh` | `winside/*.json` |
+| Figure E1, DXF export | `dxf_export_rev.py`, `envelope_rev.py` | `figs/*.dxf` (release) |
 | Table A1, vocabulary | `appendix_vocab_rev.py` | `appendix_vocab_rev.json` |
-| Table B1, detector | detector not released | `yolo_str_val.json`, `detector_versions_rev.json` |
-| Table G1, negative control | `conn_negctrl_rev.py` | `conn_negative_control.json` |
-| Table G2, correction edits | `submitted_edits_rev.py` | `submitted_edits_*.json` |
-| Computational cost | `cpu_time_rev.py`, `compute_tokens_rev.py` | `cpu_time_rev.json`, `compute_tokens.json` |
-| Further analyses (area scale, thresholds, openings, links, diagonal rectification, snapping) | `rule_scale_sens_rev.py`, `area_accept_rev.py`, `audit_thresholds_rev.py`, `aspect_audit_rev.py`, `opening_edge_rev.py`, `opening_validity_rev.py`, `gt_window_audit_rev.py`, `link_adjacency_rev.py`, `geo_compare_rev.py`, `rectify_effect_rev.py`, `snap_shift2_rev.py` | corresponding JSON files, e.g. `rules_scale_gt_val.json`, `snap_shift_rev.json`; `area/`; `geo/` (release) |
+| Table B1, detector | `yolo_val_rev.py`, `detector_versions_rev.py` (detector not released) | `yolo_str_val.json`, `detector_versions_rev.json` |
+| Table B2, descriptive statistics | `descriptive_stats_rev.py`, `data_stats_rev.py` | `descriptive_stats.json`, `data_stats_rev.json` |
+| Table E1, negative control | `conn_negctrl_rev.py` | `conn_negative_control.json` |
+| Corner-shuffle control (Table 6) | `build_shuffled_rplan.py`, `shuffle_axis_check_rev.py` | `shuffle_axis_check_rev.json` |
+| Computational cost | `cpu_time_rev.py`, `compute_tokens_rev.py`, `timing_rev.sh` | `cpu_time_rev.json`, `compute_tokens.json`, `timing_rev/` |
+| Further analyses (area scale, thresholds, openings, links, diagonal rectification, snapping, edits of the submitted correction) | `rule_scale_sens_rev.py`, `area_accept_rev.py`, `audit_thresholds_rev.py`, `aspect_audit_rev.py`, `opening_edge_rev.py`, `opening_validity_rev.py`, `gt_window_audit_rev.py`, `link_adjacency_rev.py`, `geo_compare_rev.py`, `rectify_effect_rev.py`, `snap_shift2_rev.py`, `submitted_edits_rev.py` | corresponding JSON files, e.g. `rules_scale_gt_val.json`, `snap_shift_rev.json`, `submitted_edits_*.json`; `area/`; geometric-link sensitivity (Table 9 note): fields `*_rev_geo` of `acc_*.json` (release) |
 
 Training and generation logs of every run are in `results_rev/logs/`. Files marked "(release)" are in the release zip.
 
@@ -232,8 +254,10 @@ their providers under their terms of use.
 * `data/splits/korean_{train,val,test}.txt` — the 9397 / 492 / 541 target plans (AI-Hub plan identifiers).
 * `data/splits/korean_dedup_train.txt` — the 2324-plan deduplicated training set (one plan per group of repeated
   drawings, excluding groups with a copy in the validation or evaluation partition).
-* `data/splits/korean_grouped_train.txt` — the 1889-plan layout-grouped training set of the revised manuscript
-  (validation and evaluation partitions unchanged); construction summary in `data/splits/grouped_split_report.json`.
+* `data/splits/korean_grouped_train.txt`, `korean_grouped_test.txt` — the 1889-plan training and 272-plan evaluation
+  partitions of the layout-grouped split of the revised manuscript (validation partition: `korean_val.txt`);
+  construction summary in `data/splits/grouped_split_report.json` (`heldout_grouping`: the 269 evaluation plans
+  removed).
 * `data/splits/rplan_{train,val,test}.txt` — the 72555 / 4104 / 4070 RPLAN plans.
 * `data/splits/rplan_excluded.csv` — the 59 RPLAN records not in the serialized corpus (20 with a room disconnected
   from the rest of the plan, 39 skipped by the converter version used at the time), with the partition they belong to.
@@ -265,7 +289,7 @@ the paper's token sequences exactly, although the partitions are identical.
 | `src/plan2graph/geomgraph.py`, `graph_repair.py`, `cadrender.py` | typed vector graph, rendering, SVG/DXF output |
 | `src/plan2graph/adapters/` | CubiCasa5K adapter (connectivity calibration on a second dataset) |
 | `scripts/` | serialization, training, evaluation, figures, verification |
-| `scripts/*_rev.py`, `gen_save.py`, `kvgen.py`, `xmask.py`, `eval_saved.py`, `novelty_saved.py`, `accept_saved.py`, `rules_rev.py`, `build_grouped_tokens.py`, `build_shuffled_rplan.py`, `rev_env.sh`, `rev_worker*.sh` | experiments of the revised manuscript |
+| `scripts/*_rev.py`, `gen_save.py`, `kvgen.py`, `xmask.py`, `eval_saved.py`, `novelty_saved.py`, `accept_saved.py`, `rules_rev.py`, `build_grouped_tokens.py`, `build_shuffled_rplan.py`, `rev_env.sh`, `rev_worker*.sh`, `*_rev.sh`, `rerun_*_1221.sh` | experiments of the revised manuscript |
 | `results/` | evaluation tallies behind the numbers of the original submission; plans used in its Figures 2 and 3 |
 | `results_rev/` | results of the revised manuscript: summaries, rule and calibration results, job list, logs |
 | `data/` | vocabulary and partition identifiers |

@@ -28,15 +28,15 @@
   "rules_rev": {
    "L12_opening": {
     "applicable_before": 998,
-    "pass_before": 17.7,
+    "pass_before": 36.9,
     "applicable_after": 998,
-    "pass_after": 78.9
+    "pass_after": 84.7
    },
    "L12_own_window": {
     "applicable_before": 998,
-    "pass_before": 9.7,
+    "pass_before": 27.4,
     "applicable_after": 998,
-    "pass_after": 49.5
+    "pass_after": 62.7
    },
    "L3_egress": {
     "applicable_before": 999,
@@ -63,15 +63,15 @@
     "pass_after": 65.6
    }
   },
-  "C_before": 3.0,
-  "C_after": 8.1,
+  "C_before": 3.6,
+  "C_after": 9.1,
   "C_after_wilson": [
-   6.6,
-   10.0
+   7.5,
+   11.0
   ],
   "C_after_ED_B95": [
-   12.3,
-   36
+   11.0,
+   32
   ],
   "drawable_wilson": [
    7.6,
@@ -81,30 +81,36 @@
    10.9,
    32
   ],
-  "C_area84": 6.7,
-  "C_novel": 5.8,
+  "C_area84": 7.4,
+  "C_novel": 6.8,
   "C_geo": {
    "before": 0.3,
-   "after": 7.3
+   "after": 8.7
   },
   "links_not_geometric_pct": 58.4,
   "targeted_actions": {
-   "window_ok": 1488,
-   "egress_door_ok": 956,
-   "window_failed": 269,
-   "balcony_door_ok": 84,
+   "window_ok": 1089,
+   "window_failed": 193,
+   "egress_door_ok": 965,
+   "balcony_door_ok": 37,
    "egress_door_failed": 31,
    "entrance_failed": 1,
    "entrance_ok": 26
   },
-  "plans_edited": 89.1,
+  "plans_edited": 80.4,
   "hab_no_ext_wall": 33.5,
   "cost": {
-   "gen_seconds_per_1000": 1518,
+   "source": "clean re-measurement (timing_rev)",
+   "gen_seconds_per_1000": 784,
    "acceptance": "C",
-   "seconds_per_accepted": 18.7,
-   "energy_Wh_per_accepted_at_power_limit": 1.3,
+   "seconds_per_candidate": 0.78,
+   "seconds_per_accepted": 8.6,
+   "mean_board_power_W": 164.4,
+   "power_samples": 788,
+   "energy_Wh_run": 35.83,
+   "energy_Wh_per_accepted_measured": 0.394,
    "peak_mem_mb": 1457,
+   "device": "NVIDIA GeForce RTX 3080",
    "sampler": "kv_cache"
   },
   "nov": {
@@ -179,15 +185,15 @@
   "rules_rev": {
    "L12_opening": {
     "applicable_before": 997,
-    "pass_before": 25.2,
+    "pass_before": 43.5,
     "applicable_after": 997,
-    "pass_after": 79.5
+    "pass_after": 85.9
    },
    "L12_own_window": {
     "applicable_before": 997,
-    "pass_before": 14.3,
+    "pass_before": 32.9,
     "applicable_after": 997,
-    "pass_after": 45.9
+    "pass_after": 62.5
    },
    "L3_egress": {
     "applicable_before": 997,
@@ -214,15 +220,15 @@
     "pass_after": 45.7
    }
   },
-  "C_before": 7.3,
-  "C_after": 17.6,
+  "C_before": 8.7,
+  "C_after": 19.4,
   "C_after_wilson": [
-   15.4,
-   20.1
+   17.1,
+   22.0
   ],
   "C_after_ED_B95": [
-   5.7,
-   16
+   5.2,
+   14
   ],
   "drawable_wilson": [
    17.8,
@@ -232,28 +238,29 @@
    5.0,
    14
   ],
-  "C_area84": 13.3,
-  "C_novel": 8.2,
+  "C_area84": 14.7,
+  "C_novel": 10.0,
   "C_geo": {
-   "before": 3.2,
-   "after": 16.8
+   "before": 3.4,
+   "after": 19.0
   },
   "links_not_geometric_pct": 55.2,
   "targeted_actions": {
-   "window_ok": 1340,
-   "window_failed": 261,
-   "egress_door_ok": 1116,
-   "balcony_door_ok": 88,
+   "window_ok": 990,
+   "egress_door_ok": 1131,
+   "balcony_door_ok": 34,
+   "window_failed": 174,
    "egress_door_failed": 23,
    "entrance_ok": 19
   },
-  "plans_edited": 85.7,
+  "plans_edited": 77.9,
   "hab_no_ext_wall": 34.0,
   "cost": {
+   "source": "saved file (GPU possibly shared)",
    "gen_seconds_per_1000": 1476,
    "acceptance": "C",
-   "seconds_per_accepted": 8.4,
-   "energy_Wh_per_accepted_at_power_limit": 0.58,
+   "seconds_per_accepted": 7.6,
+   "energy_Wh_per_accepted_at_power_limit": 0.53,
    "peak_mem_mb": 1457,
    "sampler": "kv_cache"
   },
@@ -329,15 +336,15 @@
   "rules_rev": {
    "L12_opening": {
     "applicable_before": 998,
-    "pass_before": 51.5,
+    "pass_before": 63.4,
     "applicable_after": 998,
-    "pass_after": 90.2
+    "pass_after": 92.5
    },
    "L12_own_window": {
     "applicable_before": 998,
-    "pass_before": 23.7,
+    "pass_before": 50.8,
     "applicable_after": 998,
-    "pass_after": 45.3
+    "pass_after": 69.1
    },
    "L3_egress": {
     "applicable_before": 998,
@@ -364,11 +371,11 @@
     "pass_after": 56.1
    }
   },
-  "C_before": 22.1,
-  "C_after": 39.8,
+  "C_before": 23.3,
+  "C_after": 40.7,
   "C_after_wilson": [
-   36.8,
-   42.9
+   37.7,
+   43.8
   ],
   "C_after_ED_B95": [
    2.5,
@@ -382,29 +389,35 @@
    2.4,
    6
   ],
-  "C_area84": 31.6,
-  "C_novel": 11.4,
+  "C_area84": 31.8,
+  "C_novel": 12.3,
   "C_geo": {
-   "before": 16.4,
-   "after": 39.4
+   "before": 16.9,
+   "after": 40.2
   },
   "links_not_geometric_pct": 26.0,
   "targeted_actions": {
-   "egress_door_ok": 1255,
-   "window_ok": 838,
-   "balcony_door_ok": 50,
-   "window_failed": 120,
+   "egress_door_ok": 1264,
+   "window_ok": 639,
+   "balcony_door_ok": 26,
+   "window_failed": 88,
    "entrance_ok": 22,
    "egress_door_failed": 31
   },
-  "plans_edited": 70.2,
+  "plans_edited": 66.7,
   "hab_no_ext_wall": 23.8,
   "cost": {
-   "gen_seconds_per_1000": 1238,
+   "source": "clean re-measurement (timing_rev)",
+   "gen_seconds_per_1000": 751,
    "acceptance": "C",
-   "seconds_per_accepted": 3.1,
-   "energy_Wh_per_accepted_at_power_limit": 0.22,
+   "seconds_per_candidate": 0.75,
+   "seconds_per_accepted": 1.8,
+   "mean_board_power_W": 161.9,
+   "power_samples": 761,
+   "energy_Wh_run": 33.76,
+   "energy_Wh_per_accepted_measured": 0.083,
    "peak_mem_mb": 1457,
+   "device": "NVIDIA GeForce RTX 3080",
    "sampler": "kv_cache"
   },
   "nov": {
@@ -479,15 +492,15 @@
   "rules_rev": {
    "L12_opening": {
     "applicable_before": 1000,
-    "pass_before": 17.2,
+    "pass_before": 41.2,
     "applicable_after": 1000,
-    "pass_after": 79.6
+    "pass_after": 89.4
    },
    "L12_own_window": {
     "applicable_before": 1000,
-    "pass_before": 10.1,
+    "pass_before": 31.0,
     "applicable_after": 1000,
-    "pass_after": 52.5
+    "pass_after": 68.5
    },
    "L3_egress": {
     "applicable_before": 1000,
@@ -514,15 +527,15 @@
     "pass_after": 75.0
    }
   },
-  "C_before": 3.7,
-  "C_after": 12.0,
+  "C_before": 5.8,
+  "C_after": 13.9,
   "C_after_wilson": [
-   10.1,
-   14.2
+   11.9,
+   16.2
   ],
   "C_after_ED_B95": [
-   8.3,
-   24
+   7.2,
+   21
   ],
   "drawable_wilson": [
    12.0,
@@ -532,29 +545,35 @@
    7.1,
    20
   ],
-  "C_area84": 9.0,
-  "C_novel": 9.4,
+  "C_area84": 10.5,
+  "C_novel": 11.1,
   "C_geo": {
-   "before": 0.6,
-   "after": 11.1
+   "before": 0.7,
+   "after": 13.2
   },
   "links_not_geometric_pct": 48.0,
   "targeted_actions": {
-   "window_ok": 1479,
-   "window_failed": 256,
-   "egress_door_ok": 594,
-   "balcony_door_ok": 87,
+   "window_ok": 1042,
+   "window_failed": 127,
+   "egress_door_ok": 600,
    "entrance_ok": 39,
+   "balcony_door_ok": 27,
    "egress_door_failed": 26
   },
-  "plans_edited": 88.8,
+  "plans_edited": 71.8,
   "hab_no_ext_wall": 32.3,
   "cost": {
-   "gen_seconds_per_1000": 1764,
+   "source": "clean re-measurement (timing_rev)",
+   "gen_seconds_per_1000": 837,
    "acceptance": "C",
-   "seconds_per_accepted": 14.7,
-   "energy_Wh_per_accepted_at_power_limit": 1.02,
+   "seconds_per_candidate": 0.84,
+   "seconds_per_accepted": 6.0,
+   "mean_board_power_W": 161.2,
+   "power_samples": 841,
+   "energy_Wh_run": 37.47,
+   "energy_Wh_per_accepted_measured": 0.27,
    "peak_mem_mb": 1457,
+   "device": "NVIDIA GeForce RTX 3080",
    "sampler": "kv_cache"
   },
   "nov": {
@@ -628,15 +647,15 @@
   "rules_rev": {
    "L12_opening": {
     "applicable_before": 996,
-    "pass_before": 47.5,
+    "pass_before": 64.4,
     "applicable_after": 996,
-    "pass_after": 88.8
+    "pass_after": 95.0
    },
    "L12_own_window": {
     "applicable_before": 996,
-    "pass_before": 22.6,
+    "pass_before": 49.8,
     "applicable_after": 996,
-    "pass_after": 44.2
+    "pass_after": 69.9
    },
    "L3_egress": {
     "applicable_before": 996,
@@ -663,14 +682,14 @@
     "pass_after": 72.9
    }
   },
-  "C_before": 23.3,
-  "C_after": 45.6,
+  "C_before": 25.3,
+  "C_after": 47.3,
   "C_after_wilson": [
-   42.5,
-   48.7
+   44.2,
+   50.4
   ],
   "C_after_ED_B95": [
-   2.2,
+   2.1,
    5
   ],
   "drawable_wilson": [
@@ -681,30 +700,36 @@
    2.1,
    5
   ],
-  "C_area84": 34.3,
-  "C_novel": 17.0,
+  "C_area84": 34.9,
+  "C_novel": 18.5,
   "C_geo": {
-   "before": 17.1,
-   "after": 45.1
+   "before": 18.3,
+   "after": 46.8
   },
   "links_not_geometric_pct": 23.6,
   "targeted_actions": {
-   "window_ok": 890,
-   "egress_door_ok": 1109,
-   "balcony_door_ok": 52,
+   "window_ok": 639,
+   "egress_door_ok": 1116,
+   "balcony_door_ok": 34,
    "entrance_ok": 41,
-   "window_failed": 153,
+   "window_failed": 58,
    "egress_door_failed": 10,
    "entrance_failed": 1
   },
-  "plans_edited": 70.2,
+  "plans_edited": 66.0,
   "hab_no_ext_wall": 24.8,
   "cost": {
-   "gen_seconds_per_1000": 1732,
+   "source": "clean re-measurement (timing_rev)",
+   "gen_seconds_per_1000": 791,
    "acceptance": "C",
-   "seconds_per_accepted": 3.8,
-   "energy_Wh_per_accepted_at_power_limit": 0.26,
+   "seconds_per_candidate": 0.79,
+   "seconds_per_accepted": 1.7,
+   "mean_board_power_W": 158.8,
+   "power_samples": 795,
+   "energy_Wh_run": 34.9,
+   "energy_Wh_per_accepted_measured": 0.074,
    "peak_mem_mb": 1457,
+   "device": "NVIDIA GeForce RTX 3080",
    "sampler": "kv_cache"
   },
   "nov": {
@@ -779,15 +804,15 @@
   "rules_rev": {
    "L12_opening": {
     "applicable_before": 999,
-    "pass_before": 33.9,
+    "pass_before": 54.6,
     "applicable_after": 999,
-    "pass_after": 86.8
+    "pass_after": 90.5
    },
    "L12_own_window": {
     "applicable_before": 999,
-    "pass_before": 15.6,
+    "pass_before": 41.8,
     "applicable_after": 999,
-    "pass_after": 45.4
+    "pass_after": 66.6
    },
    "L3_egress": {
     "applicable_before": 999,
@@ -814,14 +839,14 @@
     "pass_after": 58.9
    }
   },
-  "C_before": 11.3,
-  "C_after": 24.4,
+  "C_before": 13.0,
+  "C_after": 25.2,
   "C_after_wilson": [
-   21.8,
-   27.2
+   22.6,
+   28.0
   ],
   "C_after_ED_B95": [
-   4.1,
+   4.0,
    11
   ],
   "drawable_wilson": [
@@ -832,28 +857,29 @@
    3.9,
    11
   ],
-  "C_area84": 20.0,
-  "C_novel": 9.0,
+  "C_area84": 20.5,
+  "C_novel": 9.8,
   "C_geo": {
-   "before": 7.8,
-   "after": 24.0
+   "before": 8.3,
+   "after": 24.8
   },
   "links_not_geometric_pct": 33.3,
   "targeted_actions": {
-   "egress_door_ok": 1544,
-   "window_ok": 1204,
-   "balcony_door_ok": 64,
-   "window_failed": 156,
+   "egress_door_ok": 1532,
+   "window_ok": 821,
    "entrance_ok": 43,
+   "balcony_door_ok": 31,
+   "window_failed": 124,
    "egress_door_failed": 34
   },
-  "plans_edited": 80.5,
+  "plans_edited": 73.4,
   "hab_no_ext_wall": 25.4,
   "cost": {
+   "source": "saved file (GPU possibly shared)",
    "gen_seconds_per_1000": 3223,
    "acceptance": "C",
-   "seconds_per_accepted": 13.2,
-   "energy_Wh_per_accepted_at_power_limit": 0.92,
+   "seconds_per_accepted": 12.8,
+   "energy_Wh_per_accepted_at_power_limit": 0.89,
    "peak_mem_mb": 1457,
    "sampler": "kv_cache"
   },
@@ -928,15 +954,15 @@
   "rules_rev": {
    "L12_opening": {
     "applicable_before": 997,
-    "pass_before": 45.8,
+    "pass_before": 63.9,
     "applicable_after": 997,
-    "pass_after": 90.5
+    "pass_after": 93.7
    },
    "L12_own_window": {
     "applicable_before": 997,
-    "pass_before": 20.7,
+    "pass_before": 51.0,
     "applicable_after": 997,
-    "pass_after": 42.5
+    "pass_after": 70.7
    },
    "L3_egress": {
     "applicable_before": 997,
@@ -963,11 +989,11 @@
     "pass_after": 56.4
    }
   },
-  "C_before": 26.7,
-  "C_after": 48.8,
+  "C_before": 31.6,
+  "C_after": 50.4,
   "C_after_wilson": [
-   45.7,
-   51.9
+   47.3,
+   53.5
   ],
   "C_after_ED_B95": [
    2.0,
@@ -981,28 +1007,29 @@
    1.9,
    4
   ],
-  "C_area84": 35.7,
-  "C_novel": 12.5,
+  "C_area84": 36.6,
+  "C_novel": 13.6,
   "C_geo": {
-   "before": 15.5,
-   "after": 46.8
+   "before": 15.9,
+   "after": 48.5
   },
   "links_not_geometric_pct": 39.7,
   "targeted_actions": {
-   "window_ok": 918,
-   "balcony_door_ok": 84,
-   "window_failed": 124,
-   "egress_door_ok": 476,
+   "window_failed": 77,
+   "window_ok": 633,
+   "balcony_door_ok": 27,
+   "egress_door_ok": 481,
    "entrance_ok": 11,
    "egress_door_failed": 10
   },
-  "plans_edited": 63.2,
+  "plans_edited": 50.8,
   "hab_no_ext_wall": 25.6,
   "cost": {
+   "source": "saved file (GPU possibly shared)",
    "gen_seconds_per_1000": 2289,
    "acceptance": "C",
-   "seconds_per_accepted": 4.7,
-   "energy_Wh_per_accepted_at_power_limit": 0.33,
+   "seconds_per_accepted": 4.5,
+   "energy_Wh_per_accepted_at_power_limit": 0.32,
    "peak_mem_mb": 1457,
    "sampler": "kv_cache"
   },
@@ -1078,15 +1105,15 @@
   "rules_rev": {
    "L12_opening": {
     "applicable_before": 1000,
-    "pass_before": 65.4,
+    "pass_before": 73.1,
     "applicable_after": 1000,
-    "pass_after": 91.9
+    "pass_after": 93.8
    },
    "L12_own_window": {
     "applicable_before": 1000,
-    "pass_before": 25.6,
+    "pass_before": 58.1,
     "applicable_after": 1000,
-    "pass_after": 39.9
+    "pass_after": 74.2
    },
    "L3_egress": {
     "applicable_before": 1000,
@@ -1113,14 +1140,14 @@
     "pass_after": 46.7
    }
   },
-  "C_before": 39.6,
-  "C_after": 59.4,
+  "C_before": 41.3,
+  "C_after": 60.8,
   "C_after_wilson": [
-   56.3,
-   62.4
+   57.7,
+   63.8
   ],
   "C_after_ED_B95": [
-   1.7,
+   1.6,
    4
   ],
   "drawable_wilson": [
@@ -1131,27 +1158,28 @@
    1.6,
    3
   ],
-  "C_area84": 42.0,
-  "C_novel": 10.8,
+  "C_area84": 42.5,
+  "C_novel": 12.0,
   "C_geo": {
-   "before": 32.2,
-   "after": 58.3
+   "before": 33.3,
+   "after": 59.8
   },
   "links_not_geometric_pct": 13.9,
   "targeted_actions": {
-   "balcony_door_ok": 27,
-   "egress_door_ok": 538,
-   "window_ok": 663,
+   "balcony_door_ok": 14,
+   "egress_door_ok": 541,
+   "window_ok": 564,
    "entrance_ok": 17,
-   "window_failed": 105,
+   "window_failed": 83,
    "egress_door_failed": 14
   },
-  "plans_edited": 49.7,
+  "plans_edited": 46.4,
   "hab_no_ext_wall": 24.3,
   "cost": {
+   "source": "saved file (GPU possibly shared)",
    "gen_seconds_per_1000": 2006,
    "acceptance": "C",
-   "seconds_per_accepted": 3.4,
+   "seconds_per_accepted": 3.3,
    "energy_Wh_per_accepted_at_power_limit": 0.23,
    "peak_mem_mb": 1457,
    "sampler": "kv_cache"
@@ -1221,35 +1249,35 @@
    "denominator": "decodable plans",
    "drawable_tau002": 89.4,
    "before_rev": {
-    "L12_opening": 83.9,
+    "L12_opening": 85.3,
     "L3_egress": 98.0,
-    "C": 73.1
+    "C": 74.5
    },
    "after_rev": {
-    "L12_opening": 97.8,
+    "L12_opening": 98.4,
     "L3_egress": 99.8,
-    "C": 87.0
+    "C": 87.6
    },
    "before_rev_geo": {
-    "L12_opening": 74.7,
+    "L12_opening": 76.2,
     "L3_egress": 72.7,
-    "C": 53.8
+    "C": 55.2
    },
    "after_rev_geo": {
-    "L12_opening": 97.8,
+    "L12_opening": 98.4,
     "L3_egress": 88.0,
-    "C": 84.9
+    "C": 85.5
    },
    "correction_v11": {
-    "plans_edited": 88,
-    "plans_edited_pct": 17.9,
-    "edits_total": 219,
+    "plans_edited": 82,
+    "plans_edited_pct": 16.7,
+    "edits_total": 211,
     "edit_types": {
-     "window_ok": 197,
-     "window_failed": 12,
+     "window_ok": 190,
+     "window_failed": 9,
      "egress_door_ok": 20,
      "egress_door_failed": 1,
-     "balcony_door_ok": 2
+     "balcony_door_ok": 1
     }
    },
    "submitted_correction_actions_total": 3026,
@@ -2165,42 +2193,42 @@
    "mean_degree_door_open_graph": 2.87
   },
   "Korean grouped test": {
-   "n": 541,
+   "n": 272,
    "rooms_mean": 14.2,
-   "rooms_sd": 2.0,
+   "rooms_sd": 2.3,
    "per_plan_by_category": {
-    "living": 1.0,
-    "bedroom": 3.08,
-    "kitchen_dining": 1.02,
-    "bathroom": 1.99,
-    "balcony_outdoor": 3.14,
-    "entrance": 1.15,
-    "circulation": 1.22,
-    "storage_utility": 1.1,
-    "other": 0.5
+    "living": 1.01,
+    "bedroom": 3.05,
+    "kitchen_dining": 1.01,
+    "bathroom": 1.97,
+    "balcony_outdoor": 3.05,
+    "entrance": 1.14,
+    "circulation": 1.28,
+    "storage_utility": 1.13,
+    "other": 0.6
    },
    "area_share_pct_by_category": {
-    "living": 20.3,
-    "bedroom": 30.2,
-    "kitchen_dining": 12.6,
-    "bathroom": 7.2,
-    "balcony_outdoor": 13.8,
-    "entrance": 3.3,
-    "circulation": 6.3,
-    "storage_utility": 4.8,
-    "other": 1.4
+    "living": 20.4,
+    "bedroom": 29.9,
+    "kitchen_dining": 12.5,
+    "bathroom": 7.0,
+    "balcony_outdoor": 14.1,
+    "entrance": 3.5,
+    "circulation": 5.9,
+    "storage_utility": 5.1,
+    "other": 1.6
    },
    "bedrooms_distribution_pct": {
-    "1": 0.9,
+    "1": 1.8,
     "2": 9.6,
-    "3": 71.7,
-    "4": 16.6,
-    "5+": 1.1
+    "3": 73.2,
+    "4": 13.6,
+    "5+": 1.8
    },
-   "doors_mean": 8.8,
-   "windows_mean": 9.8,
-   "open_boundaries_mean": 11.8,
-   "mean_degree_door_open_graph": 2.89
+   "doors_mean": 8.3,
+   "windows_mean": 9.3,
+   "open_boundaries_mean": 12.3,
+   "mean_degree_door_open_graph": 2.88
   },
   "Korean original train": {
    "n": 9393,

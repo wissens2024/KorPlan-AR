@@ -1,0 +1,1 @@
+{"_meta": {"ckpt": "ckpts/korplan_ar_k_grp_s42_ep80.pt", "epoch": 80, "n": 1000, "seed": 42, "temperature": 1.0, "top_k": 40, "xmask": false, "sampler": "kv_cache", "gen_seconds": 784.5, "device": "NVIDIA GeForce RTX 3080", "peak_mem_mb": 1457}}

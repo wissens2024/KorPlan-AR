@@ -1,0 +1,365 @@
+{
+ "korplan_ar_rk_grp_s42_ep180": {
+  "accepted_with_entrance": 5,
+  "rechecked": 5,
+  "still_valid_after": 2,
+  "plans": [
+   {
+    "i": 105,
+    "valid_before": true,
+    "valid_after": false,
+    "overlap_after": 0.3495,
+    "selfint_after": 0,
+    "connected_tau0.02_after": true,
+    "span_after": 4.16,
+    "fill_after": 0.919,
+    "convex_after": 0.958,
+    "entrance_action": true
+   },
+   {
+    "i": 601,
+    "valid_before": true,
+    "valid_after": true,
+    "overlap_after": 0.0,
+    "selfint_after": 0,
+    "connected_tau0.02_after": true,
+    "span_after": 2.5,
+    "fill_after": 0.806,
+    "convex_after": 0.854,
+    "entrance_action": true
+   },
+   {
+    "i": 853,
+    "valid_before": true,
+    "valid_after": true,
+    "overlap_after": 0.0,
+    "selfint_after": 0,
+    "connected_tau0.02_after": true,
+    "span_after": 5.04,
+    "fill_after": 0.821,
+    "convex_after": 0.902,
+    "entrance_action": true
+   },
+   {
+    "i": 872,
+    "valid_before": true,
+    "valid_after": false,
+    "overlap_after": 0.3495,
+    "selfint_after": 0,
+    "connected_tau0.02_after": true,
+    "span_after": 4.16,
+    "fill_after": 0.919,
+    "convex_after": 0.958,
+    "entrance_action": true
+   },
+   {
+    "i": 955,
+    "valid_before": true,
+    "valid_after": false,
+    "overlap_after": 0.3468,
+    "selfint_after": 0,
+    "connected_tau0.02_after": true,
+    "span_after": 4.16,
+    "fill_after": 0.919,
+    "convex_after": 0.958,
+    "entrance_action": true
+   }
+  ]
+ },
+ "korplan_ar_rk_grp_s43_ep180": {
+  "accepted_with_entrance": 2,
+  "rechecked": 2,
+  "still_valid_after": 2,
+  "plans": [
+   {
+    "i": 198,
+    "valid_before": true,
+    "valid_after": true,
+    "overlap_after": 0.0,
+    "selfint_after": 0,
+    "connected_tau0.02_after": true,
+    "span_after": 2.5,
+    "fill_after": 0.806,
+    "convex_after": 0.854,
+    "entrance_action": true
+   },
+   {
+    "i": 377,
+    "valid_before": true,
+    "valid_after": true,
+    "overlap_after": 0.1688,
+    "selfint_after": 0,
+    "connected_tau0.02_after": true,
+    "span_after": 3.76,
+    "fill_after": 0.738,
+    "convex_after": 0.851,
+    "entrance_action": true
+   }
+  ]
+ },
+ "korplan_ar_rk_grp_s44_ep180": {
+  "accepted_with_entrance": 2,
+  "rechecked": 2,
+  "still_valid_after": 2,
+  "plans": [
+   {
+    "i": 599,
+    "valid_before": true,
+    "valid_after": true,
+    "overlap_after": 0.0,
+    "selfint_after": 0,
+    "connected_tau0.02_after": true,
+    "span_after": 2.5,
+    "fill_after": 0.806,
+    "convex_after": 0.854,
+    "entrance_action": true
+   },
+   {
+    "i": 725,
+    "valid_before": true,
+    "valid_after": true,
+    "overlap_after": 0.0415,
+    "selfint_after": 0,
+    "connected_tau0.02_after": true,
+    "span_after": 2.63,
+    "fill_after": 0.751,
+    "convex_after": 0.834,
+    "entrance_action": true
+   }
+  ]
+ },
+ "korplan_ar_rk_grp_s45_ep180": {
+  "accepted_with_entrance": 3,
+  "rechecked": 3,
+  "still_valid_after": 3,
+  "plans": [
+   {
+    "i": 112,
+    "valid_before": true,
+    "valid_after": true,
+    "overlap_after": 0.0474,
+    "selfint_after": 0,
+    "connected_tau0.02_after": true,
+    "span_after": 2.57,
+    "fill_after": 0.872,
+    "convex_after": 0.93,
+    "entrance_action": true
+   },
+   {
+    "i": 491,
+    "valid_before": true,
+    "valid_after": true,
+    "overlap_after": 0.0,
+    "selfint_after": 0,
+    "connected_tau0.02_after": true,
+    "span_after": 5.04,
+    "fill_after": 0.821,
+    "convex_after": 0.902,
+    "entrance_action": true
+   },
+   {
+    "i": 992,
+    "valid_before": true,
+    "valid_after": true,
+    "overlap_after": 0.0926,
+    "selfint_after": 0,
+    "connected_tau0.02_after": true,
+    "span_after": 2.6,
+    "fill_after": 0.959,
+    "convex_after": 0.972,
+    "entrance_action": true
+   }
+  ]
+ },
+ "korplan_ar_rk_grp_s46_ep180": {
+  "accepted_with_entrance": 2,
+  "rechecked": 2,
+  "still_valid_after": 2,
+  "plans": [
+   {
+    "i": 546,
+    "valid_before": true,
+    "valid_after": true,
+    "overlap_after": 0.0,
+    "selfint_after": 0,
+    "connected_tau0.02_after": true,
+    "span_after": 5.04,
+    "fill_after": 0.821,
+    "convex_after": 0.902,
+    "entrance_action": true
+   },
+   {
+    "i": 994,
+    "valid_before": true,
+    "valid_after": true,
+    "overlap_after": 0.0,
+    "selfint_after": 0,
+    "connected_tau0.02_after": true,
+    "span_after": 5.04,
+    "fill_after": 0.821,
+    "convex_after": 0.902,
+    "entrance_action": true
+   }
+  ]
+ },
+ "korplan_ar_k_grp_s42_ep100": {
+  "accepted_with_entrance": 2,
+  "rechecked": 2,
+  "still_valid_after": 1,
+  "plans": [
+   {
+    "i": 870,
+    "valid_before": true,
+    "valid_after": true,
+    "overlap_after": 0.0,
+    "selfint_after": 0,
+    "connected_tau0.02_after": true,
+    "span_after": 2.63,
+    "fill_after": 0.804,
+    "convex_after": 0.853,
+    "entrance_action": true
+   },
+   {
+    "i": 956,
+    "valid_before": true,
+    "valid_after": false,
+    "overlap_after": 0.2738,
+    "selfint_after": 0,
+    "connected_tau0.02_after": true,
+    "span_after": 3.04,
+    "fill_after": 0.861,
+    "convex_after": 0.912,
+    "entrance_action": true
+   }
+  ]
+ },
+ "korplan_ar_k_grp_s43_ep100": {
+  "accepted_with_entrance": 0,
+  "rechecked": 0,
+  "still_valid_after": 0,
+  "plans": []
+ },
+ "korplan_ar_k_grp_s44_ep100": {
+  "accepted_with_entrance": 2,
+  "rechecked": 2,
+  "still_valid_after": 2,
+  "plans": [
+   {
+    "i": 69,
+    "valid_before": true,
+    "valid_after": true,
+    "overlap_after": 0.0,
+    "selfint_after": 0,
+    "connected_tau0.02_after": true,
+    "span_after": 2.63,
+    "fill_after": 0.804,
+    "convex_after": 0.853,
+    "entrance_action": true
+   },
+   {
+    "i": 927,
+    "valid_before": true,
+    "valid_after": true,
+    "overlap_after": 0.0356,
+    "selfint_after": 0,
+    "connected_tau0.02_after": true,
+    "span_after": 2.63,
+    "fill_after": 0.804,
+    "convex_after": 0.853,
+    "entrance_action": true
+   }
+  ]
+ },
+ "korplan_ar_k_grp_s45_ep100": {
+  "accepted_with_entrance": 0,
+  "rechecked": 0,
+  "still_valid_after": 0,
+  "plans": []
+ },
+ "korplan_ar_k_grp_s46_ep100": {
+  "accepted_with_entrance": 3,
+  "rechecked": 3,
+  "still_valid_after": 3,
+  "plans": [
+   {
+    "i": 154,
+    "valid_before": true,
+    "valid_after": true,
+    "overlap_after": 0.0,
+    "selfint_after": 0,
+    "connected_tau0.02_after": true,
+    "span_after": 5.04,
+    "fill_after": 0.821,
+    "convex_after": 0.902,
+    "entrance_action": true
+   },
+   {
+    "i": 387,
+    "valid_before": true,
+    "valid_after": true,
+    "overlap_after": 0.0192,
+    "selfint_after": 0,
+    "connected_tau0.02_after": true,
+    "span_after": 5.04,
+    "fill_after": 0.821,
+    "convex_after": 0.902,
+    "entrance_action": true
+   },
+   {
+    "i": 731,
+    "valid_before": true,
+    "valid_after": true,
+    "overlap_after": 0.0,
+    "selfint_after": 0,
+    "connected_tau0.02_after": true,
+    "span_after": 2.63,
+    "fill_after": 0.771,
+    "convex_after": 0.819,
+    "entrance_action": true
+   }
+  ]
+ },
+ "korplan_ar_k_grp_s42_ep80": {
+  "accepted_with_entrance": 0,
+  "rechecked": 0,
+  "still_valid_after": 0,
+  "plans": []
+ },
+ "korplan_ar_k_grp_s43_ep80": {
+  "accepted_with_entrance": 0,
+  "rechecked": 0,
+  "still_valid_after": 0,
+  "plans": []
+ },
+ "korplan_ar_k_grp_s44_ep80": {
+  "accepted_with_entrance": 1,
+  "rechecked": 1,
+  "still_valid_after": 1,
+  "plans": [
+   {
+    "i": 125,
+    "valid_before": true,
+    "valid_after": true,
+    "overlap_after": 0.0,
+    "selfint_after": 0,
+    "connected_tau0.02_after": true,
+    "span_after": 5.04,
+    "fill_after": 0.821,
+    "convex_after": 0.902,
+    "entrance_action": true
+   }
+  ]
+ },
+ "korplan_ar_k_grp_s45_ep80": {
+  "accepted_with_entrance": 0,
+  "rechecked": 0,
+  "still_valid_after": 0,
+  "plans": []
+ },
+ "korplan_ar_k_grp_s46_ep80": {
+  "accepted_with_entrance": 0,
+  "rechecked": 0,
+  "still_valid_after": 0,
+  "plans": []
+ }
+}

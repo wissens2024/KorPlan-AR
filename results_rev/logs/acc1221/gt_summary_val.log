@@ -1,0 +1,40 @@
+{
+ "n_serialized": 492,
+ "n_decodable": 491,
+ "denominator": "decodable plans",
+ "drawable_tau002": 89.4,
+ "before_rev": {
+  "L12_opening": 85.3,
+  "L3_egress": 98.0,
+  "C": 74.5
+ },
+ "after_rev": {
+  "L12_opening": 98.4,
+  "L3_egress": 99.8,
+  "C": 87.6
+ },
+ "before_rev_geo": {
+  "L12_opening": 76.2,
+  "L3_egress": 72.7,
+  "C": 55.2
+ },
+ "after_rev_geo": {
+  "L12_opening": 98.4,
+  "L3_egress": 88.0,
+  "C": 85.5
+ },
+ "correction_v11": {
+  "plans_edited": 82,
+  "plans_edited_pct": 16.7,
+  "edits_total": 211,
+  "edit_types": {
+   "window_ok": 190,
+   "window_failed": 9,
+   "egress_door_ok": 20,
+   "egress_door_failed": 1,
+   "balcony_door_ok": 1
+  }
+ },
+ "submitted_correction_actions_total": 3026,
+ "links_not_geometric_pct": 7.8
+}

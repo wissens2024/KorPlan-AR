@@ -1,0 +1,49 @@
+{
+ "source": "scripts/data_stats_rev.py",
+ "token_ids": {
+  "door": 6,
+  "window": 7
+ },
+ "grouped": {
+  "train": {
+   "n": 1889,
+   "rooms_detected": 602,
+   "rooms_detected_pct": 31.9,
+   "provenance_missing": 0,
+   "annotated_room_plans": 1287,
+   "annotated_doors_per_plan": 7.4,
+   "annotated_windows_per_plan": 8.0,
+   "no_door_no_window": 104
+  },
+  "val": {
+   "n": 492,
+   "rooms_detected": 83,
+   "rooms_detected_pct": 16.9,
+   "provenance_missing": 0,
+   "annotated_room_plans": 409,
+   "annotated_doors_per_plan": 8.9,
+   "annotated_windows_per_plan": 9.8,
+   "no_door_no_window": 21
+  },
+  "test": {
+   "n": 272,
+   "rooms_detected": 62,
+   "rooms_detected_pct": 22.8,
+   "provenance_missing": 0,
+   "annotated_room_plans": 210,
+   "annotated_doors_per_plan": 8.1,
+   "annotated_windows_per_plan": 8.9,
+   "no_door_no_window": 16
+  }
+ },
+ "all_serialized": {
+  "files": [
+   "test.jsonl",
+   "train.jsonl",
+   "val.jsonl"
+  ],
+  "n": 10430,
+  "no_door_no_window": 518,
+  "no_door_no_window_pct": 5.0
+ }
+}

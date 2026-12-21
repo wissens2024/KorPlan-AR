@@ -16,7 +16,8 @@ from ezdxf.addons.drawing.config import Configuration, BackgroundPolicy
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-from shapely.geometry import Polygon
+from shapely.geometry import Polygon, Point, box
+from shapely.ops import unary_union
 from plan2graph import wallcycle_codec as wc
 from plan2graph.gen_verify import estimate_scale
 from fig_v2_render import ROLE_EN
@@ -40,6 +41,41 @@ def _nearest_edge(rooms, pos, keys=None):
     return best
 
 
+TXT_H = 230.0          # room-label height in mm (about 7 pt when the figure is printed 13.7 cm wide)
+
+
+def place_labels(msp, labels, swings, s, P, xmin):
+    """Two-line labels (name / area) inside the room, clear of walls and door swings; a label that does not fit is
+    placed left of the plan with a leader line (12-20: the earlier single-line labels overlapped walls and arcs)."""
+    blocked = unary_union(swings) if swings else None
+    hh = TXT_H / s; out_y = []
+    for poly, nm, ar in labels:
+        w = max(len(nm), len(ar)) * 0.62 * hh; h = 2.6 * hh
+        free = poly.buffer(-0.15 * hh)
+        if blocked is not None: free = free.difference(blocked.buffer(0.35 * hh))
+        c0 = poly.centroid; best = None
+        minx, miny, maxx, maxy = poly.bounds; st = max(hh * 0.25, 0.5)
+        y = miny
+        while y <= maxy:
+            x = minx
+            while x <= maxx:
+                if free.contains(box(x - w / 2, y - h / 2, x + w / 2, y + h / 2)):
+                    d = (x - c0.x) ** 2 + (y - c0.y) ** 2
+                    if best is None or d < best[0]: best = (d, x, y)
+                x += st
+            y += st
+        if best:
+            _, x, y = best
+        else:                                            # outside, left of the plan, with a leader
+            rp = poly.representative_point(); x = xmin - w / 2 - 2 * hh; y = rp.y
+            while any(abs(y - q) < h for q in out_y): y += h
+            out_y.append(y)
+            msp.add_line(P(x + w / 2 + 0.3 * hh, y), P(rp.x, rp.y), dxfattribs={"layer": "A-ANNO"})
+        for t, dy in ((nm, -0.65 * hh), (ar, 0.65 * hh)):
+            msp.add_text(t, height=TXT_H, dxfattribs={"layer": "A-ANNO"}).set_placement(
+                P(x, y + dy), align=ezdxf.enums.TextEntityAlignment.MIDDLE_CENTER)
+
+
 def export(g, path, envelope_mm=None):
     if envelope_mm:
         envelope_rev.to_envelope_mm(g, *envelope_mm); s = 1.0
@@ -49,17 +85,15 @@ def export(g, path, envelope_mm=None):
     doc = ezdxf.new("R2010", setup=True); doc.units = ezdxf.units.MM
     for n, c in LAYERS.items(): doc.layers.add(n, color=c)
     msp = doc.modelspace(); rooms = g.get("rooms") or {}
-    xs, ys = [], []
+    xs, ys, labels, swings = [], [], [], []
     for k, r in rooms.items():
         p = r.get("polygon") or []
         if len(p) < 3: continue
         msp.add_lwpolyline([P(*q) for q in p], close=True, dxfattribs={"layer": "A-ROOM"})
         xs += [q[0] for q in p]; ys += [q[1] for q in p]
-        try: poly = Polygon(p); a = poly.area * s * s / 1e6; c = poly.representative_point()
+        try: poly = Polygon(p); a = poly.area * s * s / 1e6
         except Exception: continue
-        nm = ROLE_EN.get(r.get("role") or r.get("base"), r.get("role") or "")
-        msp.add_text(f"{nm} {a:.1f} m2", height=150, dxfattribs={"layer": "A-ANNO"}).set_placement(
-            P(c.x, c.y), align=ezdxf.enums.TextEntityAlignment.MIDDLE_CENTER)
+        labels.append((poly, ROLE_EN.get(r.get("role") or r.get("base"), r.get("role") or ""), f"{a:.1f} m2"))
     for d in g.get("doors") or []:
         if not d.get("position"): continue
         ne = _nearest_edge(rooms, d["position"])
@@ -73,6 +107,8 @@ def export(g, path, envelope_mm=None):
         lo, hi = sorted([ang0, ang1])
         if hi - lo > 180: lo, hi = hi, lo + 360
         msp.add_arc((cx, cy), radius=w * s, start_angle=lo, end_angle=hi, dxfattribs={"layer": "A-DOOR"})
+        swings.append(Polygon([a, b, (a[0] + nx * w, a[1] + ny * w)]).union(Point(a).buffer(w)).intersection(
+            Polygon([a, b, (b[0] + nx * w, b[1] + ny * w), (a[0] + nx * w, a[1] + ny * w)])))
     for wd in g.get("windows") or []:
         if not wd.get("position"): continue
         ne = _nearest_edge(rooms, wd["position"], {str(wd.get("belongs_to"))})
@@ -82,20 +118,21 @@ def export(g, path, envelope_mm=None):
             msp.add_line(P(qx - ux * w / 2 + nx * o * sg, qy - uy * w / 2 + ny * o * sg),
                          P(qx + ux * w / 2 + nx * o * sg, qy + uy * w / 2 + ny * o * sg), dxfattribs={"layer": "A-GLAZ"})
     x0, x1, y0, y1 = min(xs), max(xs), min(ys), max(ys); off = 0.05 * max(x1 - x0, y1 - y0)
+    place_labels(msp, labels, swings, s, P, x0)
     msp.add_linear_dim(base=P(x0, y1 + off), p1=P(x0, y1), p2=P(x1, y1), dimstyle="Standard",
-                       override={"dimtxt": 220, "dimasz": 150, "dimlfac": 1.0, "dimdec": 0}, dxfattribs={"layer": "A-DIMS"}).render()
+                       override={"dimtxt": 300, "dimasz": 200, "dimlfac": 1.0, "dimdec": 0}, dxfattribs={"layer": "A-DIMS"}).render()
     msp.add_linear_dim(base=P(x1 + off, y0), p1=P(x1, y0), p2=P(x1, y1), angle=90, dimstyle="Standard",
-                       override={"dimtxt": 220, "dimasz": 150, "dimlfac": 1.0, "dimdec": 0}, dxfattribs={"layer": "A-DIMS"}).render()
+                       override={"dimtxt": 300, "dimasz": 200, "dimlfac": 1.0, "dimdec": 0}, dxfattribs={"layer": "A-DIMS"}).render()
     doc.saveas(path)
     return path
 
 
 def render_dxf_png(path, out, title):
     doc = ezdxf.readfile(path)                       # re-read: proves the file parses as DXF
-    fig = plt.figure(figsize=(3.6, 3.6)); ax = fig.add_axes([0, 0, 1, 0.93])
+    fig = plt.figure(figsize=(3.6, 3.6)); ax = fig.add_axes([0, 0, 1, 1])
     ctx = RenderContext(doc); Frontend(ctx, MatplotlibBackend(ax), config=Configuration(background_policy=BackgroundPolicy.WHITE)).draw_layout(doc.modelspace(), finalize=True)
-    fig.suptitle(title, fontsize=7)
-    fig.savefig(out, dpi=300, facecolor="white"); plt.close(fig)
+    # no title (12-20 simplification): the caption identifies the plan and the envelope
+    fig.savefig(out, dpi=400, facecolor="white", bbox_inches="tight", pad_inches=0.02); plt.close(fig)
     return sorted({e.dxf.layer for e in doc.modelspace()}), len(doc.modelspace())
 
 

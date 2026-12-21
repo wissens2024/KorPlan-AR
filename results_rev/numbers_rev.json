@@ -268,15 +268,15 @@
    "rules_rev": {
     "L12_opening": {
      "applicable_before": 1000,
-     "pass_before": 34.4,
+     "pass_before": 49.0,
      "applicable_after": 1000,
-     "pass_after": 88.3
+     "pass_after": 88.6
     },
     "L12_own_window": {
      "applicable_before": 1000,
-     "pass_before": 18.2,
+     "pass_before": 38.3,
      "applicable_after": 1000,
-     "pass_after": 53.8
+     "pass_after": 64.9
     },
     "L3_egress": {
      "applicable_before": 1000,
@@ -303,67 +303,63 @@
      "pass_after": 72.8
     }
    },
-   "accept_C_primary": 30.1,
-   "accept_C_area84": 20.6,
-   "accept_C_novel": 29.6,
-   "accept_C_before_correction": 19.4,
+   "accept_C_primary": 31.3,
+   "accept_C_area84": 21.2,
+   "accept_C_novel": 30.8,
+   "accept_C_before_correction": 23.7,
    "accept_C_geo_links": {
-    "before": 9.2,
-    "after": 29.3
+    "before": 10.0,
+    "after": 30.3
    },
-   "accept_C_geo_after": 29.3,
+   "accept_C_geo_after": 30.3,
    "links_not_geometric_pct": 44.8,
    "targeted_actions": {
-    "window_ok": 1272,
-    "window_failed": 140,
-    "egress_door_ok": 312,
+    "window_ok": 930,
+    "window_failed": 142,
+    "egress_door_ok": 313,
     "entrance_ok": 10,
-    "balcony_door_ok": 45,
+    "balcony_door_ok": 39,
     "egress_door_failed": 3
    },
-   "plans_edited_by_targeted_correction": 68.7,
+   "plans_edited_by_targeted_correction": 56.3,
    "cost": {
+    "source": "saved file (GPU possibly shared)",
     "gen_seconds_per_1000": 1872,
     "acceptance": "C",
-    "seconds_per_accepted": 6.2,
-    "energy_Wh_per_accepted_at_power_limit": 0.43,
+    "seconds_per_accepted": 6.0,
+    "energy_Wh_per_accepted_at_power_limit": 0.42,
     "peak_mem_mb": 1457,
     "sampler": "kv_cache"
    },
    "budget": {
     "acceptance": "C",
-    "p_accept": 0.301,
-    "B95_geometric": 9,
+    "p_accept": 0.313,
+    "B95_geometric": 8,
     "batch_check": {
      "1": {
-      "empirical": 0.301,
-      "geometric": 0.301,
+      "empirical": 0.313,
+      "geometric": 0.313,
       "windows": 1000
      },
      "2": {
-      "empirical": 0.512,
-      "geometric": 0.511,
+      "empirical": 0.532,
+      "geometric": 0.528,
       "windows": 500
      },
      "4": {
-      "empirical": 0.74,
-      "geometric": 0.761,
+      "empirical": 0.768,
+      "geometric": 0.777,
       "windows": 250
      },
      "8": {
       "empirical": 0.944,
-      "geometric": 0.943,
+      "geometric": 0.95,
       "windows": 125
-     },
-     "9": {
-      "empirical": 0.955,
-      "geometric": 0.96,
-      "windows": 111
      }
     },
-    "draws_until_accept_mean": 3.32,
-    "geometric_mean": 3.32,
-    "draws_until_accept_p95": 9
+    "draws_until_accept_mean": 3.19,
+    "geometric_mean": 3.19,
+    "draws_until_accept_p95": 8
    }
   },
   "korplan_ar_k_grp_reg_s42_ep100": {
@@ -573,15 +569,15 @@
    "rules_rev": {
     "L12_opening": {
      "applicable_before": 999,
-     "pass_before": 9.6,
+     "pass_before": 24.9,
      "applicable_after": 999,
-     "pass_after": 76.3
+     "pass_after": 82.0
     },
     "L12_own_window": {
      "applicable_before": 999,
-     "pass_before": 5.2,
+     "pass_before": 17.0,
      "applicable_after": 999,
-     "pass_after": 46.5
+     "pass_after": 52.7
     },
     "L3_egress": {
      "applicable_before": 999,
@@ -608,67 +604,68 @@
      "pass_after": 59.2
     }
    },
-   "accept_C_primary": 3.3,
-   "accept_C_area84": 2.5,
-   "accept_C_novel": 2.0,
-   "accept_C_before_correction": 0.7,
+   "accept_C_primary": 3.7,
+   "accept_C_area84": 2.8,
+   "accept_C_novel": 2.3,
+   "accept_C_before_correction": 1.3,
    "accept_C_geo_links": {
-    "before": 0.2,
-    "after": 3.2
+    "before": 0.4,
+    "after": 3.6
    },
-   "accept_C_geo_after": 3.2,
+   "accept_C_geo_after": 3.6,
    "links_not_geometric_pct": 56.4,
    "targeted_actions": {
-    "window_ok": 1951,
-    "balcony_door_ok": 80,
-    "egress_door_ok": 1581,
-    "window_failed": 294,
+    "window_ok": 1330,
+    "balcony_door_ok": 90,
+    "egress_door_ok": 1579,
+    "window_failed": 236,
     "entrance_ok": 39,
     "egress_door_failed": 8,
     "entrance_failed": 1
    },
-   "plans_edited_by_targeted_correction": 96.7,
+   "plans_edited_by_targeted_correction": 90.4,
    "cost": {
+    "source": "saved file (GPU possibly shared)",
     "gen_seconds_per_1000": 2618,
     "acceptance": "C",
-    "seconds_per_accepted": 79.3,
-    "energy_Wh_per_accepted_at_power_limit": 5.51,
+    "seconds_per_accepted": 70.8,
+    "energy_Wh_per_accepted_at_power_limit": 4.91,
     "peak_mem_mb": 1457,
     "sampler": "kv_cache"
    },
    "budget": {
     "acceptance": "C",
-    "p_accept": 0.033,
-    "B95_geometric": 90,
+    "p_accept": 0.037,
+    "B95_geometric": 80,
     "batch_check": {
      "1": {
-      "empirical": 0.033,
-      "geometric": 0.033,
+      "empirical": 0.037,
+      "geometric": 0.037,
       "windows": 1000
      },
      "2": {
-      "empirical": 0.066,
-      "geometric": 0.065,
+      "empirical": 0.074,
+      "geometric": 0.073,
       "windows": 500
      },
      "4": {
-      "empirical": 0.132,
-      "geometric": 0.126,
+      "empirical": 0.148,
+      "geometric": 0.14,
       "windows": 250
      },
      "8": {
-      "empirical": 0.256,
-      "geometric": 0.235,
+      "empirical": 0.28,
+      "geometric": 0.26,
       "windows": 125
      },
-     "90": {
-      "empirical": 0.909,
+     "80": {
+      "empirical": 0.917,
       "geometric": 0.951,
-      "windows": 11
+      "windows": 12
      }
     },
-    "draws_until_accept_mean": 30.18,
-    "geometric_mean": 30.3,
+    "draws_until_accept_mean": 26.92,
+    "geometric_mean": 27.03,
     "draws_until_accept_p95": 68
    }
   },
@@ -879,15 +876,15 @@
    "rules_rev": {
     "L12_opening": {
      "applicable_before": 998,
-     "pass_before": 7.0,
+     "pass_before": 22.6,
      "applicable_after": 998,
-     "pass_after": 78.4
+     "pass_after": 79.9
     },
     "L12_own_window": {
      "applicable_before": 998,
-     "pass_before": 3.3,
+     "pass_before": 15.2,
      "applicable_after": 998,
-     "pass_after": 49.4
+     "pass_after": 51.1
     },
     "L3_egress": {
      "applicable_before": 999,
@@ -914,66 +911,67 @@
      "pass_after": 69.7
     }
    },
-   "accept_C_primary": 1.6,
-   "accept_C_area84": 1.3,
-   "accept_C_novel": 1.2,
-   "accept_C_before_correction": 0.0,
+   "accept_C_primary": 1.8,
+   "accept_C_area84": 1.4,
+   "accept_C_novel": 1.4,
+   "accept_C_before_correction": 0.2,
    "accept_C_geo_links": {
     "before": 0.0,
-    "after": 1.3
+    "after": 1.6
    },
-   "accept_C_geo_after": 1.3,
+   "accept_C_geo_after": 1.6,
    "links_not_geometric_pct": 58.3,
    "targeted_actions": {
-    "window_failed": 265,
-    "window_ok": 1956,
+    "window_failed": 241,
+    "window_ok": 1350,
     "egress_door_ok": 1577,
-    "balcony_door_ok": 91,
+    "balcony_door_ok": 77,
     "entrance_ok": 39,
     "egress_door_failed": 8
    },
-   "plans_edited_by_targeted_correction": 97.0,
+   "plans_edited_by_targeted_correction": 91.1,
    "cost": {
+    "source": "saved file (GPU possibly shared)",
     "gen_seconds_per_1000": 2474,
     "acceptance": "C",
-    "seconds_per_accepted": 154.6,
-    "energy_Wh_per_accepted_at_power_limit": 10.74,
+    "seconds_per_accepted": 137.4,
+    "energy_Wh_per_accepted_at_power_limit": 9.54,
     "peak_mem_mb": 1457,
     "sampler": "kv_cache"
    },
    "budget": {
     "acceptance": "C",
-    "p_accept": 0.016,
-    "B95_geometric": 186,
+    "p_accept": 0.018,
+    "B95_geometric": 165,
     "batch_check": {
      "1": {
-      "empirical": 0.016,
-      "geometric": 0.016,
+      "empirical": 0.018,
+      "geometric": 0.018,
       "windows": 1000
      },
      "2": {
-      "empirical": 0.03,
-      "geometric": 0.032,
+      "empirical": 0.034,
+      "geometric": 0.036,
       "windows": 500
      },
      "4": {
-      "empirical": 0.06,
-      "geometric": 0.062,
+      "empirical": 0.068,
+      "geometric": 0.07,
       "windows": 250
      },
      "8": {
-      "empirical": 0.12,
-      "geometric": 0.121,
+      "empirical": 0.136,
+      "geometric": 0.135,
       "windows": 125
      },
-     "186": {
+     "165": {
       "empirical": 1.0,
       "geometric": 0.95,
-      "windows": 5
+      "windows": 6
      }
     },
-    "draws_until_accept_mean": 62.44,
-    "geometric_mean": 62.5,
+    "draws_until_accept_mean": 55.5,
+    "geometric_mean": 55.56,
     "draws_until_accept_p95": 110
    }
   },
@@ -1184,15 +1182,15 @@
    "rules_rev": {
     "L12_opening": {
      "applicable_before": 997,
-     "pass_before": 25.2,
+     "pass_before": 43.5,
      "applicable_after": 997,
-     "pass_after": 79.5
+     "pass_after": 85.9
     },
     "L12_own_window": {
      "applicable_before": 997,
-     "pass_before": 14.3,
+     "pass_before": 32.9,
      "applicable_after": 997,
-     "pass_after": 45.9
+     "pass_after": 62.5
     },
     "L3_egress": {
      "applicable_before": 997,
@@ -1219,67 +1217,68 @@
      "pass_after": 45.7
     }
    },
-   "accept_C_primary": 17.6,
-   "accept_C_area84": 13.3,
-   "accept_C_novel": 8.2,
-   "accept_C_before_correction": 7.3,
+   "accept_C_primary": 19.4,
+   "accept_C_area84": 14.7,
+   "accept_C_novel": 10.0,
+   "accept_C_before_correction": 8.7,
    "accept_C_geo_links": {
-    "before": 3.2,
-    "after": 16.8
+    "before": 3.4,
+    "after": 19.0
    },
-   "accept_C_geo_after": 16.8,
+   "accept_C_geo_after": 19.0,
    "links_not_geometric_pct": 55.2,
    "targeted_actions": {
-    "window_ok": 1340,
-    "window_failed": 261,
-    "egress_door_ok": 1116,
-    "balcony_door_ok": 88,
+    "window_ok": 990,
+    "egress_door_ok": 1131,
+    "balcony_door_ok": 34,
+    "window_failed": 174,
     "egress_door_failed": 23,
     "entrance_ok": 19
    },
-   "plans_edited_by_targeted_correction": 85.7,
+   "plans_edited_by_targeted_correction": 77.9,
    "cost": {
+    "source": "saved file (GPU possibly shared)",
     "gen_seconds_per_1000": 1476,
     "acceptance": "C",
-    "seconds_per_accepted": 8.4,
-    "energy_Wh_per_accepted_at_power_limit": 0.58,
+    "seconds_per_accepted": 7.6,
+    "energy_Wh_per_accepted_at_power_limit": 0.53,
     "peak_mem_mb": 1457,
     "sampler": "kv_cache"
    },
    "budget": {
     "acceptance": "C",
-    "p_accept": 0.176,
-    "B95_geometric": 16,
+    "p_accept": 0.194,
+    "B95_geometric": 14,
     "batch_check": {
      "1": {
-      "empirical": 0.176,
-      "geometric": 0.176,
+      "empirical": 0.194,
+      "geometric": 0.194,
       "windows": 1000
      },
      "2": {
-      "empirical": 0.314,
-      "geometric": 0.321,
+      "empirical": 0.342,
+      "geometric": 0.35,
       "windows": 500
      },
      "4": {
-      "empirical": 0.548,
-      "geometric": 0.539,
+      "empirical": 0.584,
+      "geometric": 0.578,
       "windows": 250
      },
      "8": {
-      "empirical": 0.76,
-      "geometric": 0.787,
+      "empirical": 0.776,
+      "geometric": 0.822,
       "windows": 125
      },
-     "16": {
-      "empirical": 0.952,
-      "geometric": 0.955,
-      "windows": 62
+     "14": {
+      "empirical": 0.958,
+      "geometric": 0.951,
+      "windows": 71
      }
     },
-    "draws_until_accept_mean": 5.67,
-    "geometric_mean": 5.68,
-    "draws_until_accept_p95": 17
+    "draws_until_accept_mean": 5.14,
+    "geometric_mean": 5.15,
+    "draws_until_accept_p95": 16
    }
   },
   "korplan_ar_k_grp_s42_ep40": {
@@ -1477,15 +1476,15 @@
    "rules_rev": {
     "L12_opening": {
      "applicable_before": 999,
-     "pass_before": 3.6,
+     "pass_before": 13.0,
      "applicable_after": 999,
-     "pass_after": 74.1
+     "pass_after": 73.1
     },
     "L12_own_window": {
      "applicable_before": 999,
-     "pass_before": 1.5,
+     "pass_before": 7.2,
      "applicable_after": 999,
-     "pass_after": 52.8
+     "pass_after": 50.3
     },
     "L3_egress": {
      "applicable_before": 1000,
@@ -1523,15 +1522,16 @@
    "accept_C_geo_after": 0.1,
    "links_not_geometric_pct": 56.9,
    "targeted_actions": {
-    "window_ok": 2085,
-    "window_failed": 297,
-    "egress_door_ok": 1787,
+    "egress_door_ok": 1770,
+    "window_ok": 1563,
+    "balcony_door_ok": 90,
+    "window_failed": 330,
     "entrance_ok": 70,
-    "egress_door_failed": 6,
-    "balcony_door_ok": 63
+    "egress_door_failed": 6
    },
-   "plans_edited_by_targeted_correction": 97.8,
+   "plans_edited_by_targeted_correction": 94.3,
    "cost": {
+    "source": "saved file (GPU possibly shared)",
     "gen_seconds_per_1000": 2091,
     "acceptance": "C",
     "seconds_per_accepted": 2090.8,
@@ -1776,15 +1776,15 @@
    "rules_rev": {
     "L12_opening": {
      "applicable_before": 999,
-     "pass_before": 7.8,
+     "pass_before": 27.3,
      "applicable_after": 999,
-     "pass_after": 75.9
+     "pass_after": 82.8
     },
     "L12_own_window": {
      "applicable_before": 999,
-     "pass_before": 3.8,
+     "pass_before": 18.1,
      "applicable_after": 999,
-     "pass_after": 47.6
+     "pass_after": 56.5
     },
     "L3_egress": {
      "applicable_before": 999,
@@ -1811,68 +1811,69 @@
      "pass_after": 51.8
     }
    },
-   "accept_C_primary": 2.8,
-   "accept_C_area84": 2.2,
-   "accept_C_novel": 2.6,
-   "accept_C_before_correction": 0.2,
+   "accept_C_primary": 3.3,
+   "accept_C_area84": 2.5,
+   "accept_C_novel": 3.1,
+   "accept_C_before_correction": 0.5,
    "accept_C_geo_links": {
     "before": 0.0,
-    "after": 2.5
+    "after": 3.2
    },
-   "accept_C_geo_after": 2.5,
+   "accept_C_geo_after": 3.2,
    "links_not_geometric_pct": 59.5,
    "targeted_actions": {
-    "window_ok": 1800,
-    "egress_door_ok": 1818,
-    "balcony_door_ok": 110,
-    "window_failed": 305,
+    "window_ok": 1292,
+    "window_failed": 211,
+    "egress_door_ok": 1849,
+    "balcony_door_ok": 63,
     "egress_door_failed": 32,
     "entrance_ok": 21,
     "entrance_failed": 2
    },
-   "plans_edited_by_targeted_correction": 97.5,
+   "plans_edited_by_targeted_correction": 92.4,
    "cost": {
+    "source": "saved file (GPU possibly shared)",
     "gen_seconds_per_1000": 2298,
     "acceptance": "C",
-    "seconds_per_accepted": 82.1,
-    "energy_Wh_per_accepted_at_power_limit": 5.7,
+    "seconds_per_accepted": 69.6,
+    "energy_Wh_per_accepted_at_power_limit": 4.84,
     "peak_mem_mb": 1457,
     "sampler": "kv_cache"
    },
    "budget": {
     "acceptance": "C",
-    "p_accept": 0.028,
-    "B95_geometric": 106,
+    "p_accept": 0.033,
+    "B95_geometric": 90,
     "batch_check": {
      "1": {
-      "empirical": 0.028,
-      "geometric": 0.028,
+      "empirical": 0.033,
+      "geometric": 0.033,
       "windows": 1000
      },
      "2": {
-      "empirical": 0.056,
-      "geometric": 0.055,
+      "empirical": 0.066,
+      "geometric": 0.065,
       "windows": 500
      },
      "4": {
-      "empirical": 0.112,
-      "geometric": 0.107,
+      "empirical": 0.128,
+      "geometric": 0.126,
       "windows": 250
      },
      "8": {
-      "empirical": 0.2,
-      "geometric": 0.203,
+      "empirical": 0.224,
+      "geometric": 0.235,
       "windows": 125
      },
-     "106": {
-      "empirical": 0.889,
+     "90": {
+      "empirical": 0.909,
       "geometric": 0.951,
-      "windows": 9
+      "windows": 11
      }
     },
-    "draws_until_accept_mean": 35.64,
-    "geometric_mean": 35.71,
-    "draws_until_accept_p95": 88
+    "draws_until_accept_mean": 30.24,
+    "geometric_mean": 30.3,
+    "draws_until_accept_p95": 87
    }
   },
   "korplan_ar_k_grp_s42_ep80": {
@@ -2082,15 +2083,15 @@
    "rules_rev": {
     "L12_opening": {
      "applicable_before": 998,
-     "pass_before": 17.7,
+     "pass_before": 36.9,
      "applicable_after": 998,
-     "pass_after": 78.9
+     "pass_after": 84.7
     },
     "L12_own_window": {
      "applicable_before": 998,
-     "pass_before": 9.7,
+     "pass_before": 27.4,
      "applicable_after": 998,
-     "pass_after": 49.5
+     "pass_after": 62.7
     },
     "L3_egress": {
      "applicable_before": 999,
@@ -2117,68 +2118,74 @@
      "pass_after": 65.6
     }
    },
-   "accept_C_primary": 8.1,
-   "accept_C_area84": 6.7,
-   "accept_C_novel": 5.8,
-   "accept_C_before_correction": 3.0,
+   "accept_C_primary": 9.1,
+   "accept_C_area84": 7.4,
+   "accept_C_novel": 6.8,
+   "accept_C_before_correction": 3.6,
    "accept_C_geo_links": {
     "before": 0.3,
-    "after": 7.3
+    "after": 8.7
    },
-   "accept_C_geo_after": 7.3,
+   "accept_C_geo_after": 8.7,
    "links_not_geometric_pct": 58.4,
    "targeted_actions": {
-    "window_ok": 1488,
-    "egress_door_ok": 956,
-    "window_failed": 269,
-    "balcony_door_ok": 84,
+    "window_ok": 1089,
+    "window_failed": 193,
+    "egress_door_ok": 965,
+    "balcony_door_ok": 37,
     "egress_door_failed": 31,
     "entrance_failed": 1,
     "entrance_ok": 26
    },
-   "plans_edited_by_targeted_correction": 89.1,
+   "plans_edited_by_targeted_correction": 80.4,
    "cost": {
-    "gen_seconds_per_1000": 1518,
+    "source": "clean re-measurement (timing_rev)",
+    "gen_seconds_per_1000": 784,
     "acceptance": "C",
-    "seconds_per_accepted": 18.7,
-    "energy_Wh_per_accepted_at_power_limit": 1.3,
+    "seconds_per_candidate": 0.78,
+    "seconds_per_accepted": 8.6,
+    "mean_board_power_W": 164.4,
+    "power_samples": 788,
+    "energy_Wh_run": 35.83,
+    "energy_Wh_per_accepted_measured": 0.394,
     "peak_mem_mb": 1457,
+    "device": "NVIDIA GeForce RTX 3080",
     "sampler": "kv_cache"
    },
    "budget": {
     "acceptance": "C",
-    "p_accept": 0.081,
-    "B95_geometric": 36,
+    "p_accept": 0.091,
+    "B95_geometric": 32,
     "batch_check": {
      "1": {
-      "empirical": 0.081,
-      "geometric": 0.081,
+      "empirical": 0.091,
+      "geometric": 0.091,
       "windows": 1000
      },
      "2": {
-      "empirical": 0.152,
-      "geometric": 0.155,
+      "empirical": 0.17,
+      "geometric": 0.174,
       "windows": 500
      },
      "4": {
-      "empirical": 0.292,
-      "geometric": 0.287,
+      "empirical": 0.32,
+      "geometric": 0.317,
       "windows": 250
      },
      "8": {
-      "empirical": 0.496,
-      "geometric": 0.491,
+      "empirical": 0.552,
+      "geometric": 0.534,
       "windows": 125
      },
-     "36": {
-      "empirical": 0.963,
-      "geometric": 0.952,
-      "windows": 27
+     "32": {
+      "empirical": 1.0,
+      "geometric": 0.953,
+      "windows": 31
      }
     },
-    "draws_until_accept_mean": 12.35,
-    "geometric_mean": 12.35,
-    "draws_until_accept_p95": 28
+    "draws_until_accept_mean": 10.99,
+    "geometric_mean": 10.99,
+    "draws_until_accept_p95": 25
    }
   },
   "korplan_ar_k_grp_s42_ep80_xmask": {
@@ -2388,15 +2395,15 @@
    "rules_rev": {
     "L12_opening": {
      "applicable_before": 1000,
-     "pass_before": 17.2,
+     "pass_before": 41.2,
      "applicable_after": 1000,
-     "pass_after": 79.6
+     "pass_after": 89.4
     },
     "L12_own_window": {
      "applicable_before": 1000,
-     "pass_before": 10.1,
+     "pass_before": 31.0,
      "applicable_after": 1000,
-     "pass_after": 52.5
+     "pass_after": 68.5
     },
     "L3_egress": {
      "applicable_before": 1000,
@@ -2423,67 +2430,73 @@
      "pass_after": 75.0
     }
    },
-   "accept_C_primary": 12.0,
-   "accept_C_area84": 9.0,
-   "accept_C_novel": 9.4,
-   "accept_C_before_correction": 3.7,
+   "accept_C_primary": 13.9,
+   "accept_C_area84": 10.5,
+   "accept_C_novel": 11.1,
+   "accept_C_before_correction": 5.8,
    "accept_C_geo_links": {
-    "before": 0.6,
-    "after": 11.1
+    "before": 0.7,
+    "after": 13.2
    },
-   "accept_C_geo_after": 11.1,
+   "accept_C_geo_after": 13.2,
    "links_not_geometric_pct": 48.0,
    "targeted_actions": {
-    "window_ok": 1479,
-    "window_failed": 256,
-    "egress_door_ok": 594,
-    "balcony_door_ok": 87,
+    "window_ok": 1042,
+    "window_failed": 127,
+    "egress_door_ok": 600,
     "entrance_ok": 39,
+    "balcony_door_ok": 27,
     "egress_door_failed": 26
    },
-   "plans_edited_by_targeted_correction": 88.8,
+   "plans_edited_by_targeted_correction": 71.8,
    "cost": {
-    "gen_seconds_per_1000": 1764,
+    "source": "clean re-measurement (timing_rev)",
+    "gen_seconds_per_1000": 837,
     "acceptance": "C",
-    "seconds_per_accepted": 14.7,
-    "energy_Wh_per_accepted_at_power_limit": 1.02,
+    "seconds_per_candidate": 0.84,
+    "seconds_per_accepted": 6.0,
+    "mean_board_power_W": 161.2,
+    "power_samples": 841,
+    "energy_Wh_run": 37.47,
+    "energy_Wh_per_accepted_measured": 0.27,
     "peak_mem_mb": 1457,
+    "device": "NVIDIA GeForce RTX 3080",
     "sampler": "kv_cache"
    },
    "budget": {
     "acceptance": "C",
-    "p_accept": 0.12,
-    "B95_geometric": 24,
+    "p_accept": 0.139,
+    "B95_geometric": 21,
     "batch_check": {
      "1": {
-      "empirical": 0.12,
-      "geometric": 0.12,
+      "empirical": 0.139,
+      "geometric": 0.139,
       "windows": 1000
      },
      "2": {
-      "empirical": 0.216,
-      "geometric": 0.226,
+      "empirical": 0.25,
+      "geometric": 0.259,
       "windows": 500
      },
      "4": {
-      "empirical": 0.384,
-      "geometric": 0.4,
+      "empirical": 0.444,
+      "geometric": 0.45,
       "windows": 250
      },
      "8": {
-      "empirical": 0.608,
-      "geometric": 0.64,
+      "empirical": 0.688,
+      "geometric": 0.698,
       "windows": 125
      },
-     "24": {
-      "empirical": 0.927,
-      "geometric": 0.953,
-      "windows": 41
+     "21": {
+      "empirical": 0.936,
+      "geometric": 0.957,
+      "windows": 47
      }
     },
-    "draws_until_accept_mean": 8.28,
-    "geometric_mean": 8.33,
-    "draws_until_accept_p95": 22
+    "draws_until_accept_mean": 7.19,
+    "geometric_mean": 7.19,
+    "draws_until_accept_p95": 20
    }
   },
   "korplan_ar_k_grp_s42_long_ep140": {
@@ -2693,15 +2706,15 @@
    "rules_rev": {
     "L12_opening": {
      "applicable_before": 1000,
-     "pass_before": 31.1,
+     "pass_before": 54.7,
      "applicable_after": 1000,
-     "pass_after": 86.2
+     "pass_after": 90.5
     },
     "L12_own_window": {
      "applicable_before": 1000,
-     "pass_before": 16.1,
+     "pass_before": 43.2,
      "applicable_after": 1000,
-     "pass_after": 49.0
+     "pass_after": 69.0
     },
     "L3_egress": {
      "applicable_before": 1000,
@@ -2728,66 +2741,67 @@
      "pass_after": 53.8
     }
    },
-   "accept_C_primary": 25.9,
-   "accept_C_area84": 19.3,
-   "accept_C_novel": 9.6,
-   "accept_C_before_correction": 11.7,
+   "accept_C_primary": 26.9,
+   "accept_C_area84": 19.7,
+   "accept_C_novel": 10.4,
+   "accept_C_before_correction": 14.3,
    "accept_C_geo_links": {
-    "before": 7.4,
-    "after": 25.2
+    "before": 7.9,
+    "after": 26.2
    },
-   "accept_C_geo_after": 25.2,
+   "accept_C_geo_after": 26.2,
    "links_not_geometric_pct": 51.1,
    "targeted_actions": {
-    "window_ok": 1233,
-    "balcony_door_ok": 109,
-    "egress_door_ok": 1090,
+    "window_ok": 813,
+    "window_failed": 118,
+    "egress_door_ok": 1104,
+    "balcony_door_ok": 37,
     "egress_door_failed": 13,
-    "window_failed": 175,
     "entrance_ok": 15
    },
-   "plans_edited_by_targeted_correction": 80.4,
+   "plans_edited_by_targeted_correction": 70.4,
    "cost": {
+    "source": "saved file (GPU possibly shared)",
     "gen_seconds_per_1000": 2255,
     "acceptance": "C",
-    "seconds_per_accepted": 8.7,
-    "energy_Wh_per_accepted_at_power_limit": 0.6,
+    "seconds_per_accepted": 8.4,
+    "energy_Wh_per_accepted_at_power_limit": 0.58,
     "peak_mem_mb": 1457,
     "sampler": "kv_cache"
    },
    "budget": {
     "acceptance": "C",
-    "p_accept": 0.259,
+    "p_accept": 0.269,
     "B95_geometric": 10,
     "batch_check": {
      "1": {
-      "empirical": 0.259,
-      "geometric": 0.259,
+      "empirical": 0.269,
+      "geometric": 0.269,
       "windows": 1000
      },
      "2": {
-      "empirical": 0.446,
-      "geometric": 0.451,
+      "empirical": 0.458,
+      "geometric": 0.466,
       "windows": 500
      },
      "4": {
-      "empirical": 0.704,
-      "geometric": 0.699,
+      "empirical": 0.712,
+      "geometric": 0.714,
       "windows": 250
      },
      "8": {
       "empirical": 0.904,
-      "geometric": 0.909,
+      "geometric": 0.918,
       "windows": 125
      },
      "10": {
       "empirical": 0.92,
-      "geometric": 0.95,
+      "geometric": 0.956,
       "windows": 100
      }
     },
-    "draws_until_accept_mean": 3.86,
-    "geometric_mean": 3.86,
+    "draws_until_accept_mean": 3.71,
+    "geometric_mean": 3.72,
     "draws_until_accept_p95": 11
    }
   },
@@ -2998,15 +3012,15 @@
    "rules_rev": {
     "L12_opening": {
      "applicable_before": 999,
-     "pass_before": 34.7,
+     "pass_before": 56.7,
      "applicable_after": 999,
-     "pass_after": 87.0
+     "pass_after": 90.4
     },
     "L12_own_window": {
      "applicable_before": 999,
-     "pass_before": 17.3,
+     "pass_before": 45.6,
      "applicable_after": 999,
-     "pass_after": 47.9
+     "pass_after": 68.5
     },
     "L3_egress": {
      "applicable_before": 999,
@@ -3033,61 +3047,62 @@
      "pass_after": 55.7
     }
    },
-   "accept_C_primary": 32.9,
-   "accept_C_area84": 23.8,
-   "accept_C_novel": 11.0,
-   "accept_C_before_correction": 17.6,
+   "accept_C_primary": 34.2,
+   "accept_C_area84": 24.5,
+   "accept_C_novel": 12.2,
+   "accept_C_before_correction": 22.3,
    "accept_C_geo_links": {
-    "before": 10.9,
-    "after": 31.1
+    "before": 11.6,
+    "after": 32.6
    },
-   "accept_C_geo_after": 31.1,
+   "accept_C_geo_after": 32.6,
    "links_not_geometric_pct": 49.9,
    "targeted_actions": {
-    "balcony_door_ok": 74,
-    "window_ok": 1141,
-    "window_failed": 162,
-    "egress_door_ok": 619,
+    "window_ok": 773,
+    "window_failed": 119,
+    "egress_door_ok": 624,
     "entrance_ok": 13,
+    "balcony_door_ok": 24,
     "egress_door_failed": 8
    },
-   "plans_edited_by_targeted_correction": 73.1,
+   "plans_edited_by_targeted_correction": 59.5,
    "cost": {
+    "source": "saved file (GPU possibly shared)",
     "gen_seconds_per_1000": 2175,
     "acceptance": "C",
-    "seconds_per_accepted": 6.6,
-    "energy_Wh_per_accepted_at_power_limit": 0.46,
+    "seconds_per_accepted": 6.4,
+    "energy_Wh_per_accepted_at_power_limit": 0.44,
     "peak_mem_mb": 1457,
     "sampler": "kv_cache"
    },
    "budget": {
     "acceptance": "C",
-    "p_accept": 0.329,
+    "p_accept": 0.342,
     "B95_geometric": 8,
     "batch_check": {
      "1": {
-      "empirical": 0.329,
-      "geometric": 0.329,
+      "empirical": 0.342,
+      "geometric": 0.342,
       "windows": 1000
      },
      "2": {
-      "empirical": 0.542,
-      "geometric": 0.55,
+      "empirical": 0.556,
+      "geometric": 0.567,
       "windows": 500
      },
      "4": {
-      "empirical": 0.808,
-      "geometric": 0.797,
+      "empirical": 0.812,
+      "geometric": 0.813,
       "windows": 250
      },
      "8": {
       "empirical": 0.968,
-      "geometric": 0.959,
+      "geometric": 0.965,
       "windows": 125
      }
     },
-    "draws_until_accept_mean": 3.01,
-    "geometric_mean": 3.04,
+    "draws_until_accept_mean": 2.9,
+    "geometric_mean": 2.92,
     "draws_until_accept_p95": 7
    }
   },
@@ -3297,15 +3312,15 @@
    "rules_rev": {
     "L12_opening": {
      "applicable_before": 994,
-     "pass_before": 44.0,
+     "pass_before": 62.8,
      "applicable_after": 994,
-     "pass_after": 89.4
+     "pass_after": 92.1
     },
     "L12_own_window": {
      "applicable_before": 994,
-     "pass_before": 23.9,
+     "pass_before": 51.6,
      "applicable_after": 994,
-     "pass_after": 51.4
+     "pass_after": 73.6
     },
     "L3_egress": {
      "applicable_before": 994,
@@ -3332,66 +3347,67 @@
      "pass_after": 35.8
     }
    },
-   "accept_C_primary": 43.7,
-   "accept_C_area84": 31.0,
-   "accept_C_novel": 12.8,
-   "accept_C_before_correction": 23.2,
+   "accept_C_primary": 46.1,
+   "accept_C_area84": 32.6,
+   "accept_C_novel": 15.0,
+   "accept_C_before_correction": 28.5,
    "accept_C_geo_links": {
-    "before": 15.2,
-    "after": 42.2
+    "before": 15.7,
+    "after": 44.5
    },
-   "accept_C_geo_after": 42.2,
+   "accept_C_geo_after": 44.5,
    "links_not_geometric_pct": 40.6,
    "targeted_actions": {
-    "window_failed": 128,
-    "balcony_door_ok": 72,
-    "window_ok": 964,
-    "egress_door_ok": 654,
+    "window_ok": 662,
+    "egress_door_ok": 674,
+    "window_failed": 90,
+    "balcony_door_ok": 27,
     "entrance_ok": 12,
     "egress_door_failed": 9
    },
-   "plans_edited_by_targeted_correction": 65.1,
+   "plans_edited_by_targeted_correction": 54.0,
    "cost": {
+    "source": "saved file (GPU possibly shared)",
     "gen_seconds_per_1000": 2223,
     "acceptance": "C",
-    "seconds_per_accepted": 5.1,
-    "energy_Wh_per_accepted_at_power_limit": 0.35,
+    "seconds_per_accepted": 4.8,
+    "energy_Wh_per_accepted_at_power_limit": 0.33,
     "peak_mem_mb": 1457,
     "sampler": "kv_cache"
    },
    "budget": {
     "acceptance": "C",
-    "p_accept": 0.437,
-    "B95_geometric": 6,
+    "p_accept": 0.461,
+    "B95_geometric": 5,
     "batch_check": {
      "1": {
-      "empirical": 0.437,
-      "geometric": 0.437,
+      "empirical": 0.461,
+      "geometric": 0.461,
       "windows": 1000
      },
      "2": {
-      "empirical": 0.656,
-      "geometric": 0.683,
+      "empirical": 0.682,
+      "geometric": 0.709,
       "windows": 500
      },
      "4": {
-      "empirical": 0.876,
-      "geometric": 0.9,
+      "empirical": 0.892,
+      "geometric": 0.916,
       "windows": 250
      },
-     "6": {
-      "empirical": 0.946,
-      "geometric": 0.968,
-      "windows": 166
+     "5": {
+      "empirical": 0.945,
+      "geometric": 0.955,
+      "windows": 200
      },
      "8": {
-      "empirical": 0.968,
-      "geometric": 0.99,
+      "empirical": 0.984,
+      "geometric": 0.993,
       "windows": 125
      }
     },
-    "draws_until_accept_mean": 2.29,
-    "geometric_mean": 2.29,
+    "draws_until_accept_mean": 2.17,
+    "geometric_mean": 2.17,
     "draws_until_accept_p95": 6
    }
   },
@@ -3602,15 +3618,15 @@
    "rules_rev": {
     "L12_opening": {
      "applicable_before": 997,
-     "pass_before": 38.4,
+     "pass_before": 56.2,
      "applicable_after": 997,
-     "pass_after": 89.2
+     "pass_after": 91.2
     },
     "L12_own_window": {
      "applicable_before": 997,
-     "pass_before": 18.8,
+     "pass_before": 45.8,
      "applicable_after": 997,
-     "pass_after": 45.8
+     "pass_after": 70.1
     },
     "L3_egress": {
      "applicable_before": 997,
@@ -3637,26 +3653,27 @@
      "pass_after": 55.4
     }
    },
-   "accept_C_primary": 40.6,
-   "accept_C_area84": 30.2,
-   "accept_C_novel": 7.7,
-   "accept_C_before_correction": 21.3,
+   "accept_C_primary": 42.3,
+   "accept_C_area84": 31.5,
+   "accept_C_novel": 9.0,
+   "accept_C_before_correction": 26.7,
    "accept_C_geo_links": {
-    "before": 14.0,
-    "after": 39.0
+    "before": 14.8,
+    "after": 40.7
    },
-   "accept_C_geo_after": 39.0,
+   "accept_C_geo_after": 40.7,
    "links_not_geometric_pct": 39.9,
    "targeted_actions": {
-    "egress_door_ok": 659,
-    "window_failed": 130,
-    "window_ok": 1185,
-    "balcony_door_ok": 81,
+    "egress_door_ok": 656,
+    "window_ok": 846,
+    "balcony_door_ok": 32,
+    "window_failed": 104,
     "entrance_ok": 6,
     "egress_door_failed": 9
    },
-   "plans_edited_by_targeted_correction": 69.7,
+   "plans_edited_by_targeted_correction": 59.2,
    "cost": {
+    "source": "saved file (GPU possibly shared)",
     "gen_seconds_per_1000": 953,
     "acceptance": "C",
     "seconds_per_accepted": 2.3,
@@ -3666,37 +3683,37 @@
    },
    "budget": {
     "acceptance": "C",
-    "p_accept": 0.406,
+    "p_accept": 0.423,
     "B95_geometric": 6,
     "batch_check": {
      "1": {
-      "empirical": 0.406,
-      "geometric": 0.406,
+      "empirical": 0.423,
+      "geometric": 0.423,
       "windows": 1000
      },
      "2": {
-      "empirical": 0.642,
-      "geometric": 0.647,
+      "empirical": 0.666,
+      "geometric": 0.667,
       "windows": 500
      },
      "4": {
-      "empirical": 0.844,
-      "geometric": 0.876,
+      "empirical": 0.86,
+      "geometric": 0.889,
       "windows": 250
      },
      "6": {
-      "empirical": 0.952,
-      "geometric": 0.956,
+      "empirical": 0.958,
+      "geometric": 0.963,
       "windows": 166
      },
      "8": {
-      "empirical": 0.976,
-      "geometric": 0.985,
+      "empirical": 0.984,
+      "geometric": 0.988,
       "windows": 125
      }
     },
-    "draws_until_accept_mean": 2.46,
-    "geometric_mean": 2.46,
+    "draws_until_accept_mean": 2.36,
+    "geometric_mean": 2.36,
     "draws_until_accept_p95": 6
    }
   },
@@ -3907,15 +3924,15 @@
    "rules_rev": {
     "L12_opening": {
      "applicable_before": 1000,
-     "pass_before": 40.2,
+     "pass_before": 60.2,
      "applicable_after": 1000,
-     "pass_after": 91.3
+     "pass_after": 91.6
     },
     "L12_own_window": {
      "applicable_before": 1000,
-     "pass_before": 20.0,
+     "pass_before": 47.4,
      "applicable_after": 1000,
-     "pass_after": 50.8
+     "pass_after": 69.6
     },
     "L3_egress": {
      "applicable_before": 1000,
@@ -3942,66 +3959,67 @@
      "pass_after": 45.3
     }
    },
-   "accept_C_primary": 41.3,
-   "accept_C_area84": 32.4,
-   "accept_C_novel": 15.0,
-   "accept_C_before_correction": 22.4,
+   "accept_C_primary": 42.9,
+   "accept_C_area84": 33.2,
+   "accept_C_novel": 16.3,
+   "accept_C_before_correction": 27.7,
    "accept_C_geo_links": {
-    "before": 11.9,
-    "after": 39.5
+    "before": 12.6,
+    "after": 41.2
    },
-   "accept_C_geo_after": 39.5,
+   "accept_C_geo_after": 41.2,
    "links_not_geometric_pct": 44.3,
    "targeted_actions": {
-    "balcony_door_ok": 58,
-    "window_ok": 1078,
-    "egress_door_ok": 513,
-    "window_failed": 105,
+    "window_ok": 717,
+    "egress_door_ok": 522,
+    "window_failed": 103,
+    "balcony_door_ok": 31,
     "entrance_ok": 16,
     "egress_door_failed": 6
    },
-   "plans_edited_by_targeted_correction": 66.3,
+   "plans_edited_by_targeted_correction": 52.6,
    "cost": {
+    "source": "saved file (GPU possibly shared)",
     "gen_seconds_per_1000": 1159,
     "acceptance": "C",
-    "seconds_per_accepted": 2.8,
+    "seconds_per_accepted": 2.7,
     "energy_Wh_per_accepted_at_power_limit": 0.19,
     "peak_mem_mb": 1457,
     "sampler": "kv_cache"
    },
    "budget": {
     "acceptance": "C",
-    "p_accept": 0.413,
+    "p_accept": 0.429,
     "B95_geometric": 6,
     "batch_check": {
      "1": {
-      "empirical": 0.413,
-      "geometric": 0.413,
+      "empirical": 0.429,
+      "geometric": 0.429,
       "windows": 1000
      },
      "2": {
-      "empirical": 0.652,
-      "geometric": 0.655,
+      "empirical": 0.668,
+      "geometric": 0.674,
       "windows": 500
      },
      "4": {
-      "empirical": 0.864,
-      "geometric": 0.881,
+      "empirical": 0.872,
+      "geometric": 0.894,
       "windows": 250
      },
      "6": {
-      "empirical": 0.934,
-      "geometric": 0.959,
+      "empirical": 0.946,
+      "geometric": 0.965,
       "windows": 166
      },
      "8": {
-      "empirical": 0.984,
-      "geometric": 0.986,
+      "empirical": 0.992,
+      "geometric": 0.989,
       "windows": 125
      }
     },
-    "draws_until_accept_mean": 2.42,
-    "geometric_mean": 2.42,
+    "draws_until_accept_mean": 2.33,
+    "geometric_mean": 2.33,
     "draws_until_accept_p95": 6
    }
   },
@@ -4211,15 +4229,15 @@
    "rules_rev": {
     "L12_opening": {
      "applicable_before": 997,
-     "pass_before": 45.8,
+     "pass_before": 63.9,
      "applicable_after": 997,
-     "pass_after": 90.5
+     "pass_after": 93.7
     },
     "L12_own_window": {
      "applicable_before": 997,
-     "pass_before": 20.7,
+     "pass_before": 51.0,
      "applicable_after": 997,
-     "pass_after": 42.5
+     "pass_after": 70.7
     },
     "L3_egress": {
      "applicable_before": 997,
@@ -4246,66 +4264,67 @@
      "pass_after": 56.4
     }
    },
-   "accept_C_primary": 48.8,
-   "accept_C_area84": 35.7,
-   "accept_C_novel": 12.5,
-   "accept_C_before_correction": 26.7,
+   "accept_C_primary": 50.4,
+   "accept_C_area84": 36.6,
+   "accept_C_novel": 13.6,
+   "accept_C_before_correction": 31.6,
    "accept_C_geo_links": {
-    "before": 15.5,
-    "after": 46.8
+    "before": 15.9,
+    "after": 48.5
    },
-   "accept_C_geo_after": 46.8,
+   "accept_C_geo_after": 48.5,
    "links_not_geometric_pct": 39.7,
    "targeted_actions": {
-    "window_ok": 918,
-    "balcony_door_ok": 84,
-    "window_failed": 124,
-    "egress_door_ok": 476,
+    "window_failed": 77,
+    "window_ok": 633,
+    "balcony_door_ok": 27,
+    "egress_door_ok": 481,
     "entrance_ok": 11,
     "egress_door_failed": 10
    },
-   "plans_edited_by_targeted_correction": 63.2,
+   "plans_edited_by_targeted_correction": 50.8,
    "cost": {
+    "source": "saved file (GPU possibly shared)",
     "gen_seconds_per_1000": 2289,
     "acceptance": "C",
-    "seconds_per_accepted": 4.7,
-    "energy_Wh_per_accepted_at_power_limit": 0.33,
+    "seconds_per_accepted": 4.5,
+    "energy_Wh_per_accepted_at_power_limit": 0.32,
     "peak_mem_mb": 1457,
     "sampler": "kv_cache"
    },
    "budget": {
     "acceptance": "C",
-    "p_accept": 0.488,
+    "p_accept": 0.504,
     "B95_geometric": 5,
     "batch_check": {
      "1": {
-      "empirical": 0.488,
-      "geometric": 0.488,
+      "empirical": 0.504,
+      "geometric": 0.504,
       "windows": 1000
      },
      "2": {
-      "empirical": 0.724,
-      "geometric": 0.738,
+      "empirical": 0.738,
+      "geometric": 0.754,
       "windows": 500
      },
      "4": {
-      "empirical": 0.936,
-      "geometric": 0.931,
+      "empirical": 0.944,
+      "geometric": 0.939,
       "windows": 250
      },
      "5": {
       "empirical": 0.97,
-      "geometric": 0.965,
+      "geometric": 0.97,
       "windows": 200
      },
      "8": {
       "empirical": 1.0,
-      "geometric": 0.995,
+      "geometric": 0.996,
       "windows": 125
      }
     },
-    "draws_until_accept_mean": 2.05,
-    "geometric_mean": 2.05,
+    "draws_until_accept_mean": 1.98,
+    "geometric_mean": 1.98,
     "draws_until_accept_p95": 5
    }
   },
@@ -4515,15 +4534,15 @@
    "rules_rev": {
     "L12_opening": {
      "applicable_before": 999,
-     "pass_before": 22.9,
+     "pass_before": 46.5,
      "applicable_after": 999,
-     "pass_after": 81.0
+     "pass_after": 90.3
     },
     "L12_own_window": {
      "applicable_before": 999,
-     "pass_before": 11.4,
+     "pass_before": 35.5,
      "applicable_after": 999,
-     "pass_after": 45.4
+     "pass_after": 65.3
     },
     "L3_egress": {
      "applicable_before": 999,
@@ -4550,67 +4569,68 @@
      "pass_after": 53.2
     }
    },
-   "accept_C_primary": 17.3,
-   "accept_C_area84": 12.2,
-   "accept_C_novel": 8.7,
-   "accept_C_before_correction": 6.1,
+   "accept_C_primary": 18.8,
+   "accept_C_area84": 13.4,
+   "accept_C_novel": 10.2,
+   "accept_C_before_correction": 7.3,
    "accept_C_geo_links": {
     "before": 3.4,
-    "after": 16.8
+    "after": 18.2
    },
-   "accept_C_geo_after": 16.8,
+   "accept_C_geo_after": 18.2,
    "links_not_geometric_pct": 55.9,
    "targeted_actions": {
-    "window_ok": 1374,
-    "window_failed": 249,
-    "egress_door_ok": 1344,
-    "balcony_door_ok": 123,
+    "window_ok": 942,
+    "egress_door_ok": 1347,
     "egress_door_failed": 26,
+    "window_failed": 121,
+    "balcony_door_ok": 47,
     "entrance_ok": 15
    },
-   "plans_edited_by_targeted_correction": 86.7,
+   "plans_edited_by_targeted_correction": 78.7,
    "cost": {
+    "source": "saved file (GPU possibly shared)",
     "gen_seconds_per_1000": 1746,
     "acceptance": "C",
-    "seconds_per_accepted": 10.1,
-    "energy_Wh_per_accepted_at_power_limit": 0.7,
+    "seconds_per_accepted": 9.3,
+    "energy_Wh_per_accepted_at_power_limit": 0.65,
     "peak_mem_mb": 1457,
     "sampler": "kv_cache"
    },
    "budget": {
     "acceptance": "C",
-    "p_accept": 0.173,
-    "B95_geometric": 16,
+    "p_accept": 0.188,
+    "B95_geometric": 15,
     "batch_check": {
      "1": {
-      "empirical": 0.173,
-      "geometric": 0.173,
+      "empirical": 0.188,
+      "geometric": 0.188,
       "windows": 1000
      },
      "2": {
-      "empirical": 0.31,
-      "geometric": 0.316,
+      "empirical": 0.336,
+      "geometric": 0.341,
       "windows": 500
      },
      "4": {
-      "empirical": 0.524,
-      "geometric": 0.532,
+      "empirical": 0.568,
+      "geometric": 0.565,
       "windows": 250
      },
      "8": {
-      "empirical": 0.784,
-      "geometric": 0.781,
+      "empirical": 0.816,
+      "geometric": 0.811,
       "windows": 125
      },
-     "16": {
-      "empirical": 1.0,
-      "geometric": 0.952,
-      "windows": 62
+     "15": {
+      "empirical": 0.955,
+      "geometric": 0.956,
+      "windows": 66
      }
     },
-    "draws_until_accept_mean": 5.73,
-    "geometric_mean": 5.78,
-    "draws_until_accept_p95": 16
+    "draws_until_accept_mean": 5.28,
+    "geometric_mean": 5.32,
+    "draws_until_accept_p95": 14
    }
   },
   "korplan_ar_k_grp_s43_ep80": {
@@ -4820,15 +4840,15 @@
    "rules_rev": {
     "L12_opening": {
      "applicable_before": 998,
-     "pass_before": 15.6,
+     "pass_before": 38.1,
      "applicable_after": 998,
-     "pass_after": 79.5
+     "pass_after": 85.5
     },
     "L12_own_window": {
      "applicable_before": 998,
-     "pass_before": 8.3,
+     "pass_before": 28.9,
      "applicable_after": 998,
-     "pass_after": 50.7
+     "pass_after": 61.8
     },
     "L3_egress": {
      "applicable_before": 999,
@@ -4855,67 +4875,68 @@
      "pass_after": 62.3
     }
    },
-   "accept_C_primary": 9.0,
-   "accept_C_area84": 7.2,
-   "accept_C_novel": 6.1,
-   "accept_C_before_correction": 2.5,
+   "accept_C_primary": 10.8,
+   "accept_C_area84": 8.4,
+   "accept_C_novel": 7.9,
+   "accept_C_before_correction": 3.4,
    "accept_C_geo_links": {
     "before": 0.6,
-    "after": 8.4
+    "after": 10.2
    },
-   "accept_C_geo_after": 8.4,
+   "accept_C_geo_after": 10.2,
    "links_not_geometric_pct": 59.9,
    "targeted_actions": {
-    "window_ok": 1566,
-    "balcony_door_ok": 96,
-    "egress_door_ok": 1495,
-    "window_failed": 263,
+    "balcony_door_ok": 58,
+    "window_ok": 1109,
+    "egress_door_ok": 1504,
+    "window_failed": 175,
     "entrance_ok": 10,
     "egress_door_failed": 26
    },
-   "plans_edited_by_targeted_correction": 93.1,
+   "plans_edited_by_targeted_correction": 85.8,
    "cost": {
+    "source": "saved file (GPU possibly shared)",
     "gen_seconds_per_1000": 1540,
     "acceptance": "C",
-    "seconds_per_accepted": 17.1,
-    "energy_Wh_per_accepted_at_power_limit": 1.19,
+    "seconds_per_accepted": 14.3,
+    "energy_Wh_per_accepted_at_power_limit": 0.99,
     "peak_mem_mb": 1457,
     "sampler": "kv_cache"
    },
    "budget": {
     "acceptance": "C",
-    "p_accept": 0.09,
-    "B95_geometric": 32,
+    "p_accept": 0.108,
+    "B95_geometric": 27,
     "batch_check": {
      "1": {
-      "empirical": 0.09,
-      "geometric": 0.09,
+      "empirical": 0.108,
+      "geometric": 0.108,
       "windows": 1000
      },
      "2": {
-      "empirical": 0.174,
-      "geometric": 0.172,
+      "empirical": 0.208,
+      "geometric": 0.204,
       "windows": 500
      },
      "4": {
-      "empirical": 0.32,
-      "geometric": 0.314,
+      "empirical": 0.38,
+      "geometric": 0.367,
       "windows": 250
      },
      "8": {
-      "empirical": 0.56,
-      "geometric": 0.53,
+      "empirical": 0.64,
+      "geometric": 0.599,
       "windows": 125
      },
-     "32": {
+     "27": {
       "empirical": 1.0,
-      "geometric": 0.951,
-      "windows": 31
+      "geometric": 0.954,
+      "windows": 37
      }
     },
-    "draws_until_accept_mean": 11.09,
-    "geometric_mean": 11.11,
-    "draws_until_accept_p95": 27
+    "draws_until_accept_mean": 9.24,
+    "geometric_mean": 9.26,
+    "draws_until_accept_p95": 22
    }
   },
   "korplan_ar_k_grp_s43_long_ep300": {
@@ -5125,15 +5146,15 @@
    "rules_rev": {
     "L12_opening": {
      "applicable_before": 998,
-     "pass_before": 43.0,
+     "pass_before": 62.5,
      "applicable_after": 998,
-     "pass_after": 89.7
+     "pass_after": 93.8
     },
     "L12_own_window": {
      "applicable_before": 998,
-     "pass_before": 21.9,
+     "pass_before": 51.4,
      "applicable_after": 998,
-     "pass_after": 44.8
+     "pass_after": 73.3
     },
     "L3_egress": {
      "applicable_before": 998,
@@ -5160,26 +5181,27 @@
      "pass_after": 51.2
     }
    },
-   "accept_C_primary": 46.0,
-   "accept_C_area84": 33.9,
-   "accept_C_novel": 12.3,
-   "accept_C_before_correction": 23.1,
+   "accept_C_primary": 47.3,
+   "accept_C_area84": 34.6,
+   "accept_C_novel": 13.5,
+   "accept_C_before_correction": 27.8,
    "accept_C_geo_links": {
-    "before": 13.1,
-    "after": 43.6
+    "before": 13.8,
+    "after": 45.1
    },
-   "accept_C_geo_after": 43.6,
+   "accept_C_geo_after": 45.1,
    "links_not_geometric_pct": 38.2,
    "targeted_actions": {
-    "window_ok": 923,
-    "egress_door_ok": 735,
-    "balcony_door_ok": 81,
-    "window_failed": 121,
+    "window_ok": 659,
+    "egress_door_ok": 744,
+    "window_failed": 69,
+    "balcony_door_ok": 27,
     "entrance_ok": 12,
     "egress_door_failed": 9
    },
-   "plans_edited_by_targeted_correction": 67.5,
+   "plans_edited_by_targeted_correction": 56.9,
    "cost": {
+    "source": "saved file (GPU possibly shared)",
     "gen_seconds_per_1000": 879,
     "acceptance": "C",
     "seconds_per_accepted": 1.9,
@@ -5189,37 +5211,37 @@
    },
    "budget": {
     "acceptance": "C",
-    "p_accept": 0.46,
+    "p_accept": 0.473,
     "B95_geometric": 5,
     "batch_check": {
      "1": {
-      "empirical": 0.46,
-      "geometric": 0.46,
+      "empirical": 0.473,
+      "geometric": 0.473,
       "windows": 1000
      },
      "2": {
-      "empirical": 0.708,
-      "geometric": 0.708,
+      "empirical": 0.72,
+      "geometric": 0.722,
       "windows": 500
      },
      "4": {
-      "empirical": 0.928,
-      "geometric": 0.915,
+      "empirical": 0.932,
+      "geometric": 0.923,
       "windows": 250
      },
      "5": {
-      "empirical": 0.975,
-      "geometric": 0.954,
+      "empirical": 0.98,
+      "geometric": 0.959,
       "windows": 200
      },
      "8": {
       "empirical": 1.0,
-      "geometric": 0.993,
+      "geometric": 0.994,
       "windows": 125
      }
     },
-    "draws_until_accept_mean": 2.16,
-    "geometric_mean": 2.17,
+    "draws_until_accept_mean": 2.1,
+    "geometric_mean": 2.11,
     "draws_until_accept_p95": 5
    }
   },
@@ -5429,15 +5451,15 @@
    "rules_rev": {
     "L12_opening": {
      "applicable_before": 999,
-     "pass_before": 21.2,
+     "pass_before": 41.9,
      "applicable_after": 999,
-     "pass_after": 81.0
+     "pass_after": 85.2
     },
     "L12_own_window": {
      "applicable_before": 999,
-     "pass_before": 12.0,
+     "pass_before": 34.1,
      "applicable_after": 999,
-     "pass_after": 45.5
+     "pass_after": 62.6
     },
     "L3_egress": {
      "applicable_before": 999,
@@ -5464,66 +5486,67 @@
      "pass_after": 55.7
     }
    },
-   "accept_C_primary": 20.4,
-   "accept_C_area84": 14.2,
-   "accept_C_novel": 9.7,
-   "accept_C_before_correction": 7.2,
+   "accept_C_primary": 21.7,
+   "accept_C_area84": 14.8,
+   "accept_C_novel": 10.9,
+   "accept_C_before_correction": 9.2,
    "accept_C_geo_links": {
-    "before": 2.7,
-    "after": 19.0
+    "before": 2.9,
+    "after": 20.5
    },
-   "accept_C_geo_after": 19.0,
+   "accept_C_geo_after": 20.5,
    "links_not_geometric_pct": 56.0,
    "targeted_actions": {
-    "window_ok": 1458,
-    "egress_door_ok": 1292,
-    "balcony_door_ok": 113,
-    "window_failed": 241,
+    "window_ok": 981,
+    "egress_door_ok": 1308,
+    "balcony_door_ok": 61,
+    "window_failed": 182,
     "entrance_ok": 16,
     "egress_door_failed": 6
    },
-   "plans_edited_by_targeted_correction": 87.7,
+   "plans_edited_by_targeted_correction": 80.0,
    "cost": {
+    "source": "saved file (GPU possibly shared)",
     "gen_seconds_per_1000": 1881,
     "acceptance": "C",
-    "seconds_per_accepted": 9.2,
-    "energy_Wh_per_accepted_at_power_limit": 0.64,
+    "seconds_per_accepted": 8.7,
+    "energy_Wh_per_accepted_at_power_limit": 0.6,
     "peak_mem_mb": 1457,
     "sampler": "kv_cache"
    },
    "budget": {
     "acceptance": "C",
-    "p_accept": 0.204,
-    "B95_geometric": 14,
+    "p_accept": 0.217,
+    "B95_geometric": 13,
     "batch_check": {
      "1": {
-      "empirical": 0.204,
-      "geometric": 0.204,
+      "empirical": 0.217,
+      "geometric": 0.217,
       "windows": 1000
      },
      "2": {
-      "empirical": 0.356,
-      "geometric": 0.366,
+      "empirical": 0.378,
+      "geometric": 0.387,
       "windows": 500
      },
      "4": {
-      "empirical": 0.568,
-      "geometric": 0.599,
+      "empirical": 0.592,
+      "geometric": 0.624,
       "windows": 250
      },
      "8": {
-      "empirical": 0.832,
-      "geometric": 0.839,
+      "empirical": 0.848,
+      "geometric": 0.859,
       "windows": 125
      },
-     "14": {
-      "empirical": 0.972,
-      "geometric": 0.959,
-      "windows": 71
+     "13": {
+      "empirical": 1.0,
+      "geometric": 0.958,
+      "windows": 76
      }
     },
-    "draws_until_accept_mean": 4.86,
-    "geometric_mean": 4.9,
+    "draws_until_accept_mean": 4.57,
+    "geometric_mean": 4.61,
     "draws_until_accept_p95": 12
    }
   },
@@ -5734,15 +5757,15 @@
    "rules_rev": {
     "L12_opening": {
      "applicable_before": 998,
-     "pass_before": 19.2,
+     "pass_before": 41.5,
      "applicable_after": 998,
-     "pass_after": 81.5
+     "pass_after": 83.8
     },
     "L12_own_window": {
      "applicable_before": 998,
-     "pass_before": 10.2,
+     "pass_before": 32.4,
      "applicable_after": 998,
-     "pass_after": 49.2
+     "pass_after": 62.0
     },
     "L3_egress": {
      "applicable_before": 998,
@@ -5769,68 +5792,69 @@
      "pass_after": 58.4
     }
    },
-   "accept_C_primary": 12.1,
-   "accept_C_area84": 10.1,
-   "accept_C_novel": 6.8,
-   "accept_C_before_correction": 3.9,
+   "accept_C_primary": 13.1,
+   "accept_C_area84": 10.7,
+   "accept_C_novel": 7.7,
+   "accept_C_before_correction": 5.9,
    "accept_C_geo_links": {
-    "before": 1.3,
-    "after": 11.4
+    "before": 1.6,
+    "after": 12.6
    },
-   "accept_C_geo_after": 11.4,
+   "accept_C_geo_after": 12.6,
    "links_not_geometric_pct": 59.2,
    "targeted_actions": {
-    "window_ok": 1431,
-    "window_failed": 232,
-    "egress_door_ok": 1222,
+    "egress_door_ok": 1221,
+    "window_ok": 936,
+    "window_failed": 211,
+    "balcony_door_ok": 59,
     "entrance_failed": 3,
-    "balcony_door_ok": 93,
     "entrance_ok": 12,
     "egress_door_failed": 9
    },
-   "plans_edited_by_targeted_correction": 88.9,
+   "plans_edited_by_targeted_correction": 78.7,
    "cost": {
+    "source": "saved file (GPU possibly shared)",
     "gen_seconds_per_1000": 1624,
     "acceptance": "C",
-    "seconds_per_accepted": 13.4,
-    "energy_Wh_per_accepted_at_power_limit": 0.93,
+    "seconds_per_accepted": 12.4,
+    "energy_Wh_per_accepted_at_power_limit": 0.86,
     "peak_mem_mb": 1457,
     "sampler": "kv_cache"
    },
    "budget": {
     "acceptance": "C",
-    "p_accept": 0.121,
-    "B95_geometric": 24,
+    "p_accept": 0.131,
+    "B95_geometric": 22,
     "batch_check": {
      "1": {
-      "empirical": 0.121,
-      "geometric": 0.121,
+      "empirical": 0.131,
+      "geometric": 0.131,
       "windows": 1000
      },
      "2": {
-      "empirical": 0.222,
-      "geometric": 0.227,
+      "empirical": 0.242,
+      "geometric": 0.245,
       "windows": 500
      },
      "4": {
-      "empirical": 0.384,
-      "geometric": 0.403,
+      "empirical": 0.408,
+      "geometric": 0.43,
       "windows": 250
      },
      "8": {
-      "empirical": 0.632,
-      "geometric": 0.644,
+      "empirical": 0.664,
+      "geometric": 0.675,
       "windows": 125
      },
-     "24": {
-      "empirical": 0.927,
-      "geometric": 0.955,
-      "windows": 41
+     "22": {
+      "empirical": 0.978,
+      "geometric": 0.954,
+      "windows": 45
      }
     },
-    "draws_until_accept_mean": 8.24,
-    "geometric_mean": 8.26,
-    "draws_until_accept_p95": 24
+    "draws_until_accept_mean": 7.61,
+    "geometric_mean": 7.63,
+    "draws_until_accept_p95": 20
    }
   },
   "korplan_ar_k_grp_s44_long_ep300": {
@@ -6040,15 +6064,15 @@
    "rules_rev": {
     "L12_opening": {
      "applicable_before": 1000,
-     "pass_before": 47.3,
+     "pass_before": 65.1,
      "applicable_after": 1000,
-     "pass_after": 88.5
+     "pass_after": 92.6
     },
     "L12_own_window": {
      "applicable_before": 1000,
-     "pass_before": 22.1,
+     "pass_before": 51.2,
      "applicable_after": 1000,
-     "pass_after": 44.4
+     "pass_after": 71.2
     },
     "L3_egress": {
      "applicable_before": 1000,
@@ -6075,66 +6099,62 @@
      "pass_after": 48.5
     }
    },
-   "accept_C_primary": 52.5,
-   "accept_C_area84": 38.4,
-   "accept_C_novel": 11.9,
-   "accept_C_before_correction": 29.8,
+   "accept_C_primary": 54.2,
+   "accept_C_area84": 39.3,
+   "accept_C_novel": 13.5,
+   "accept_C_before_correction": 35.5,
    "accept_C_geo_links": {
-    "before": 17.5,
-    "after": 50.0
+    "before": 18.4,
+    "after": 51.9
    },
-   "accept_C_geo_after": 50.0,
+   "accept_C_geo_after": 51.9,
    "links_not_geometric_pct": 39.8,
    "targeted_actions": {
-    "window_ok": 910,
-    "window_failed": 149,
-    "egress_door_ok": 511,
-    "balcony_door_ok": 75,
+    "window_ok": 660,
+    "egress_door_ok": 527,
+    "window_failed": 95,
     "entrance_ok": 9,
+    "balcony_door_ok": 21,
     "egress_door_failed": 25
    },
-   "plans_edited_by_targeted_correction": 60.4,
+   "plans_edited_by_targeted_correction": 49.2,
    "cost": {
+    "source": "saved file (GPU possibly shared)",
     "gen_seconds_per_1000": 3283,
     "acceptance": "C",
-    "seconds_per_accepted": 6.3,
-    "energy_Wh_per_accepted_at_power_limit": 0.43,
+    "seconds_per_accepted": 6.1,
+    "energy_Wh_per_accepted_at_power_limit": 0.42,
     "peak_mem_mb": 1457,
     "sampler": "kv_cache"
    },
    "budget": {
     "acceptance": "C",
-    "p_accept": 0.525,
-    "B95_geometric": 5,
+    "p_accept": 0.542,
+    "B95_geometric": 4,
     "batch_check": {
      "1": {
-      "empirical": 0.525,
-      "geometric": 0.525,
+      "empirical": 0.542,
+      "geometric": 0.542,
       "windows": 1000
      },
      "2": {
-      "empirical": 0.782,
-      "geometric": 0.774,
+      "empirical": 0.802,
+      "geometric": 0.79,
       "windows": 500
      },
      "4": {
       "empirical": 0.972,
-      "geometric": 0.949,
+      "geometric": 0.956,
       "windows": 250
-     },
-     "5": {
-      "empirical": 0.985,
-      "geometric": 0.976,
-      "windows": 200
      },
      "8": {
       "empirical": 1.0,
-      "geometric": 0.997,
+      "geometric": 0.998,
       "windows": 125
      }
     },
-    "draws_until_accept_mean": 1.9,
-    "geometric_mean": 1.9,
+    "draws_until_accept_mean": 1.85,
+    "geometric_mean": 1.85,
     "draws_until_accept_p95": 4
    }
   },
@@ -6345,15 +6365,15 @@
    "rules_rev": {
     "L12_opening": {
      "applicable_before": 1000,
-     "pass_before": 21.6,
+     "pass_before": 41.2,
      "applicable_after": 1000,
-     "pass_after": 81.4
+     "pass_after": 84.4
     },
     "L12_own_window": {
      "applicable_before": 1000,
-     "pass_before": 11.3,
+     "pass_before": 31.4,
      "applicable_after": 1000,
-     "pass_after": 50.0
+     "pass_after": 63.0
     },
     "L3_egress": {
      "applicable_before": 1000,
@@ -6380,68 +6400,69 @@
      "pass_after": 54.5
     }
    },
-   "accept_C_primary": 14.5,
-   "accept_C_area84": 12.0,
-   "accept_C_novel": 7.4,
-   "accept_C_before_correction": 6.4,
+   "accept_C_primary": 15.8,
+   "accept_C_area84": 12.7,
+   "accept_C_novel": 8.7,
+   "accept_C_before_correction": 7.8,
    "accept_C_geo_links": {
-    "before": 3.1,
-    "after": 14.0
+    "before": 3.2,
+    "after": 15.4
    },
-   "accept_C_geo_after": 14.0,
+   "accept_C_geo_after": 15.4,
    "links_not_geometric_pct": 56.4,
    "targeted_actions": {
-    "window_ok": 1468,
-    "balcony_door_ok": 87,
-    "egress_door_ok": 1150,
-    "window_failed": 235,
+    "window_ok": 1015,
+    "balcony_door_ok": 44,
+    "egress_door_ok": 1165,
+    "window_failed": 189,
     "entrance_ok": 19,
     "entrance_failed": 2,
     "egress_door_failed": 24
    },
-   "plans_edited_by_targeted_correction": 87.0,
+   "plans_edited_by_targeted_correction": 77.8,
    "cost": {
+    "source": "saved file (GPU possibly shared)",
     "gen_seconds_per_1000": 2020,
     "acceptance": "C",
-    "seconds_per_accepted": 13.9,
-    "energy_Wh_per_accepted_at_power_limit": 0.97,
+    "seconds_per_accepted": 12.8,
+    "energy_Wh_per_accepted_at_power_limit": 0.89,
     "peak_mem_mb": 1457,
     "sampler": "kv_cache"
    },
    "budget": {
     "acceptance": "C",
-    "p_accept": 0.145,
-    "B95_geometric": 20,
+    "p_accept": 0.158,
+    "B95_geometric": 18,
     "batch_check": {
      "1": {
-      "empirical": 0.145,
-      "geometric": 0.145,
+      "empirical": 0.158,
+      "geometric": 0.158,
       "windows": 1000
      },
      "2": {
-      "empirical": 0.262,
-      "geometric": 0.269,
+      "empirical": 0.282,
+      "geometric": 0.291,
       "windows": 500
      },
      "4": {
-      "empirical": 0.468,
-      "geometric": 0.466,
+      "empirical": 0.484,
+      "geometric": 0.497,
       "windows": 250
      },
      "8": {
-      "empirical": 0.696,
-      "geometric": 0.714,
+      "empirical": 0.712,
+      "geometric": 0.747,
       "windows": 125
      },
-     "20": {
-      "empirical": 0.96,
-      "geometric": 0.956,
-      "windows": 50
+     "18": {
+      "empirical": 0.927,
+      "geometric": 0.955,
+      "windows": 55
      }
     },
-    "draws_until_accept_mean": 6.88,
-    "geometric_mean": 6.9,
-    "draws_until_accept_p95": 24
+    "draws_until_accept_mean": 6.31,
+    "geometric_mean": 6.33,
+    "draws_until_accept_p95": 19
    }
   },
   "korplan_ar_k_grp_s45_ep80": {
@@ -6650,15 +6671,15 @@
    "rules_rev": {
     "L12_opening": {
      "applicable_before": 999,
-     "pass_before": 16.7,
+     "pass_before": 37.7,
      "applicable_after": 999,
-     "pass_after": 77.7
+     "pass_after": 85.9
     },
     "L12_own_window": {
      "applicable_before": 999,
-     "pass_before": 8.1,
+     "pass_before": 27.1,
      "applicable_after": 999,
-     "pass_after": 44.5
+     "pass_after": 60.7
     },
     "L3_egress": {
      "applicable_before": 999,
@@ -6685,67 +6706,68 @@
      "pass_after": 68.3
     }
    },
-   "accept_C_primary": 10.9,
-   "accept_C_area84": 8.1,
-   "accept_C_novel": 5.1,
-   "accept_C_before_correction": 4.6,
+   "accept_C_primary": 12.4,
+   "accept_C_area84": 8.8,
+   "accept_C_novel": 6.5,
+   "accept_C_before_correction": 5.5,
    "accept_C_geo_links": {
-    "before": 1.0,
-    "after": 10.1
+    "before": 1.3,
+    "after": 11.8
    },
-   "accept_C_geo_after": 10.1,
+   "accept_C_geo_after": 11.8,
    "links_not_geometric_pct": 58.9,
    "targeted_actions": {
-    "window_ok": 1581,
-    "window_failed": 281,
-    "egress_door_ok": 1254,
-    "balcony_door_ok": 98,
+    "window_ok": 1138,
+    "window_failed": 170,
+    "egress_door_ok": 1266,
     "entrance_ok": 23,
+    "balcony_door_ok": 56,
     "egress_door_failed": 27
    },
-   "plans_edited_by_targeted_correction": 90.3,
+   "plans_edited_by_targeted_correction": 81.2,
    "cost": {
+    "source": "saved file (GPU possibly shared)",
     "gen_seconds_per_1000": 1946,
     "acceptance": "C",
-    "seconds_per_accepted": 17.9,
-    "energy_Wh_per_accepted_at_power_limit": 1.24,
+    "seconds_per_accepted": 15.7,
+    "energy_Wh_per_accepted_at_power_limit": 1.09,
     "peak_mem_mb": 1457,
     "sampler": "kv_cache"
    },
    "budget": {
     "acceptance": "C",
-    "p_accept": 0.109,
-    "B95_geometric": 26,
+    "p_accept": 0.124,
+    "B95_geometric": 23,
     "batch_check": {
      "1": {
-      "empirical": 0.109,
-      "geometric": 0.109,
+      "empirical": 0.124,
+      "geometric": 0.124,
       "windows": 1000
      },
      "2": {
-      "empirical": 0.204,
-      "geometric": 0.206,
+      "empirical": 0.23,
+      "geometric": 0.233,
       "windows": 500
      },
      "4": {
-      "empirical": 0.384,
-      "geometric": 0.37,
+      "empirical": 0.424,
+      "geometric": 0.411,
       "windows": 250
      },
      "8": {
-      "empirical": 0.608,
-      "geometric": 0.603,
+      "empirical": 0.664,
+      "geometric": 0.653,
       "windows": 125
      },
-     "26": {
-      "empirical": 0.921,
-      "geometric": 0.95,
-      "windows": 38
+     "23": {
+      "empirical": 0.953,
+      "geometric": 0.952,
+      "windows": 43
      }
     },
-    "draws_until_accept_mean": 9.12,
-    "geometric_mean": 9.17,
-    "draws_until_accept_p95": 23
+    "draws_until_accept_mean": 8.02,
+    "geometric_mean": 8.06,
+    "draws_until_accept_p95": 20
    }
   },
   "korplan_ar_k_grp_s45_long_ep300": {
@@ -6954,15 +6976,15 @@
    "rules_rev": {
     "L12_opening": {
      "applicable_before": 1000,
-     "pass_before": 36.8,
+     "pass_before": 56.8,
      "applicable_after": 1000,
-     "pass_after": 86.9
+     "pass_after": 90.6
     },
     "L12_own_window": {
      "applicable_before": 1000,
-     "pass_before": 19.9,
+     "pass_before": 47.5,
      "applicable_after": 1000,
-     "pass_after": 48.0
+     "pass_after": 71.4
     },
     "L3_egress": {
      "applicable_before": 1000,
@@ -6989,66 +7011,67 @@
      "pass_after": 55.0
     }
    },
-   "accept_C_primary": 40.7,
-   "accept_C_area84": 28.2,
-   "accept_C_novel": 10.5,
-   "accept_C_before_correction": 20.1,
+   "accept_C_primary": 42.9,
+   "accept_C_area84": 29.3,
+   "accept_C_novel": 12.4,
+   "accept_C_before_correction": 24.5,
    "accept_C_geo_links": {
-    "before": 12.9,
-    "after": 39.4
+    "before": 13.2,
+    "after": 41.4
    },
-   "accept_C_geo_after": 39.4,
+   "accept_C_geo_after": 41.4,
    "links_not_geometric_pct": 38.4,
    "targeted_actions": {
-    "egress_door_ok": 916,
-    "balcony_door_ok": 92,
-    "window_ok": 1144,
+    "egress_door_ok": 926,
+    "window_ok": 779,
     "entrance_ok": 11,
-    "window_failed": 154,
-    "egress_door_failed": 22
+    "window_failed": 113,
+    "egress_door_failed": 22,
+    "balcony_door_ok": 31
    },
-   "plans_edited_by_targeted_correction": 72.8,
+   "plans_edited_by_targeted_correction": 63.0,
    "cost": {
+    "source": "saved file (GPU possibly shared)",
     "gen_seconds_per_1000": 3122,
     "acceptance": "C",
-    "seconds_per_accepted": 7.7,
-    "energy_Wh_per_accepted_at_power_limit": 0.53,
+    "seconds_per_accepted": 7.3,
+    "energy_Wh_per_accepted_at_power_limit": 0.51,
     "peak_mem_mb": 1457,
     "sampler": "kv_cache"
    },
    "budget": {
     "acceptance": "C",
-    "p_accept": 0.407,
+    "p_accept": 0.429,
     "B95_geometric": 6,
     "batch_check": {
      "1": {
-      "empirical": 0.407,
-      "geometric": 0.407,
+      "empirical": 0.429,
+      "geometric": 0.429,
       "windows": 1000
      },
      "2": {
-      "empirical": 0.646,
-      "geometric": 0.648,
+      "empirical": 0.67,
+      "geometric": 0.674,
       "windows": 500
      },
      "4": {
-      "empirical": 0.888,
-      "geometric": 0.876,
+      "empirical": 0.9,
+      "geometric": 0.894,
       "windows": 250
      },
      "6": {
       "empirical": 0.964,
-      "geometric": 0.957,
+      "geometric": 0.965,
       "windows": 166
      },
      "8": {
       "empirical": 1.0,
-      "geometric": 0.985,
+      "geometric": 0.989,
       "windows": 125
      }
     },
-    "draws_until_accept_mean": 2.44,
-    "geometric_mean": 2.46,
+    "draws_until_accept_mean": 2.32,
+    "geometric_mean": 2.33,
     "draws_until_accept_p95": 6
    }
   },
@@ -7258,15 +7281,15 @@
    "rules_rev": {
     "L12_opening": {
      "applicable_before": 999,
-     "pass_before": 23.5,
+     "pass_before": 45.4,
      "applicable_after": 999,
-     "pass_after": 81.6
+     "pass_after": 87.5
     },
     "L12_own_window": {
      "applicable_before": 999,
-     "pass_before": 13.7,
+     "pass_before": 34.6,
      "applicable_after": 999,
-     "pass_after": 48.3
+     "pass_after": 63.9
     },
     "L3_egress": {
      "applicable_before": 1000,
@@ -7293,66 +7316,67 @@
      "pass_after": 49.1
     }
    },
-   "accept_C_primary": 18.7,
-   "accept_C_area84": 15.1,
-   "accept_C_novel": 9.3,
-   "accept_C_before_correction": 6.9,
+   "accept_C_primary": 19.5,
+   "accept_C_area84": 15.5,
+   "accept_C_novel": 9.8,
+   "accept_C_before_correction": 9.5,
    "accept_C_geo_links": {
-    "before": 3.3,
-    "after": 17.7
+    "before": 3.8,
+    "after": 18.4
    },
-   "accept_C_geo_after": 17.7,
+   "accept_C_geo_after": 18.4,
    "links_not_geometric_pct": 56.9,
    "targeted_actions": {
-    "balcony_door_ok": 98,
-    "egress_door_ok": 1300,
-    "window_ok": 1314,
-    "window_failed": 235,
+    "egress_door_ok": 1292,
+    "balcony_door_ok": 53,
+    "window_ok": 896,
+    "window_failed": 151,
     "entrance_ok": 21,
     "egress_door_failed": 10
    },
-   "plans_edited_by_targeted_correction": 86.4,
+   "plans_edited_by_targeted_correction": 77.1,
    "cost": {
+    "source": "saved file (GPU possibly shared)",
     "gen_seconds_per_1000": 2070,
     "acceptance": "C",
-    "seconds_per_accepted": 11.1,
-    "energy_Wh_per_accepted_at_power_limit": 0.77,
+    "seconds_per_accepted": 10.6,
+    "energy_Wh_per_accepted_at_power_limit": 0.74,
     "peak_mem_mb": 1457,
     "sampler": "kv_cache"
    },
    "budget": {
     "acceptance": "C",
-    "p_accept": 0.187,
-    "B95_geometric": 15,
+    "p_accept": 0.195,
+    "B95_geometric": 14,
     "batch_check": {
      "1": {
-      "empirical": 0.187,
-      "geometric": 0.187,
+      "empirical": 0.195,
+      "geometric": 0.195,
       "windows": 1000
      },
      "2": {
-      "empirical": 0.334,
-      "geometric": 0.339,
+      "empirical": 0.342,
+      "geometric": 0.352,
       "windows": 500
      },
      "4": {
-      "empirical": 0.568,
-      "geometric": 0.563,
+      "empirical": 0.564,
+      "geometric": 0.58,
       "windows": 250
      },
      "8": {
       "empirical": 0.8,
-      "geometric": 0.809,
+      "geometric": 0.824,
       "windows": 125
      },
-     "15": {
-      "empirical": 0.924,
-      "geometric": 0.955,
-      "windows": 66
+     "14": {
+      "empirical": 0.972,
+      "geometric": 0.952,
+      "windows": 71
      }
     },
-    "draws_until_accept_mean": 5.32,
-    "geometric_mean": 5.35,
+    "draws_until_accept_mean": 5.1,
+    "geometric_mean": 5.13,
     "draws_until_accept_p95": 15
    }
   },
@@ -7563,15 +7587,15 @@
    "rules_rev": {
     "L12_opening": {
      "applicable_before": 1000,
-     "pass_before": 12.5,
+     "pass_before": 34.3,
      "applicable_after": 1000,
-     "pass_after": 74.6
+     "pass_after": 81.5
     },
     "L12_own_window": {
      "applicable_before": 1000,
-     "pass_before": 5.5,
+     "pass_before": 23.6,
      "applicable_after": 1000,
-     "pass_after": 43.7
+     "pass_after": 56.6
     },
     "L3_egress": {
      "applicable_before": 1000,
@@ -7598,67 +7622,68 @@
      "pass_after": 49.0
     }
    },
-   "accept_C_primary": 5.9,
-   "accept_C_area84": 4.0,
-   "accept_C_novel": 4.0,
-   "accept_C_before_correction": 1.4,
+   "accept_C_primary": 6.7,
+   "accept_C_area84": 4.3,
+   "accept_C_novel": 4.7,
+   "accept_C_before_correction": 2.6,
    "accept_C_geo_links": {
-    "before": 0.4,
-    "after": 5.5
+    "before": 0.5,
+    "after": 6.5
    },
-   "accept_C_geo_after": 5.5,
+   "accept_C_geo_after": 6.5,
    "links_not_geometric_pct": 60.1,
    "targeted_actions": {
-    "window_failed": 331,
-    "window_ok": 1723,
-    "egress_door_ok": 1391,
+    "window_failed": 236,
+    "window_ok": 1170,
+    "egress_door_ok": 1426,
     "egress_door_failed": 10,
-    "balcony_door_ok": 121,
+    "balcony_door_ok": 56,
     "entrance_ok": 15
    },
-   "plans_edited_by_targeted_correction": 93.9,
+   "plans_edited_by_targeted_correction": 86.1,
    "cost": {
+    "source": "saved file (GPU possibly shared)",
     "gen_seconds_per_1000": 1987,
     "acceptance": "C",
-    "seconds_per_accepted": 33.7,
-    "energy_Wh_per_accepted_at_power_limit": 2.34,
+    "seconds_per_accepted": 29.7,
+    "energy_Wh_per_accepted_at_power_limit": 2.06,
     "peak_mem_mb": 1457,
     "sampler": "kv_cache"
    },
    "budget": {
     "acceptance": "C",
-    "p_accept": 0.059,
-    "B95_geometric": 50,
+    "p_accept": 0.067,
+    "B95_geometric": 44,
     "batch_check": {
      "1": {
-      "empirical": 0.059,
-      "geometric": 0.059,
+      "empirical": 0.067,
+      "geometric": 0.067,
       "windows": 1000
      },
      "2": {
-      "empirical": 0.114,
-      "geometric": 0.115,
+      "empirical": 0.13,
+      "geometric": 0.13,
       "windows": 500
      },
      "4": {
-      "empirical": 0.22,
-      "geometric": 0.216,
+      "empirical": 0.252,
+      "geometric": 0.242,
       "windows": 250
      },
      "8": {
-      "empirical": 0.376,
-      "geometric": 0.385,
+      "empirical": 0.44,
+      "geometric": 0.426,
       "windows": 125
      },
-     "50": {
-      "empirical": 0.9,
-      "geometric": 0.952,
-      "windows": 20
+     "44": {
+      "empirical": 0.909,
+      "geometric": 0.953,
+      "windows": 22
      }
     },
-    "draws_until_accept_mean": 16.88,
-    "geometric_mean": 16.95,
-    "draws_until_accept_p95": 44
+    "draws_until_accept_mean": 14.87,
+    "geometric_mean": 14.93,
+    "draws_until_accept_p95": 41
    }
   },
   "korplan_ar_k_grp_s46_long_ep300": {
@@ -7867,15 +7892,15 @@
    "rules_rev": {
     "L12_opening": {
      "applicable_before": 999,
-     "pass_before": 42.0,
+     "pass_before": 62.2,
      "applicable_after": 999,
-     "pass_after": 88.4
+     "pass_after": 92.4
     },
     "L12_own_window": {
      "applicable_before": 999,
-     "pass_before": 18.6,
+     "pass_before": 48.5,
      "applicable_after": 999,
-     "pass_after": 41.7
+     "pass_after": 69.5
     },
     "L3_egress": {
      "applicable_before": 999,
@@ -7902,67 +7927,68 @@
      "pass_after": 44.6
     }
    },
-   "accept_C_primary": 43.4,
-   "accept_C_area84": 31.3,
-   "accept_C_novel": 9.0,
-   "accept_C_before_correction": 23.5,
+   "accept_C_primary": 45.0,
+   "accept_C_area84": 32.3,
+   "accept_C_novel": 10.2,
+   "accept_C_before_correction": 29.1,
    "accept_C_geo_links": {
-    "before": 14.5,
-    "after": 41.7
+    "before": 15.7,
+    "after": 43.7
    },
-   "accept_C_geo_after": 41.7,
+   "accept_C_geo_after": 43.7,
    "links_not_geometric_pct": 39.9,
    "targeted_actions": {
-    "balcony_door_ok": 90,
-    "window_ok": 991,
-    "egress_door_ok": 616,
+    "balcony_door_ok": 26,
+    "window_failed": 102,
+    "egress_door_ok": 636,
+    "window_ok": 688,
     "egress_door_failed": 8,
-    "window_failed": 153,
     "entrance_ok": 6
    },
-   "plans_edited_by_targeted_correction": 66.5,
+   "plans_edited_by_targeted_correction": 55.4,
    "cost": {
+    "source": "saved file (GPU possibly shared)",
     "gen_seconds_per_1000": 979,
     "acceptance": "C",
-    "seconds_per_accepted": 2.3,
-    "energy_Wh_per_accepted_at_power_limit": 0.16,
+    "seconds_per_accepted": 2.2,
+    "energy_Wh_per_accepted_at_power_limit": 0.15,
     "peak_mem_mb": 1457,
     "sampler": "kv_cache"
    },
    "budget": {
     "acceptance": "C",
-    "p_accept": 0.434,
+    "p_accept": 0.45,
     "B95_geometric": 6,
     "batch_check": {
      "1": {
-      "empirical": 0.434,
-      "geometric": 0.434,
+      "empirical": 0.45,
+      "geometric": 0.45,
       "windows": 1000
      },
      "2": {
-      "empirical": 0.674,
-      "geometric": 0.68,
+      "empirical": 0.702,
+      "geometric": 0.698,
       "windows": 500
      },
      "4": {
-      "empirical": 0.912,
-      "geometric": 0.897,
+      "empirical": 0.94,
+      "geometric": 0.908,
       "windows": 250
      },
      "6": {
-      "empirical": 0.982,
-      "geometric": 0.967,
+      "empirical": 0.988,
+      "geometric": 0.972,
       "windows": 166
      },
      "8": {
       "empirical": 1.0,
-      "geometric": 0.989,
+      "geometric": 0.992,
       "windows": 125
      }
     },
-    "draws_until_accept_mean": 2.3,
-    "geometric_mean": 2.3,
-    "draws_until_accept_p95": 6
+    "draws_until_accept_mean": 2.22,
+    "geometric_mean": 2.22,
+    "draws_until_accept_p95": 5
    }
   },
   "korplan_ar_k_grp_small10m_s42_ep100": {
@@ -8139,15 +8165,15 @@
    "rules_rev": {
     "L12_opening": {
      "applicable_before": 999,
-     "pass_before": 0.9,
+     "pass_before": 3.4,
      "applicable_after": 999,
-     "pass_after": 70.8
+     "pass_after": 61.0
     },
     "L12_own_window": {
      "applicable_before": 999,
-     "pass_before": 0.6,
+     "pass_before": 2.0,
      "applicable_after": 999,
-     "pass_after": 59.5
+     "pass_after": 44.7
     },
     "L3_egress": {
      "applicable_before": 999,
@@ -8185,14 +8211,14 @@
    "accept_C_geo_after": 0.0,
    "links_not_geometric_pct": 57.1,
    "targeted_actions": {
-    "window_ok": 2570,
-    "egress_door_ok": 2427,
-    "window_failed": 364,
+    "window_ok": 2066,
+    "egress_door_ok": 2415,
+    "window_failed": 519,
+    "balcony_door_ok": 61,
     "entrance_ok": 70,
-    "balcony_door_ok": 24,
     "egress_door_failed": 27
    },
-   "plans_edited_by_targeted_correction": 99.8
+   "plans_edited_by_targeted_correction": 99.7
   },
   "korplan_ar_k_grp_small10m_s42_ep80": {
    "name": "korplan_ar_k_grp_small10m_s42_ep80",
@@ -8368,15 +8394,15 @@
    "rules_rev": {
     "L12_opening": {
      "applicable_before": 997,
-     "pass_before": 0.7,
+     "pass_before": 1.6,
      "applicable_after": 997,
-     "pass_after": 67.8
+     "pass_after": 56.5
     },
     "L12_own_window": {
      "applicable_before": 997,
-     "pass_before": 0.3,
+     "pass_before": 0.6,
      "applicable_after": 997,
-     "pass_after": 55.4
+     "pass_after": 38.6
     },
     "L3_egress": {
      "applicable_before": 1000,
@@ -8415,14 +8441,14 @@
    "links_not_geometric_pct": 55.6,
    "targeted_actions": {
     "entrance_ok": 94,
-    "window_failed": 402,
-    "window_ok": 2738,
-    "egress_door_ok": 3098,
-    "balcony_door_ok": 50,
+    "window_ok": 2247,
+    "egress_door_ok": 3073,
+    "window_failed": 576,
     "egress_door_failed": 31,
+    "balcony_door_ok": 113,
     "entrance_failed": 1
    },
-   "plans_edited_by_targeted_correction": 99.7
+   "plans_edited_by_targeted_correction": 99.6
   },
   "korplan_ar_k_grp_small21m_s42_ep100": {
    "name": "korplan_ar_k_grp_small21m_s42_ep100",
@@ -8631,15 +8657,15 @@
    "rules_rev": {
     "L12_opening": {
      "applicable_before": 999,
-     "pass_before": 3.5,
+     "pass_before": 14.2,
      "applicable_after": 999,
-     "pass_after": 65.6
+     "pass_after": 72.6
     },
     "L12_own_window": {
      "applicable_before": 999,
-     "pass_before": 1.2,
+     "pass_before": 9.1,
      "applicable_after": 999,
-     "pass_after": 43.6
+     "pass_after": 48.5
     },
     "L3_egress": {
      "applicable_before": 999,
@@ -8666,67 +8692,68 @@
      "pass_after": 60.5
     }
    },
-   "accept_C_primary": 0.7,
-   "accept_C_area84": 0.5,
-   "accept_C_novel": 0.5,
-   "accept_C_before_correction": 0.2,
+   "accept_C_primary": 0.9,
+   "accept_C_area84": 0.7,
+   "accept_C_novel": 0.7,
+   "accept_C_before_correction": 0.3,
    "accept_C_geo_links": {
     "before": 0.0,
-    "after": 0.6
+    "after": 0.9
    },
-   "accept_C_geo_after": 0.6,
+   "accept_C_geo_after": 0.9,
    "links_not_geometric_pct": 59.4,
    "targeted_actions": {
-    "window_ok": 2162,
-    "egress_door_ok": 2160,
-    "window_failed": 461,
+    "window_ok": 1684,
+    "egress_door_ok": 2167,
+    "balcony_door_ok": 74,
+    "window_failed": 353,
     "entrance_ok": 37,
-    "balcony_door_ok": 119,
     "egress_door_failed": 46
    },
-   "plans_edited_by_targeted_correction": 98.6,
+   "plans_edited_by_targeted_correction": 95.5,
    "cost": {
+    "source": "saved file (GPU possibly shared)",
     "gen_seconds_per_1000": 1536,
     "acceptance": "C",
-    "seconds_per_accepted": 219.5,
-    "energy_Wh_per_accepted_at_power_limit": 15.24,
+    "seconds_per_accepted": 170.7,
+    "energy_Wh_per_accepted_at_power_limit": 11.85,
     "peak_mem_mb": 445,
     "sampler": "kv_cache"
    },
    "budget": {
     "acceptance": "C",
-    "p_accept": 0.007,
-    "B95_geometric": 427,
+    "p_accept": 0.009,
+    "B95_geometric": 332,
     "batch_check": {
      "1": {
-      "empirical": 0.007,
-      "geometric": 0.007,
+      "empirical": 0.009,
+      "geometric": 0.009,
       "windows": 1000
      },
      "2": {
-      "empirical": 0.014,
-      "geometric": 0.014,
+      "empirical": 0.018,
+      "geometric": 0.018,
       "windows": 500
      },
      "4": {
-      "empirical": 0.028,
-      "geometric": 0.028,
+      "empirical": 0.036,
+      "geometric": 0.036,
       "windows": 250
      },
      "8": {
-      "empirical": 0.056,
-      "geometric": 0.055,
+      "empirical": 0.072,
+      "geometric": 0.07,
       "windows": 125
      },
-     "427": {
-      "empirical": 1.0,
+     "332": {
+      "empirical": 0.667,
       "geometric": 0.95,
-      "windows": 2
+      "windows": 3
      }
     },
-    "draws_until_accept_mean": 142.86,
-    "geometric_mean": 142.86,
-    "draws_until_accept_p95": 450
+    "draws_until_accept_mean": 111.11,
+    "geometric_mean": 111.11,
+    "draws_until_accept_p95": 399
    }
   },
   "korplan_ar_k_grp_small21m_s42_ep80": {
@@ -8902,15 +8929,15 @@
    "rules_rev": {
     "L12_opening": {
      "applicable_before": 999,
-     "pass_before": 1.7,
+     "pass_before": 7.8,
      "applicable_after": 999,
-     "pass_after": 69.9
+     "pass_after": 69.2
     },
     "L12_own_window": {
      "applicable_before": 999,
-     "pass_before": 0.8,
+     "pass_before": 4.0,
      "applicable_after": 999,
-     "pass_after": 51.6
+     "pass_after": 44.3
     },
     "L3_egress": {
      "applicable_before": 999,
@@ -8949,14 +8976,14 @@
    "links_not_geometric_pct": 57.5,
    "targeted_actions": {
     "window_failed": 391,
-    "window_ok": 2254,
-    "egress_door_ok": 1970,
-    "balcony_door_ok": 60,
+    "window_ok": 1734,
+    "egress_door_ok": 1954,
+    "balcony_door_ok": 77,
     "entrance_ok": 50,
     "egress_door_failed": 25,
     "entrance_failed": 1
    },
-   "plans_edited_by_targeted_correction": 99.7
+   "plans_edited_by_targeted_correction": 97.0
   },
   "korplan_ar_rk_gated_seed42_roomperm_ep180": {
    "name": "korplan_ar_rk_gated_seed42_roomperm_ep180",
@@ -9165,15 +9192,15 @@
    "rules_rev": {
     "L12_opening": {
      "applicable_before": 999,
-     "pass_before": 61.5,
+     "pass_before": 69.5,
      "applicable_after": 999,
-     "pass_after": 93.7
+     "pass_after": 95.2
     },
     "L12_own_window": {
      "applicable_before": 999,
-     "pass_before": 25.6,
+     "pass_before": 53.3,
      "applicable_after": 999,
-     "pass_after": 45.7
+     "pass_after": 71.2
     },
     "L3_egress": {
      "applicable_before": 999,
@@ -9200,66 +9227,67 @@
      "pass_after": 84.5
     }
    },
-   "accept_C_primary": 48.7,
-   "accept_C_area84": 28.0,
-   "accept_C_novel": 45.8,
-   "accept_C_before_correction": 35.4,
+   "accept_C_primary": 49.3,
+   "accept_C_area84": 28.1,
+   "accept_C_novel": 46.3,
+   "accept_C_before_correction": 36.6,
    "accept_C_geo_links": {
-    "before": 21.3,
-    "after": 48.5
+    "before": 21.6,
+    "after": 49.2
    },
-   "accept_C_geo_after": 48.5,
+   "accept_C_geo_after": 49.2,
    "links_not_geometric_pct": 20.4,
    "targeted_actions": {
-    "window_ok": 741,
-    "egress_door_ok": 602,
-    "balcony_door_ok": 23,
-    "window_failed": 71,
+    "window_ok": 585,
+    "egress_door_ok": 609,
+    "balcony_door_ok": 25,
+    "window_failed": 54,
     "egress_door_failed": 27,
     "entrance_ok": 9
    },
-   "plans_edited_by_targeted_correction": 49.0,
+   "plans_edited_by_targeted_correction": 44.7,
    "cost": {
+    "source": "saved file (GPU possibly shared)",
     "gen_seconds_per_1000": 1886,
     "acceptance": "C",
-    "seconds_per_accepted": 3.9,
+    "seconds_per_accepted": 3.8,
     "energy_Wh_per_accepted_at_power_limit": 0.27,
     "peak_mem_mb": 1457,
     "sampler": "kv_cache"
    },
    "budget": {
     "acceptance": "C",
-    "p_accept": 0.487,
+    "p_accept": 0.493,
     "B95_geometric": 5,
     "batch_check": {
      "1": {
-      "empirical": 0.487,
-      "geometric": 0.487,
+      "empirical": 0.493,
+      "geometric": 0.493,
       "windows": 1000
      },
      "2": {
-      "empirical": 0.75,
-      "geometric": 0.737,
+      "empirical": 0.756,
+      "geometric": 0.743,
       "windows": 500
      },
      "4": {
       "empirical": 0.956,
-      "geometric": 0.931,
+      "geometric": 0.934,
       "windows": 250
      },
      "5": {
       "empirical": 0.98,
-      "geometric": 0.964,
+      "geometric": 0.967,
       "windows": 200
      },
      "8": {
       "empirical": 1.0,
-      "geometric": 0.995,
+      "geometric": 0.996,
       "windows": 125
      }
     },
-    "draws_until_accept_mean": 2.05,
-    "geometric_mean": 2.05,
+    "draws_until_accept_mean": 2.03,
+    "geometric_mean": 2.03,
     "draws_until_accept_p95": 5
    }
   },
@@ -9470,15 +9498,15 @@
    "rules_rev": {
     "L12_opening": {
      "applicable_before": 999,
-     "pass_before": 51.1,
+     "pass_before": 64.9,
      "applicable_after": 999,
-     "pass_after": 89.9
+     "pass_after": 93.2
     },
     "L12_own_window": {
      "applicable_before": 999,
-     "pass_before": 22.3,
+     "pass_before": 51.9,
      "applicable_after": 999,
-     "pass_after": 41.6
+     "pass_after": 69.5
     },
     "L3_egress": {
      "applicable_before": 999,
@@ -9505,66 +9533,67 @@
      "pass_after": 44.8
     }
    },
-   "accept_C_primary": 42.0,
-   "accept_C_area84": 33.5,
-   "accept_C_novel": 16.0,
-   "accept_C_before_correction": 22.8,
+   "accept_C_primary": 43.2,
+   "accept_C_area84": 34.0,
+   "accept_C_novel": 16.9,
+   "accept_C_before_correction": 25.5,
    "accept_C_geo_links": {
-    "before": 16.8,
-    "after": 41.4
+    "before": 18.5,
+    "after": 42.6
    },
-   "accept_C_geo_after": 41.4,
+   "accept_C_geo_after": 42.6,
    "links_not_geometric_pct": 25.0,
    "targeted_actions": {
-    "balcony_door_ok": 38,
-    "window_ok": 851,
-    "egress_door_ok": 1003,
-    "window_failed": 133,
+    "egress_door_ok": 1007,
+    "window_ok": 634,
     "egress_door_failed": 21,
+    "balcony_door_ok": 23,
+    "window_failed": 88,
     "entrance_ok": 22
    },
-   "plans_edited_by_targeted_correction": 67.0,
+   "plans_edited_by_targeted_correction": 61.4,
    "cost": {
+    "source": "saved file (GPU possibly shared)",
     "gen_seconds_per_1000": 1798,
     "acceptance": "C",
-    "seconds_per_accepted": 4.3,
-    "energy_Wh_per_accepted_at_power_limit": 0.3,
+    "seconds_per_accepted": 4.2,
+    "energy_Wh_per_accepted_at_power_limit": 0.29,
     "peak_mem_mb": 1457,
     "sampler": "kv_cache"
    },
    "budget": {
     "acceptance": "C",
-    "p_accept": 0.42,
+    "p_accept": 0.432,
     "B95_geometric": 6,
     "batch_check": {
      "1": {
-      "empirical": 0.42,
-      "geometric": 0.42,
+      "empirical": 0.432,
+      "geometric": 0.432,
       "windows": 1000
      },
      "2": {
-      "empirical": 0.654,
-      "geometric": 0.664,
+      "empirical": 0.676,
+      "geometric": 0.677,
       "windows": 500
      },
      "4": {
-      "empirical": 0.92,
-      "geometric": 0.887,
+      "empirical": 0.928,
+      "geometric": 0.896,
       "windows": 250
      },
      "6": {
-      "empirical": 0.976,
-      "geometric": 0.962,
+      "empirical": 0.982,
+      "geometric": 0.966,
       "windows": 166
      },
      "8": {
       "empirical": 1.0,
-      "geometric": 0.987,
+      "geometric": 0.989,
       "windows": 125
      }
     },
-    "draws_until_accept_mean": 2.38,
-    "geometric_mean": 2.38,
+    "draws_until_accept_mean": 2.31,
+    "geometric_mean": 2.31,
     "draws_until_accept_p95": 6
    }
   },
@@ -9775,15 +9804,15 @@
    "rules_rev": {
     "L12_opening": {
      "applicable_before": 1000,
-     "pass_before": 37.3,
+     "pass_before": 58.9,
      "applicable_after": 1000,
-     "pass_after": 85.6
+     "pass_after": 91.0
     },
     "L12_own_window": {
      "applicable_before": 1000,
-     "pass_before": 19.4,
+     "pass_before": 46.4,
      "applicable_after": 1000,
-     "pass_after": 47.4
+     "pass_after": 68.2
     },
     "L3_egress": {
      "applicable_before": 1000,
@@ -9810,67 +9839,68 @@
      "pass_after": 40.7
     }
    },
-   "accept_C_primary": 37.2,
-   "accept_C_area84": 28.2,
-   "accept_C_novel": 13.4,
-   "accept_C_before_correction": 16.7,
+   "accept_C_primary": 38.6,
+   "accept_C_area84": 29.5,
+   "accept_C_novel": 14.6,
+   "accept_C_before_correction": 20.5,
    "accept_C_geo_links": {
-    "before": 9.4,
-    "after": 35.6
+    "before": 10.2,
+    "after": 37.2
    },
-   "accept_C_geo_after": 35.6,
+   "accept_C_geo_after": 37.2,
    "links_not_geometric_pct": 50.7,
    "targeted_actions": {
-    "window_ok": 1089,
-    "egress_door_ok": 1027,
-    "balcony_door_ok": 114,
+    "egress_door_ok": 1056,
+    "window_ok": 719,
     "entrance_ok": 23,
-    "window_failed": 176,
+    "window_failed": 109,
+    "balcony_door_ok": 34,
     "egress_door_failed": 24,
     "entrance_failed": 1
    },
-   "plans_edited_by_targeted_correction": 76.1,
+   "plans_edited_by_targeted_correction": 66.5,
    "cost": {
+    "source": "saved file (GPU possibly shared)",
     "gen_seconds_per_1000": 1746,
     "acceptance": "C",
-    "seconds_per_accepted": 4.7,
-    "energy_Wh_per_accepted_at_power_limit": 0.33,
+    "seconds_per_accepted": 4.5,
+    "energy_Wh_per_accepted_at_power_limit": 0.31,
     "peak_mem_mb": 1457,
     "sampler": "kv_cache"
    },
    "budget": {
     "acceptance": "C",
-    "p_accept": 0.372,
+    "p_accept": 0.386,
     "B95_geometric": 7,
     "batch_check": {
      "1": {
-      "empirical": 0.372,
-      "geometric": 0.372,
+      "empirical": 0.386,
+      "geometric": 0.386,
       "windows": 1000
      },
      "2": {
-      "empirical": 0.588,
-      "geometric": 0.606,
+      "empirical": 0.606,
+      "geometric": 0.623,
       "windows": 500
      },
      "4": {
-      "empirical": 0.812,
-      "geometric": 0.844,
+      "empirical": 0.828,
+      "geometric": 0.858,
       "windows": 250
      },
      "7": {
       "empirical": 0.923,
-      "geometric": 0.961,
+      "geometric": 0.967,
       "windows": 142
      },
      "8": {
       "empirical": 0.936,
-      "geometric": 0.976,
+      "geometric": 0.98,
       "windows": 125
      }
     },
-    "draws_until_accept_mean": 2.69,
-    "geometric_mean": 2.69,
+    "draws_until_accept_mean": 2.59,
+    "geometric_mean": 2.59,
     "draws_until_accept_p95": 7
    }
   },
@@ -10081,15 +10111,15 @@
    "rules_rev": {
     "L12_opening": {
      "applicable_before": 999,
-     "pass_before": 46.0,
+     "pass_before": 59.2,
      "applicable_after": 999,
-     "pass_after": 89.3
+     "pass_after": 91.3
     },
     "L12_own_window": {
      "applicable_before": 999,
-     "pass_before": 15.5,
+     "pass_before": 46.1,
      "applicable_after": 999,
-     "pass_after": 39.8
+     "pass_after": 67.7
     },
     "L3_egress": {
      "applicable_before": 999,
@@ -10116,66 +10146,67 @@
      "pass_after": 52.6
     }
    },
-   "accept_C_primary": 41.6,
-   "accept_C_area84": 33.0,
-   "accept_C_novel": 13.8,
-   "accept_C_before_correction": 22.6,
+   "accept_C_primary": 42.9,
+   "accept_C_area84": 33.5,
+   "accept_C_novel": 14.7,
+   "accept_C_before_correction": 24.6,
    "accept_C_geo_links": {
-    "before": 17.0,
-    "after": 41.1
+    "before": 18.3,
+    "after": 42.4
    },
-   "accept_C_geo_after": 41.1,
+   "accept_C_geo_after": 42.4,
    "links_not_geometric_pct": 24.4,
    "targeted_actions": {
-    "window_failed": 127,
-    "egress_door_ok": 1069,
-    "window_ok": 928,
-    "balcony_door_ok": 47,
+    "egress_door_ok": 1075,
+    "window_failed": 111,
+    "balcony_door_ok": 32,
+    "window_ok": 675,
     "entrance_ok": 26,
     "egress_door_failed": 29
    },
-   "plans_edited_by_targeted_correction": 70.4,
+   "plans_edited_by_targeted_correction": 64.1,
    "cost": {
+    "source": "saved file (GPU possibly shared)",
     "gen_seconds_per_1000": 1689,
     "acceptance": "C",
-    "seconds_per_accepted": 4.1,
-    "energy_Wh_per_accepted_at_power_limit": 0.28,
+    "seconds_per_accepted": 3.9,
+    "energy_Wh_per_accepted_at_power_limit": 0.27,
     "peak_mem_mb": 1457,
     "sampler": "kv_cache"
    },
    "budget": {
     "acceptance": "C",
-    "p_accept": 0.416,
+    "p_accept": 0.429,
     "B95_geometric": 6,
     "batch_check": {
      "1": {
-      "empirical": 0.416,
-      "geometric": 0.416,
+      "empirical": 0.429,
+      "geometric": 0.429,
       "windows": 1000
      },
      "2": {
-      "empirical": 0.676,
-      "geometric": 0.659,
+      "empirical": 0.69,
+      "geometric": 0.674,
       "windows": 500
      },
      "4": {
-      "empirical": 0.908,
-      "geometric": 0.884,
+      "empirical": 0.92,
+      "geometric": 0.894,
       "windows": 250
      },
      "6": {
-      "empirical": 0.976,
-      "geometric": 0.96,
+      "empirical": 0.982,
+      "geometric": 0.965,
       "windows": 166
      },
      "8": {
       "empirical": 0.992,
-      "geometric": 0.986,
+      "geometric": 0.989,
       "windows": 125
      }
     },
-    "draws_until_accept_mean": 2.4,
-    "geometric_mean": 2.4,
+    "draws_until_accept_mean": 2.33,
+    "geometric_mean": 2.33,
     "draws_until_accept_p95": 6
    }
   },
@@ -10386,15 +10417,15 @@
    "rules_rev": {
     "L12_opening": {
      "applicable_before": 1000,
-     "pass_before": 38.2,
+     "pass_before": 56.3,
      "applicable_after": 1000,
-     "pass_after": 85.6
+     "pass_after": 91.2
     },
     "L12_own_window": {
      "applicable_before": 1000,
-     "pass_before": 17.6,
+     "pass_before": 44.9,
      "applicable_after": 1000,
-     "pass_after": 43.8
+     "pass_after": 68.1
     },
     "L3_egress": {
      "applicable_before": 1000,
@@ -10421,66 +10452,67 @@
      "pass_after": 56.5
     }
    },
-   "accept_C_primary": 29.8,
-   "accept_C_area84": 23.0,
-   "accept_C_novel": 10.5,
-   "accept_C_before_correction": 14.6,
+   "accept_C_primary": 31.2,
+   "accept_C_area84": 24.2,
+   "accept_C_novel": 11.6,
+   "accept_C_before_correction": 16.5,
    "accept_C_geo_links": {
-    "before": 10.3,
-    "after": 29.0
+    "before": 11.4,
+    "after": 30.5
    },
-   "accept_C_geo_after": 29.0,
+   "accept_C_geo_after": 30.5,
    "links_not_geometric_pct": 33.4,
    "targeted_actions": {
-    "window_ok": 1048,
-    "egress_door_ok": 1206,
-    "balcony_door_ok": 75,
+    "window_ok": 775,
+    "egress_door_ok": 1202,
     "entrance_ok": 16,
-    "window_failed": 178,
-    "egress_door_failed": 16
+    "egress_door_failed": 16,
+    "balcony_door_ok": 38,
+    "window_failed": 109
    },
-   "plans_edited_by_targeted_correction": 78.3,
+   "plans_edited_by_targeted_correction": 72.1,
    "cost": {
+    "source": "saved file (GPU possibly shared)",
     "gen_seconds_per_1000": 2623,
     "acceptance": "C",
-    "seconds_per_accepted": 8.8,
-    "energy_Wh_per_accepted_at_power_limit": 0.61,
+    "seconds_per_accepted": 8.4,
+    "energy_Wh_per_accepted_at_power_limit": 0.58,
     "peak_mem_mb": 1457,
     "sampler": "kv_cache"
    },
    "budget": {
     "acceptance": "C",
-    "p_accept": 0.298,
+    "p_accept": 0.312,
     "B95_geometric": 9,
     "batch_check": {
      "1": {
-      "empirical": 0.298,
-      "geometric": 0.298,
+      "empirical": 0.312,
+      "geometric": 0.312,
       "windows": 1000
      },
      "2": {
-      "empirical": 0.52,
-      "geometric": 0.507,
+      "empirical": 0.546,
+      "geometric": 0.527,
       "windows": 500
      },
      "4": {
-      "empirical": 0.752,
-      "geometric": 0.757,
+      "empirical": 0.764,
+      "geometric": 0.776,
       "windows": 250
      },
      "8": {
-      "empirical": 0.928,
-      "geometric": 0.941,
+      "empirical": 0.936,
+      "geometric": 0.95,
       "windows": 125
      },
      "9": {
-      "empirical": 0.973,
-      "geometric": 0.959,
+      "empirical": 0.982,
+      "geometric": 0.965,
       "windows": 111
      }
     },
-    "draws_until_accept_mean": 3.35,
-    "geometric_mean": 3.36,
+    "draws_until_accept_mean": 3.2,
+    "geometric_mean": 3.21,
     "draws_until_accept_p95": 8
    }
   },
@@ -10691,15 +10723,15 @@
    "rules_rev": {
     "L12_opening": {
      "applicable_before": 998,
-     "pass_before": 47.6,
+     "pass_before": 63.0,
      "applicable_after": 998,
-     "pass_after": 91.0
+     "pass_after": 93.0
     },
     "L12_own_window": {
      "applicable_before": 998,
-     "pass_before": 21.8,
+     "pass_before": 50.3,
      "applicable_after": 998,
-     "pass_after": 44.8
+     "pass_after": 70.0
     },
     "L3_egress": {
      "applicable_before": 998,
@@ -10726,66 +10758,67 @@
      "pass_after": 53.4
     }
    },
-   "accept_C_primary": 37.1,
-   "accept_C_area84": 28.4,
-   "accept_C_novel": 13.2,
-   "accept_C_before_correction": 18.7,
+   "accept_C_primary": 38.1,
+   "accept_C_area84": 29.0,
+   "accept_C_novel": 14.0,
+   "accept_C_before_correction": 21.0,
    "accept_C_geo_links": {
-    "before": 13.7,
-    "after": 36.4
+    "before": 15.2,
+    "after": 37.5
    },
-   "accept_C_geo_after": 36.4,
+   "accept_C_geo_after": 37.5,
    "links_not_geometric_pct": 29.6,
    "targeted_actions": {
-    "window_ok": 866,
-    "egress_door_ok": 1113,
-    "balcony_door_ok": 63,
-    "window_failed": 106,
+    "window_ok": 611,
+    "egress_door_ok": 1116,
+    "window_failed": 82,
     "egress_door_failed": 36,
+    "balcony_door_ok": 25,
     "entrance_ok": 28
    },
-   "plans_edited_by_targeted_correction": 71.4,
+   "plans_edited_by_targeted_correction": 65.7,
    "cost": {
+    "source": "saved file (GPU possibly shared)",
     "gen_seconds_per_1000": 1909,
     "acceptance": "C",
-    "seconds_per_accepted": 5.1,
-    "energy_Wh_per_accepted_at_power_limit": 0.36,
+    "seconds_per_accepted": 5.0,
+    "energy_Wh_per_accepted_at_power_limit": 0.35,
     "peak_mem_mb": 1457,
     "sampler": "kv_cache"
    },
    "budget": {
     "acceptance": "C",
-    "p_accept": 0.371,
+    "p_accept": 0.381,
     "B95_geometric": 7,
     "batch_check": {
      "1": {
-      "empirical": 0.371,
-      "geometric": 0.371,
+      "empirical": 0.381,
+      "geometric": 0.381,
       "windows": 1000
      },
      "2": {
-      "empirical": 0.6,
-      "geometric": 0.604,
+      "empirical": 0.616,
+      "geometric": 0.617,
       "windows": 500
      },
      "4": {
-      "empirical": 0.856,
-      "geometric": 0.843,
+      "empirical": 0.868,
+      "geometric": 0.853,
       "windows": 250
      },
      "7": {
       "empirical": 0.972,
-      "geometric": 0.961,
+      "geometric": 0.965,
       "windows": 142
      },
      "8": {
       "empirical": 0.992,
-      "geometric": 0.975,
+      "geometric": 0.978,
       "windows": 125
      }
     },
-    "draws_until_accept_mean": 2.69,
-    "geometric_mean": 2.7,
+    "draws_until_accept_mean": 2.62,
+    "geometric_mean": 2.62,
     "draws_until_accept_p95": 7
    }
   },
@@ -10995,15 +11028,15 @@
    "rules_rev": {
     "L12_opening": {
      "applicable_before": 1000,
-     "pass_before": 50.2,
+     "pass_before": 66.0,
      "applicable_after": 1000,
-     "pass_after": 91.1
+     "pass_after": 93.8
     },
     "L12_own_window": {
      "applicable_before": 1000,
-     "pass_before": 18.7,
+     "pass_before": 51.5,
      "applicable_after": 1000,
-     "pass_after": 39.3
+     "pass_after": 70.1
     },
     "L3_egress": {
      "applicable_before": 1000,
@@ -11030,67 +11063,68 @@
      "pass_after": 50.0
     }
    },
-   "accept_C_primary": 37.9,
-   "accept_C_area84": 28.4,
-   "accept_C_novel": 13.7,
-   "accept_C_before_correction": 21.6,
+   "accept_C_primary": 39.0,
+   "accept_C_area84": 29.0,
+   "accept_C_novel": 14.7,
+   "accept_C_before_correction": 23.5,
    "accept_C_geo_links": {
-    "before": 16.1,
-    "after": 37.0
+    "before": 17.5,
+    "after": 38.4
    },
-   "accept_C_geo_after": 37.0,
+   "accept_C_geo_after": 38.4,
    "links_not_geometric_pct": 24.6,
    "targeted_actions": {
-    "window_ok": 837,
-    "egress_door_ok": 1070,
-    "balcony_door_ok": 61,
-    "window_failed": 116,
+    "window_ok": 596,
+    "egress_door_ok": 1095,
+    "window_failed": 78,
     "entrance_ok": 15,
+    "balcony_door_ok": 28,
     "egress_door_failed": 32,
     "entrance_failed": 1
    },
-   "plans_edited_by_targeted_correction": 69.2,
+   "plans_edited_by_targeted_correction": 63.7,
    "cost": {
+    "source": "saved file (GPU possibly shared)",
     "gen_seconds_per_1000": 1836,
     "acceptance": "C",
-    "seconds_per_accepted": 4.8,
-    "energy_Wh_per_accepted_at_power_limit": 0.34,
+    "seconds_per_accepted": 4.7,
+    "energy_Wh_per_accepted_at_power_limit": 0.33,
     "peak_mem_mb": 1457,
     "sampler": "kv_cache"
    },
    "budget": {
     "acceptance": "C",
-    "p_accept": 0.379,
+    "p_accept": 0.39,
     "B95_geometric": 7,
     "batch_check": {
      "1": {
-      "empirical": 0.379,
-      "geometric": 0.379,
+      "empirical": 0.39,
+      "geometric": 0.39,
       "windows": 1000
      },
      "2": {
-      "empirical": 0.61,
-      "geometric": 0.614,
+      "empirical": 0.624,
+      "geometric": 0.628,
       "windows": 500
      },
      "4": {
-      "empirical": 0.836,
-      "geometric": 0.851,
+      "empirical": 0.852,
+      "geometric": 0.862,
       "windows": 250
      },
      "7": {
       "empirical": 0.944,
-      "geometric": 0.964,
+      "geometric": 0.969,
       "windows": 142
      },
      "8": {
       "empirical": 0.976,
-      "geometric": 0.978,
+      "geometric": 0.981,
       "windows": 125
      }
     },
-    "draws_until_accept_mean": 2.64,
-    "geometric_mean": 2.64,
+    "draws_until_accept_mean": 2.56,
+    "geometric_mean": 2.56,
     "draws_until_accept_p95": 6
    }
   },
@@ -11300,15 +11334,15 @@
    "rules_rev": {
     "L12_opening": {
      "applicable_before": 998,
-     "pass_before": 23.3,
+     "pass_before": 38.4,
      "applicable_after": 998,
-     "pass_after": 85.2
+     "pass_after": 87.9
     },
     "L12_own_window": {
      "applicable_before": 998,
-     "pass_before": 11.4,
+     "pass_before": 29.2,
      "applicable_after": 998,
-     "pass_after": 48.0
+     "pass_after": 60.9
     },
     "L3_egress": {
      "applicable_before": 998,
@@ -11335,67 +11369,68 @@
      "pass_after": 58.9
     }
    },
-   "accept_C_primary": 18.6,
-   "accept_C_area84": 14.5,
-   "accept_C_novel": 7.0,
-   "accept_C_before_correction": 8.9,
+   "accept_C_primary": 19.1,
+   "accept_C_area84": 14.6,
+   "accept_C_novel": 7.4,
+   "accept_C_before_correction": 10.4,
    "accept_C_geo_links": {
-    "before": 5.5,
-    "after": 18.0
+    "before": 6.3,
+    "after": 18.5
    },
-   "accept_C_geo_after": 18.0,
+   "accept_C_geo_after": 18.5,
    "links_not_geometric_pct": 44.1,
    "targeted_actions": {
-    "window_ok": 1554,
-    "egress_door_ok": 1231,
-    "balcony_door_ok": 58,
-    "window_failed": 179,
+    "window_ok": 1119,
+    "egress_door_ok": 1230,
+    "window_failed": 152,
     "egress_door_failed": 39,
+    "balcony_door_ok": 58,
     "entrance_ok": 21,
     "entrance_failed": 1
    },
-   "plans_edited_by_targeted_correction": 85.2,
+   "plans_edited_by_targeted_correction": 79.1,
    "cost": {
+    "source": "saved file (GPU possibly shared)",
     "gen_seconds_per_1000": 2233,
     "acceptance": "C",
-    "seconds_per_accepted": 12.0,
-    "energy_Wh_per_accepted_at_power_limit": 0.83,
+    "seconds_per_accepted": 11.7,
+    "energy_Wh_per_accepted_at_power_limit": 0.81,
     "peak_mem_mb": 1457,
     "sampler": "kv_cache"
    },
    "budget": {
     "acceptance": "C",
-    "p_accept": 0.186,
+    "p_accept": 0.191,
     "B95_geometric": 15,
     "batch_check": {
      "1": {
-      "empirical": 0.186,
-      "geometric": 0.186,
+      "empirical": 0.191,
+      "geometric": 0.191,
       "windows": 1000
      },
      "2": {
-      "empirical": 0.328,
-      "geometric": 0.337,
+      "empirical": 0.338,
+      "geometric": 0.346,
       "windows": 500
      },
      "4": {
-      "empirical": 0.572,
-      "geometric": 0.561,
+      "empirical": 0.584,
+      "geometric": 0.572,
       "windows": 250
      },
      "8": {
       "empirical": 0.816,
-      "geometric": 0.807,
+      "geometric": 0.817,
       "windows": 125
      },
      "15": {
       "empirical": 0.955,
-      "geometric": 0.954,
+      "geometric": 0.958,
       "windows": 66
      }
     },
-    "draws_until_accept_mean": 5.38,
-    "geometric_mean": 5.38,
+    "draws_until_accept_mean": 5.24,
+    "geometric_mean": 5.24,
     "draws_until_accept_p95": 13
    }
   },
@@ -11606,15 +11641,15 @@
    "rules_rev": {
     "L12_opening": {
      "applicable_before": 999,
-     "pass_before": 41.1,
+     "pass_before": 60.3,
      "applicable_after": 999,
-     "pass_after": 88.1
+     "pass_after": 93.2
     },
     "L12_own_window": {
      "applicable_before": 999,
-     "pass_before": 19.5,
+     "pass_before": 49.1,
      "applicable_after": 999,
-     "pass_after": 45.4
+     "pass_after": 72.2
     },
     "L3_egress": {
      "applicable_before": 999,
@@ -11641,67 +11676,68 @@
      "pass_after": 50.0
     }
    },
-   "accept_C_primary": 39.6,
-   "accept_C_area84": 30.3,
-   "accept_C_novel": 13.8,
-   "accept_C_before_correction": 20.7,
+   "accept_C_primary": 40.9,
+   "accept_C_area84": 31.0,
+   "accept_C_novel": 15.0,
+   "accept_C_before_correction": 23.5,
    "accept_C_geo_links": {
-    "before": 13.2,
-    "after": 37.7
+    "before": 13.8,
+    "after": 39.4
    },
-   "accept_C_geo_after": 37.7,
+   "accept_C_geo_after": 39.4,
    "links_not_geometric_pct": 37.1,
    "targeted_actions": {
-    "window_ok": 1022,
-    "egress_door_ok": 1015,
-    "balcony_door_ok": 79,
-    "window_failed": 144,
+    "egress_door_ok": 1006,
+    "window_ok": 727,
+    "balcony_door_ok": 39,
     "entrance_ok": 14,
+    "window_failed": 84,
     "egress_door_failed": 23
    },
-   "plans_edited_by_targeted_correction": 71.2,
+   "plans_edited_by_targeted_correction": 62.9,
    "cost": {
+    "source": "saved file (GPU possibly shared)",
     "gen_seconds_per_1000": 2039,
     "acceptance": "C",
-    "seconds_per_accepted": 5.1,
-    "energy_Wh_per_accepted_at_power_limit": 0.36,
+    "seconds_per_accepted": 5.0,
+    "energy_Wh_per_accepted_at_power_limit": 0.35,
     "peak_mem_mb": 1457,
     "sampler": "kv_cache"
    },
    "budget": {
     "acceptance": "C",
-    "p_accept": 0.396,
+    "p_accept": 0.409,
     "B95_geometric": 6,
     "batch_check": {
      "1": {
-      "empirical": 0.396,
-      "geometric": 0.396,
+      "empirical": 0.409,
+      "geometric": 0.409,
       "windows": 1000
      },
      "2": {
-      "empirical": 0.624,
-      "geometric": 0.635,
+      "empirical": 0.64,
+      "geometric": 0.651,
       "windows": 500
      },
      "4": {
-      "empirical": 0.868,
-      "geometric": 0.867,
+      "empirical": 0.884,
+      "geometric": 0.878,
       "windows": 250
      },
      "6": {
-      "empirical": 0.928,
-      "geometric": 0.951,
+      "empirical": 0.946,
+      "geometric": 0.957,
       "windows": 166
      },
      "8": {
-      "empirical": 0.96,
-      "geometric": 0.982,
+      "empirical": 0.968,
+      "geometric": 0.985,
       "windows": 125
      }
     },
-    "draws_until_accept_mean": 2.52,
-    "geometric_mean": 2.53,
-    "draws_until_accept_p95": 7
+    "draws_until_accept_mean": 2.44,
+    "geometric_mean": 2.44,
+    "draws_until_accept_p95": 6
    }
   },
   "korplan_ar_rk_grp_s42_ep120": {
@@ -11911,15 +11947,15 @@
    "rules_rev": {
     "L12_opening": {
      "applicable_before": 999,
-     "pass_before": 24.5,
+     "pass_before": 46.2,
      "applicable_after": 999,
-     "pass_after": 84.9
+     "pass_after": 90.1
     },
     "L12_own_window": {
      "applicable_before": 999,
-     "pass_before": 10.9,
+     "pass_before": 33.7,
      "applicable_after": 999,
-     "pass_after": 42.6
+     "pass_after": 62.5
     },
     "L3_egress": {
      "applicable_before": 999,
@@ -11946,68 +11982,69 @@
      "pass_after": 54.2
     }
    },
-   "accept_C_primary": 10.9,
-   "accept_C_area84": 8.5,
-   "accept_C_novel": 7.3,
-   "accept_C_before_correction": 3.0,
+   "accept_C_primary": 12.2,
+   "accept_C_area84": 9.3,
+   "accept_C_novel": 8.6,
+   "accept_C_before_correction": 4.6,
    "accept_C_geo_links": {
-    "before": 1.4,
-    "after": 10.5
+    "before": 2.2,
+    "after": 12.1
    },
-   "accept_C_geo_after": 10.5,
+   "accept_C_geo_after": 12.1,
    "links_not_geometric_pct": 47.3,
    "targeted_actions": {
-    "window_ok": 1295,
-    "egress_door_ok": 1464,
-    "balcony_door_ok": 78,
+    "window_ok": 868,
+    "egress_door_ok": 1448,
     "egress_door_failed": 31,
-    "window_failed": 175,
+    "balcony_door_ok": 48,
+    "window_failed": 118,
     "entrance_ok": 34,
     "entrance_failed": 1
    },
-   "plans_edited_by_targeted_correction": 88.8,
+   "plans_edited_by_targeted_correction": 79.8,
    "cost": {
+    "source": "saved file (GPU possibly shared)",
     "gen_seconds_per_1000": 2559,
     "acceptance": "C",
-    "seconds_per_accepted": 23.5,
-    "energy_Wh_per_accepted_at_power_limit": 1.63,
+    "seconds_per_accepted": 21.0,
+    "energy_Wh_per_accepted_at_power_limit": 1.46,
     "peak_mem_mb": 1457,
     "sampler": "kv_cache"
    },
    "budget": {
     "acceptance": "C",
-    "p_accept": 0.109,
-    "B95_geometric": 26,
+    "p_accept": 0.122,
+    "B95_geometric": 24,
     "batch_check": {
      "1": {
-      "empirical": 0.109,
-      "geometric": 0.109,
+      "empirical": 0.122,
+      "geometric": 0.122,
       "windows": 1000
      },
      "2": {
-      "empirical": 0.208,
-      "geometric": 0.206,
+      "empirical": 0.232,
+      "geometric": 0.229,
       "windows": 500
      },
      "4": {
-      "empirical": 0.38,
-      "geometric": 0.37,
+      "empirical": 0.42,
+      "geometric": 0.406,
       "windows": 250
      },
      "8": {
-      "empirical": 0.624,
-      "geometric": 0.603,
+      "empirical": 0.656,
+      "geometric": 0.647,
       "windows": 125
      },
-     "26": {
-      "empirical": 0.947,
-      "geometric": 0.95,
-      "windows": 38
+     "24": {
+      "empirical": 0.951,
+      "geometric": 0.956,
+      "windows": 41
      }
     },
-    "draws_until_accept_mean": 9.15,
-    "geometric_mean": 9.17,
-    "draws_until_accept_p95": 25
+    "draws_until_accept_mean": 8.17,
+    "geometric_mean": 8.2,
+    "draws_until_accept_p95": 21
    }
   },
   "korplan_ar_rk_grp_s42_ep140": {
@@ -12217,15 +12254,15 @@
    "rules_rev": {
     "L12_opening": {
      "applicable_before": 999,
-     "pass_before": 39.3,
+     "pass_before": 55.0,
      "applicable_after": 999,
-     "pass_after": 87.8
+     "pass_after": 91.2
     },
     "L12_own_window": {
      "applicable_before": 999,
-     "pass_before": 18.3,
+     "pass_before": 41.6,
      "applicable_after": 999,
-     "pass_after": 45.3
+     "pass_after": 65.8
     },
     "L3_egress": {
      "applicable_before": 999,
@@ -12252,67 +12289,68 @@
      "pass_after": 53.3
     }
    },
-   "accept_C_primary": 25.6,
-   "accept_C_area84": 18.8,
-   "accept_C_novel": 14.2,
-   "accept_C_before_correction": 11.1,
+   "accept_C_primary": 26.2,
+   "accept_C_area84": 19.1,
+   "accept_C_novel": 14.7,
+   "accept_C_before_correction": 12.8,
    "accept_C_geo_links": {
-    "before": 7.1,
-    "after": 25.2
+    "before": 8.0,
+    "after": 25.9
    },
-   "accept_C_geo_after": 25.2,
+   "accept_C_geo_after": 25.9,
    "links_not_geometric_pct": 34.4,
    "targeted_actions": {
-    "window_ok": 1092,
-    "balcony_door_ok": 49,
-    "egress_door_ok": 1297,
+    "window_ok": 781,
+    "egress_door_ok": 1286,
+    "window_failed": 99,
     "entrance_ok": 27,
     "egress_door_failed": 45,
-    "window_failed": 151
+    "balcony_door_ok": 37
    },
-   "plans_edited_by_targeted_correction": 79.9,
+   "plans_edited_by_targeted_correction": 74.8,
    "cost": {
+    "source": "saved file (GPU possibly shared)",
     "gen_seconds_per_1000": 1854,
     "acceptance": "C",
-    "seconds_per_accepted": 7.2,
-    "energy_Wh_per_accepted_at_power_limit": 0.5,
+    "seconds_per_accepted": 7.1,
+    "energy_Wh_per_accepted_at_power_limit": 0.49,
     "peak_mem_mb": 1457,
     "sampler": "kv_cache"
    },
    "budget": {
     "acceptance": "C",
-    "p_accept": 0.256,
-    "B95_geometric": 11,
+    "p_accept": 0.262,
+    "B95_geometric": 10,
     "batch_check": {
      "1": {
-      "empirical": 0.256,
-      "geometric": 0.256,
+      "empirical": 0.262,
+      "geometric": 0.262,
       "windows": 1000
      },
      "2": {
-      "empirical": 0.438,
-      "geometric": 0.446,
+      "empirical": 0.448,
+      "geometric": 0.455,
       "windows": 500
      },
      "4": {
-      "empirical": 0.676,
-      "geometric": 0.694,
+      "empirical": 0.692,
+      "geometric": 0.703,
       "windows": 250
      },
      "8": {
-      "empirical": 0.896,
-      "geometric": 0.906,
+      "empirical": 0.904,
+      "geometric": 0.912,
       "windows": 125
      },
-     "11": {
-      "empirical": 0.944,
-      "geometric": 0.961,
-      "windows": 90
+     "10": {
+      "empirical": 0.96,
+      "geometric": 0.952,
+      "windows": 100
      }
     },
-    "draws_until_accept_mean": 3.9,
-    "geometric_mean": 3.91,
-    "draws_until_accept_p95": 10
+    "draws_until_accept_mean": 3.81,
+    "geometric_mean": 3.82,
+    "draws_until_accept_p95": 9
    }
   },
   "korplan_ar_rk_grp_s42_ep160": {
@@ -12522,15 +12560,15 @@
    "rules_rev": {
     "L12_opening": {
      "applicable_before": 1000,
-     "pass_before": 40.5,
+     "pass_before": 56.8,
      "applicable_after": 1000,
-     "pass_after": 89.9
+     "pass_after": 92.8
     },
     "L12_own_window": {
      "applicable_before": 1000,
-     "pass_before": 18.2,
+     "pass_before": 43.9,
      "applicable_after": 1000,
-     "pass_after": 45.7
+     "pass_after": 67.7
     },
     "L3_egress": {
      "applicable_before": 1000,
@@ -12557,66 +12595,67 @@
      "pass_after": 47.1
     }
    },
-   "accept_C_primary": 29.5,
-   "accept_C_area84": 21.7,
-   "accept_C_novel": 12.5,
-   "accept_C_before_correction": 15.3,
+   "accept_C_primary": 30.1,
+   "accept_C_area84": 22.0,
+   "accept_C_novel": 13.0,
+   "accept_C_before_correction": 16.4,
    "accept_C_geo_links": {
-    "before": 10.3,
-    "after": 28.4
+    "before": 11.2,
+    "after": 29.1
    },
-   "accept_C_geo_after": 28.4,
+   "accept_C_geo_after": 29.1,
    "links_not_geometric_pct": 29.3,
    "targeted_actions": {
-    "window_ok": 1062,
-    "egress_door_ok": 1302,
-    "window_failed": 123,
-    "balcony_door_ok": 71,
+    "window_ok": 754,
+    "egress_door_ok": 1327,
+    "window_failed": 87,
     "entrance_ok": 20,
-    "egress_door_failed": 52
+    "egress_door_failed": 52,
+    "balcony_door_ok": 33
    },
-   "plans_edited_by_targeted_correction": 76.1,
+   "plans_edited_by_targeted_correction": 71.5,
    "cost": {
+    "source": "saved file (GPU possibly shared)",
     "gen_seconds_per_1000": 1880,
     "acceptance": "C",
-    "seconds_per_accepted": 6.4,
-    "energy_Wh_per_accepted_at_power_limit": 0.44,
+    "seconds_per_accepted": 6.2,
+    "energy_Wh_per_accepted_at_power_limit": 0.43,
     "peak_mem_mb": 1457,
     "sampler": "kv_cache"
    },
    "budget": {
     "acceptance": "C",
-    "p_accept": 0.295,
+    "p_accept": 0.301,
     "B95_geometric": 9,
     "batch_check": {
      "1": {
-      "empirical": 0.295,
-      "geometric": 0.295,
+      "empirical": 0.301,
+      "geometric": 0.301,
       "windows": 1000
      },
      "2": {
-      "empirical": 0.502,
-      "geometric": 0.503,
+      "empirical": 0.51,
+      "geometric": 0.511,
       "windows": 500
      },
      "4": {
-      "empirical": 0.776,
-      "geometric": 0.753,
+      "empirical": 0.784,
+      "geometric": 0.761,
       "windows": 250
      },
      "8": {
       "empirical": 0.96,
-      "geometric": 0.939,
+      "geometric": 0.943,
       "windows": 125
      },
      "9": {
       "empirical": 0.955,
-      "geometric": 0.957,
+      "geometric": 0.96,
       "windows": 111
      }
     },
-    "draws_until_accept_mean": 3.38,
-    "geometric_mean": 3.39,
+    "draws_until_accept_mean": 3.32,
+    "geometric_mean": 3.32,
     "draws_until_accept_p95": 9
    }
   },
@@ -12827,15 +12866,15 @@
    "rules_rev": {
     "L12_opening": {
      "applicable_before": 998,
-     "pass_before": 51.5,
+     "pass_before": 63.4,
      "applicable_after": 998,
-     "pass_after": 90.2
+     "pass_after": 92.5
     },
     "L12_own_window": {
      "applicable_before": 998,
-     "pass_before": 23.7,
+     "pass_before": 50.8,
      "applicable_after": 998,
-     "pass_after": 45.3
+     "pass_after": 69.1
     },
     "L3_egress": {
      "applicable_before": 998,
@@ -12862,66 +12901,72 @@
      "pass_after": 56.1
     }
    },
-   "accept_C_primary": 39.8,
-   "accept_C_area84": 31.6,
-   "accept_C_novel": 11.4,
-   "accept_C_before_correction": 22.1,
+   "accept_C_primary": 40.7,
+   "accept_C_area84": 31.8,
+   "accept_C_novel": 12.3,
+   "accept_C_before_correction": 23.3,
    "accept_C_geo_links": {
-    "before": 16.4,
-    "after": 39.4
+    "before": 16.9,
+    "after": 40.2
    },
-   "accept_C_geo_after": 39.4,
+   "accept_C_geo_after": 40.2,
    "links_not_geometric_pct": 26.0,
    "targeted_actions": {
-    "egress_door_ok": 1255,
-    "window_ok": 838,
-    "balcony_door_ok": 50,
-    "window_failed": 120,
+    "egress_door_ok": 1264,
+    "window_ok": 639,
+    "balcony_door_ok": 26,
+    "window_failed": 88,
     "entrance_ok": 22,
     "egress_door_failed": 31
    },
-   "plans_edited_by_targeted_correction": 70.2,
+   "plans_edited_by_targeted_correction": 66.7,
    "cost": {
-    "gen_seconds_per_1000": 1238,
+    "source": "clean re-measurement (timing_rev)",
+    "gen_seconds_per_1000": 751,
     "acceptance": "C",
-    "seconds_per_accepted": 3.1,
-    "energy_Wh_per_accepted_at_power_limit": 0.22,
+    "seconds_per_candidate": 0.75,
+    "seconds_per_accepted": 1.8,
+    "mean_board_power_W": 161.9,
+    "power_samples": 761,
+    "energy_Wh_run": 33.76,
+    "energy_Wh_per_accepted_measured": 0.083,
     "peak_mem_mb": 1457,
+    "device": "NVIDIA GeForce RTX 3080",
     "sampler": "kv_cache"
    },
    "budget": {
     "acceptance": "C",
-    "p_accept": 0.398,
+    "p_accept": 0.407,
     "B95_geometric": 6,
     "batch_check": {
      "1": {
-      "empirical": 0.398,
-      "geometric": 0.398,
+      "empirical": 0.407,
+      "geometric": 0.407,
       "windows": 1000
      },
      "2": {
-      "empirical": 0.636,
-      "geometric": 0.638,
+      "empirical": 0.646,
+      "geometric": 0.648,
       "windows": 500
      },
      "4": {
-      "empirical": 0.88,
-      "geometric": 0.869,
+      "empirical": 0.888,
+      "geometric": 0.876,
       "windows": 250
      },
      "6": {
-      "empirical": 0.94,
-      "geometric": 0.952,
+      "empirical": 0.946,
+      "geometric": 0.957,
       "windows": 166
      },
      "8": {
       "empirical": 0.984,
-      "geometric": 0.983,
+      "geometric": 0.985,
       "windows": 125
      }
     },
-    "draws_until_accept_mean": 2.51,
-    "geometric_mean": 2.51,
+    "draws_until_accept_mean": 2.45,
+    "geometric_mean": 2.46,
     "draws_until_accept_p95": 6
    }
   },
@@ -13132,15 +13177,15 @@
    "rules_rev": {
     "L12_opening": {
      "applicable_before": 999,
-     "pass_before": 58.5,
+     "pass_before": 74.9,
      "applicable_after": 999,
-     "pass_after": 91.1
+     "pass_after": 95.5
     },
     "L12_own_window": {
      "applicable_before": 999,
-     "pass_before": 23.0,
+     "pass_before": 59.6,
      "applicable_after": 999,
-     "pass_after": 37.0
+     "pass_after": 73.9
     },
     "L3_egress": {
      "applicable_before": 999,
@@ -13167,52 +13212,53 @@
      "pass_after": 50.0
     }
    },
-   "accept_C_primary": 57.5,
-   "accept_C_area84": 44.1,
-   "accept_C_novel": 15.7,
-   "accept_C_before_correction": 30.2,
+   "accept_C_primary": 59.2,
+   "accept_C_area84": 44.6,
+   "accept_C_novel": 16.9,
+   "accept_C_before_correction": 34.5,
    "accept_C_geo_links": {
-    "before": 23.7,
-    "after": 56.6
+    "before": 26.7,
+    "after": 58.4
    },
-   "accept_C_geo_after": 56.6,
+   "accept_C_geo_after": 58.4,
    "links_not_geometric_pct": 19.4,
    "targeted_actions": {
-    "window_ok": 642,
-    "egress_door_ok": 826,
-    "balcony_door_ok": 57,
+    "window_ok": 495,
+    "egress_door_ok": 836,
     "egress_door_failed": 40,
-    "window_failed": 123,
+    "window_failed": 52,
     "entrance_ok": 16,
-    "entrance_failed": 1
+    "entrance_failed": 1,
+    "balcony_door_ok": 14
    },
-   "plans_edited_by_targeted_correction": 60.4,
+   "plans_edited_by_targeted_correction": 53.7,
    "cost": {
+    "source": "saved file (GPU possibly shared)",
     "gen_seconds_per_1000": 2008,
     "acceptance": "C",
-    "seconds_per_accepted": 3.5,
+    "seconds_per_accepted": 3.4,
     "energy_Wh_per_accepted_at_power_limit": 0.24,
     "peak_mem_mb": 1457,
     "sampler": "kv_cache"
    },
    "budget": {
     "acceptance": "C",
-    "p_accept": 0.575,
+    "p_accept": 0.592,
     "B95_geometric": 4,
     "batch_check": {
      "1": {
-      "empirical": 0.575,
-      "geometric": 0.575,
+      "empirical": 0.592,
+      "geometric": 0.592,
       "windows": 1000
      },
      "2": {
-      "empirical": 0.826,
-      "geometric": 0.819,
+      "empirical": 0.838,
+      "geometric": 0.834,
       "windows": 500
      },
      "4": {
       "empirical": 0.992,
-      "geometric": 0.967,
+      "geometric": 0.972,
       "windows": 250
      },
      "8": {
@@ -13221,8 +13267,8 @@
       "windows": 125
      }
     },
-    "draws_until_accept_mean": 1.74,
-    "geometric_mean": 1.74,
+    "draws_until_accept_mean": 1.69,
+    "geometric_mean": 1.69,
     "draws_until_accept_p95": 4
    }
   },
@@ -13433,15 +13479,15 @@
    "rules_rev": {
     "L12_opening": {
      "applicable_before": 1000,
-     "pass_before": 49.8,
+     "pass_before": 62.5,
      "applicable_after": 1000,
-     "pass_after": 91.6
+     "pass_after": 94.1
     },
     "L12_own_window": {
      "applicable_before": 1000,
-     "pass_before": 23.3,
+     "pass_before": 48.3,
      "applicable_after": 1000,
-     "pass_after": 45.2
+     "pass_after": 70.1
     },
     "L3_egress": {
      "applicable_before": 1000,
@@ -13468,66 +13514,67 @@
      "pass_after": 52.2
     }
    },
-   "accept_C_primary": 37.1,
-   "accept_C_area84": 25.2,
-   "accept_C_novel": 12.1,
-   "accept_C_before_correction": 18.9,
+   "accept_C_primary": 38.2,
+   "accept_C_area84": 25.7,
+   "accept_C_novel": 13.1,
+   "accept_C_before_correction": 21.1,
    "accept_C_geo_links": {
-    "before": 12.9,
-    "after": 36.3
+    "before": 13.7,
+    "after": 37.7
    },
-   "accept_C_geo_after": 36.3,
+   "accept_C_geo_after": 37.7,
    "links_not_geometric_pct": 26.8,
    "targeted_actions": {
-    "window_failed": 103,
-    "window_ok": 952,
-    "egress_door_ok": 1258,
-    "balcony_door_ok": 69,
+    "window_failed": 77,
+    "window_ok": 734,
+    "egress_door_ok": 1269,
+    "balcony_door_ok": 34,
     "entrance_ok": 27,
     "egress_door_failed": 18
    },
-   "plans_edited_by_targeted_correction": 72.3,
+   "plans_edited_by_targeted_correction": 67.7,
    "cost": {
+    "source": "saved file (GPU possibly shared)",
     "gen_seconds_per_1000": 2017,
     "acceptance": "C",
-    "seconds_per_accepted": 5.4,
-    "energy_Wh_per_accepted_at_power_limit": 0.38,
+    "seconds_per_accepted": 5.3,
+    "energy_Wh_per_accepted_at_power_limit": 0.37,
     "peak_mem_mb": 1457,
     "sampler": "kv_cache"
    },
    "budget": {
     "acceptance": "C",
-    "p_accept": 0.371,
+    "p_accept": 0.382,
     "B95_geometric": 7,
     "batch_check": {
      "1": {
-      "empirical": 0.371,
-      "geometric": 0.371,
+      "empirical": 0.382,
+      "geometric": 0.382,
       "windows": 1000
      },
      "2": {
-      "empirical": 0.59,
-      "geometric": 0.604,
+      "empirical": 0.598,
+      "geometric": 0.618,
       "windows": 500
      },
      "4": {
-      "empirical": 0.812,
-      "geometric": 0.843,
+      "empirical": 0.816,
+      "geometric": 0.854,
       "windows": 250
      },
      "7": {
       "empirical": 0.958,
-      "geometric": 0.961,
+      "geometric": 0.966,
       "windows": 142
      },
      "8": {
-      "empirical": 0.952,
-      "geometric": 0.975,
+      "empirical": 0.96,
+      "geometric": 0.979,
       "windows": 125
      }
     },
-    "draws_until_accept_mean": 2.66,
-    "geometric_mean": 2.7,
+    "draws_until_accept_mean": 2.58,
+    "geometric_mean": 2.62,
     "draws_until_accept_p95": 7
    }
   },
@@ -13737,15 +13784,15 @@
    "rules_rev": {
     "L12_opening": {
      "applicable_before": 1000,
-     "pass_before": 53.2,
+     "pass_before": 69.6,
      "applicable_after": 1000,
-     "pass_after": 90.1
+     "pass_after": 94.1
     },
     "L12_own_window": {
      "applicable_before": 1000,
-     "pass_before": 20.7,
+     "pass_before": 56.0,
      "applicable_after": 1000,
-     "pass_after": 38.5
+     "pass_after": 73.3
     },
     "L3_egress": {
      "applicable_before": 1000,
@@ -13772,26 +13819,27 @@
      "pass_after": 58.3
     }
    },
-   "accept_C_primary": 43.4,
-   "accept_C_area84": 33.2,
-   "accept_C_novel": 11.7,
-   "accept_C_before_correction": 24.1,
+   "accept_C_primary": 43.9,
+   "accept_C_area84": 33.3,
+   "accept_C_novel": 12.2,
+   "accept_C_before_correction": 25.9,
    "accept_C_geo_links": {
-    "before": 17.5,
-    "after": 42.9
+    "before": 18.8,
+    "after": 43.4
    },
-   "accept_C_geo_after": 42.9,
+   "accept_C_geo_after": 43.4,
    "links_not_geometric_pct": 23.5,
    "targeted_actions": {
-    "balcony_door_ok": 55,
-    "egress_door_ok": 1116,
-    "window_ok": 748,
-    "window_failed": 122,
+    "egress_door_ok": 1127,
+    "window_ok": 570,
+    "window_failed": 75,
     "entrance_ok": 21,
+    "balcony_door_ok": 16,
     "egress_door_failed": 51
    },
-   "plans_edited_by_targeted_correction": 68.2,
+   "plans_edited_by_targeted_correction": 61.9,
    "cost": {
+    "source": "saved file (GPU possibly shared)",
     "gen_seconds_per_1000": 2016,
     "acceptance": "C",
     "seconds_per_accepted": 4.6,
@@ -13801,38 +13849,38 @@
    },
    "budget": {
     "acceptance": "C",
-    "p_accept": 0.434,
+    "p_accept": 0.439,
     "B95_geometric": 6,
     "batch_check": {
      "1": {
-      "empirical": 0.434,
-      "geometric": 0.434,
+      "empirical": 0.439,
+      "geometric": 0.439,
       "windows": 1000
      },
      "2": {
-      "empirical": 0.696,
-      "geometric": 0.68,
+      "empirical": 0.702,
+      "geometric": 0.685,
       "windows": 500
      },
      "4": {
-      "empirical": 0.908,
-      "geometric": 0.897,
+      "empirical": 0.912,
+      "geometric": 0.901,
       "windows": 250
      },
      "6": {
       "empirical": 0.952,
-      "geometric": 0.967,
+      "geometric": 0.969,
       "windows": 166
      },
      "8": {
       "empirical": 1.0,
-      "geometric": 0.989,
+      "geometric": 0.99,
       "windows": 125
      }
     },
-    "draws_until_accept_mean": 2.3,
-    "geometric_mean": 2.3,
-    "draws_until_accept_p95": 6
+    "draws_until_accept_mean": 2.28,
+    "geometric_mean": 2.28,
+    "draws_until_accept_p95": 5
    }
   },
   "korplan_ar_rk_grp_s42_ep180_T1.2k40": {
@@ -14042,15 +14090,15 @@
    "rules_rev": {
     "L12_opening": {
      "applicable_before": 999,
-     "pass_before": 33.9,
+     "pass_before": 54.6,
      "applicable_after": 999,
-     "pass_after": 86.8
+     "pass_after": 90.5
     },
     "L12_own_window": {
      "applicable_before": 999,
-     "pass_before": 15.6,
+     "pass_before": 41.8,
      "applicable_after": 999,
-     "pass_after": 45.4
+     "pass_after": 66.6
     },
     "L3_egress": {
      "applicable_before": 999,
@@ -14077,67 +14125,68 @@
      "pass_after": 58.9
     }
    },
-   "accept_C_primary": 24.4,
-   "accept_C_area84": 20.0,
-   "accept_C_novel": 9.0,
-   "accept_C_before_correction": 11.3,
+   "accept_C_primary": 25.2,
+   "accept_C_area84": 20.5,
+   "accept_C_novel": 9.8,
+   "accept_C_before_correction": 13.0,
    "accept_C_geo_links": {
-    "before": 7.8,
-    "after": 24.0
+    "before": 8.3,
+    "after": 24.8
    },
-   "accept_C_geo_after": 24.0,
+   "accept_C_geo_after": 24.8,
    "links_not_geometric_pct": 33.3,
    "targeted_actions": {
-    "egress_door_ok": 1544,
-    "window_ok": 1204,
-    "balcony_door_ok": 64,
-    "window_failed": 156,
+    "egress_door_ok": 1532,
+    "window_ok": 821,
     "entrance_ok": 43,
+    "balcony_door_ok": 31,
+    "window_failed": 124,
     "egress_door_failed": 34
    },
-   "plans_edited_by_targeted_correction": 80.5,
+   "plans_edited_by_targeted_correction": 73.4,
    "cost": {
+    "source": "saved file (GPU possibly shared)",
     "gen_seconds_per_1000": 3223,
     "acceptance": "C",
-    "seconds_per_accepted": 13.2,
-    "energy_Wh_per_accepted_at_power_limit": 0.92,
+    "seconds_per_accepted": 12.8,
+    "energy_Wh_per_accepted_at_power_limit": 0.89,
     "peak_mem_mb": 1457,
     "sampler": "kv_cache"
    },
    "budget": {
     "acceptance": "C",
-    "p_accept": 0.244,
+    "p_accept": 0.252,
     "B95_geometric": 11,
     "batch_check": {
      "1": {
-      "empirical": 0.244,
-      "geometric": 0.244,
+      "empirical": 0.252,
+      "geometric": 0.252,
       "windows": 1000
      },
      "2": {
-      "empirical": 0.428,
-      "geometric": 0.428,
+      "empirical": 0.44,
+      "geometric": 0.44,
       "windows": 500
      },
      "4": {
-      "empirical": 0.692,
-      "geometric": 0.673,
+      "empirical": 0.708,
+      "geometric": 0.687,
       "windows": 250
      },
      "8": {
-      "empirical": 0.92,
-      "geometric": 0.893,
+      "empirical": 0.928,
+      "geometric": 0.902,
       "windows": 125
      },
      "11": {
       "empirical": 0.967,
-      "geometric": 0.954,
+      "geometric": 0.959,
       "windows": 90
      }
     },
-    "draws_until_accept_mean": 4.07,
-    "geometric_mean": 4.1,
-    "draws_until_accept_p95": 10
+    "draws_until_accept_mean": 3.94,
+    "geometric_mean": 3.97,
+    "draws_until_accept_p95": 9
    }
   },
   "korplan_ar_rk_grp_s42_ep180_xmask": {
@@ -14346,15 +14395,15 @@
    "rules_rev": {
     "L12_opening": {
      "applicable_before": 996,
-     "pass_before": 47.5,
+     "pass_before": 64.4,
      "applicable_after": 996,
-     "pass_after": 88.8
+     "pass_after": 95.0
     },
     "L12_own_window": {
      "applicable_before": 996,
-     "pass_before": 22.6,
+     "pass_before": 49.8,
      "applicable_after": 996,
-     "pass_after": 44.2
+     "pass_after": 69.9
     },
     "L3_egress": {
      "applicable_before": 996,
@@ -14381,67 +14430,73 @@
      "pass_after": 72.9
     }
    },
-   "accept_C_primary": 45.6,
-   "accept_C_area84": 34.3,
-   "accept_C_novel": 17.0,
-   "accept_C_before_correction": 23.3,
+   "accept_C_primary": 47.3,
+   "accept_C_area84": 34.9,
+   "accept_C_novel": 18.5,
+   "accept_C_before_correction": 25.3,
    "accept_C_geo_links": {
-    "before": 17.1,
-    "after": 45.1
+    "before": 18.3,
+    "after": 46.8
    },
-   "accept_C_geo_after": 45.1,
+   "accept_C_geo_after": 46.8,
    "links_not_geometric_pct": 23.6,
    "targeted_actions": {
-    "window_ok": 890,
-    "egress_door_ok": 1109,
-    "balcony_door_ok": 52,
+    "window_ok": 639,
+    "egress_door_ok": 1116,
+    "balcony_door_ok": 34,
     "entrance_ok": 41,
-    "window_failed": 153,
+    "window_failed": 58,
     "egress_door_failed": 10,
     "entrance_failed": 1
    },
-   "plans_edited_by_targeted_correction": 70.2,
+   "plans_edited_by_targeted_correction": 66.0,
    "cost": {
-    "gen_seconds_per_1000": 1732,
+    "source": "clean re-measurement (timing_rev)",
+    "gen_seconds_per_1000": 791,
     "acceptance": "C",
-    "seconds_per_accepted": 3.8,
-    "energy_Wh_per_accepted_at_power_limit": 0.26,
+    "seconds_per_candidate": 0.79,
+    "seconds_per_accepted": 1.7,
+    "mean_board_power_W": 158.8,
+    "power_samples": 795,
+    "energy_Wh_run": 34.9,
+    "energy_Wh_per_accepted_measured": 0.074,
     "peak_mem_mb": 1457,
+    "device": "NVIDIA GeForce RTX 3080",
     "sampler": "kv_cache"
    },
    "budget": {
     "acceptance": "C",
-    "p_accept": 0.456,
+    "p_accept": 0.473,
     "B95_geometric": 5,
     "batch_check": {
      "1": {
-      "empirical": 0.456,
-      "geometric": 0.456,
+      "empirical": 0.473,
+      "geometric": 0.473,
       "windows": 1000
      },
      "2": {
-      "empirical": 0.706,
-      "geometric": 0.704,
+      "empirical": 0.716,
+      "geometric": 0.722,
       "windows": 500
      },
      "4": {
-      "empirical": 0.928,
-      "geometric": 0.912,
+      "empirical": 0.932,
+      "geometric": 0.923,
       "windows": 250
      },
      "5": {
       "empirical": 0.96,
-      "geometric": 0.952,
+      "geometric": 0.959,
       "windows": 200
      },
      "8": {
       "empirical": 0.984,
-      "geometric": 0.992,
+      "geometric": 0.994,
       "windows": 125
      }
     },
-    "draws_until_accept_mean": 2.19,
-    "geometric_mean": 2.19,
+    "draws_until_accept_mean": 2.11,
+    "geometric_mean": 2.11,
     "draws_until_accept_p95": 5
    }
   },
@@ -14652,15 +14707,15 @@
    "rules_rev": {
     "L12_opening": {
      "applicable_before": 999,
-     "pass_before": 58.6,
+     "pass_before": 69.6,
      "applicable_after": 999,
-     "pass_after": 93.4
+     "pass_after": 94.9
     },
     "L12_own_window": {
      "applicable_before": 999,
-     "pass_before": 22.1,
+     "pass_before": 53.2,
      "applicable_after": 999,
-     "pass_after": 41.0
+     "pass_after": 71.4
     },
     "L3_egress": {
      "applicable_before": 999,
@@ -14687,66 +14742,67 @@
      "pass_after": 65.5
     }
    },
-   "accept_C_primary": 48.5,
-   "accept_C_area84": 36.7,
-   "accept_C_novel": 15.9,
-   "accept_C_before_correction": 30.5,
+   "accept_C_primary": 49.4,
+   "accept_C_area84": 36.9,
+   "accept_C_novel": 16.7,
+   "accept_C_before_correction": 32.5,
    "accept_C_geo_links": {
-    "before": 23.6,
-    "after": 48.0
+    "before": 24.8,
+    "after": 48.8
    },
-   "accept_C_geo_after": 48.0,
+   "accept_C_geo_after": 48.8,
    "links_not_geometric_pct": 19.5,
    "targeted_actions": {
-    "window_ok": 747,
-    "egress_door_ok": 790,
-    "window_failed": 90,
+    "egress_door_ok": 797,
+    "window_ok": 594,
+    "window_failed": 64,
     "entrance_ok": 18,
-    "balcony_door_ok": 45,
+    "balcony_door_ok": 16,
     "egress_door_failed": 67
    },
-   "plans_edited_by_targeted_correction": 58.7,
+   "plans_edited_by_targeted_correction": 53.9,
    "cost": {
+    "source": "saved file (GPU possibly shared)",
     "gen_seconds_per_1000": 1919,
     "acceptance": "C",
-    "seconds_per_accepted": 4.0,
+    "seconds_per_accepted": 3.9,
     "energy_Wh_per_accepted_at_power_limit": 0.27,
     "peak_mem_mb": 1457,
     "sampler": "kv_cache"
    },
    "budget": {
     "acceptance": "C",
-    "p_accept": 0.485,
+    "p_accept": 0.494,
     "B95_geometric": 5,
     "batch_check": {
      "1": {
-      "empirical": 0.485,
-      "geometric": 0.485,
+      "empirical": 0.494,
+      "geometric": 0.494,
       "windows": 1000
      },
      "2": {
-      "empirical": 0.734,
-      "geometric": 0.735,
+      "empirical": 0.742,
+      "geometric": 0.744,
       "windows": 500
      },
      "4": {
       "empirical": 0.9,
-      "geometric": 0.93,
+      "geometric": 0.934,
       "windows": 250
      },
      "5": {
       "empirical": 0.96,
-      "geometric": 0.964,
+      "geometric": 0.967,
       "windows": 200
      },
      "8": {
       "empirical": 0.992,
-      "geometric": 0.995,
+      "geometric": 0.996,
       "windows": 125
      }
     },
-    "draws_until_accept_mean": 2.06,
-    "geometric_mean": 2.06,
+    "draws_until_accept_mean": 2.02,
+    "geometric_mean": 2.02,
     "draws_until_accept_p95": 5
    }
   },
@@ -14956,15 +15012,15 @@
    "rules_rev": {
     "L12_opening": {
      "applicable_before": 997,
-     "pass_before": 59.2,
+     "pass_before": 69.2,
      "applicable_after": 997,
-     "pass_after": 92.4
+     "pass_after": 93.8
     },
     "L12_own_window": {
      "applicable_before": 997,
-     "pass_before": 24.0,
+     "pass_before": 54.2,
      "applicable_after": 997,
-     "pass_after": 40.8
+     "pass_after": 70.3
     },
     "L3_egress": {
      "applicable_before": 997,
@@ -14991,56 +15047,57 @@
      "pass_after": 60.0
     }
    },
-   "accept_C_primary": 49.3,
-   "accept_C_area84": 36.7,
-   "accept_C_novel": 9.7,
-   "accept_C_before_correction": 31.6,
+   "accept_C_primary": 50.4,
+   "accept_C_area84": 37.3,
+   "accept_C_novel": 10.6,
+   "accept_C_before_correction": 33.6,
    "accept_C_geo_links": {
-    "before": 24.9,
-    "after": 48.6
+    "before": 26.1,
+    "after": 49.8
    },
-   "accept_C_geo_after": 48.6,
+   "accept_C_geo_after": 49.8,
    "links_not_geometric_pct": 19.1,
    "targeted_actions": {
-    "balcony_door_ok": 38,
-    "egress_door_ok": 815,
-    "window_ok": 768,
-    "window_failed": 96,
+    "egress_door_ok": 819,
+    "window_ok": 599,
+    "window_failed": 70,
     "egress_door_failed": 49,
+    "balcony_door_ok": 20,
     "entrance_ok": 13
    },
-   "plans_edited_by_targeted_correction": 60.0,
+   "plans_edited_by_targeted_correction": 56.1,
    "cost": {
+    "source": "saved file (GPU possibly shared)",
     "gen_seconds_per_1000": 1880,
     "acceptance": "C",
-    "seconds_per_accepted": 3.8,
+    "seconds_per_accepted": 3.7,
     "energy_Wh_per_accepted_at_power_limit": 0.26,
     "peak_mem_mb": 1457,
     "sampler": "kv_cache"
    },
    "budget": {
     "acceptance": "C",
-    "p_accept": 0.493,
+    "p_accept": 0.504,
     "B95_geometric": 5,
     "batch_check": {
      "1": {
-      "empirical": 0.493,
-      "geometric": 0.493,
+      "empirical": 0.504,
+      "geometric": 0.504,
       "windows": 1000
      },
      "2": {
-      "empirical": 0.734,
-      "geometric": 0.743,
+      "empirical": 0.742,
+      "geometric": 0.754,
       "windows": 500
      },
      "4": {
-      "empirical": 0.916,
-      "geometric": 0.934,
+      "empirical": 0.92,
+      "geometric": 0.939,
       "windows": 250
      },
      "5": {
-      "empirical": 0.96,
-      "geometric": 0.967,
+      "empirical": 0.965,
+      "geometric": 0.97,
       "windows": 200
      },
      "8": {
@@ -15049,8 +15106,8 @@
       "windows": 125
      }
     },
-    "draws_until_accept_mean": 2.03,
-    "geometric_mean": 2.03,
+    "draws_until_accept_mean": 1.98,
+    "geometric_mean": 1.98,
     "draws_until_accept_p95": 5
    }
   },
@@ -15261,15 +15318,15 @@
    "rules_rev": {
     "L12_opening": {
      "applicable_before": 994,
-     "pass_before": 57.2,
+     "pass_before": 66.6,
      "applicable_after": 994,
-     "pass_after": 90.3
+     "pass_after": 92.4
     },
     "L12_own_window": {
      "applicable_before": 994,
-     "pass_before": 23.5,
+     "pass_before": 49.6,
      "applicable_after": 994,
-     "pass_after": 41.8
+     "pass_after": 67.9
     },
     "L3_egress": {
      "applicable_before": 994,
@@ -15296,66 +15353,67 @@
      "pass_after": 35.6
     }
    },
-   "accept_C_primary": 45.6,
-   "accept_C_area84": 35.2,
-   "accept_C_novel": 9.8,
-   "accept_C_before_correction": 28.9,
+   "accept_C_primary": 46.5,
+   "accept_C_area84": 35.5,
+   "accept_C_novel": 10.3,
+   "accept_C_before_correction": 31.2,
    "accept_C_geo_links": {
-    "before": 24.2,
-    "after": 44.8
+    "before": 25.8,
+    "after": 45.7
    },
-   "accept_C_geo_after": 44.8,
+   "accept_C_geo_after": 45.7,
    "links_not_geometric_pct": 18.1,
    "targeted_actions": {
-    "balcony_door_ok": 28,
-    "egress_door_ok": 832,
-    "window_ok": 785,
-    "window_failed": 119,
+    "egress_door_ok": 833,
+    "window_ok": 614,
+    "window_failed": 93,
     "entrance_ok": 17,
+    "balcony_door_ok": 26,
     "egress_door_failed": 51
    },
-   "plans_edited_by_targeted_correction": 59.7,
+   "plans_edited_by_targeted_correction": 55.3,
    "cost": {
+    "source": "saved file (GPU possibly shared)",
     "gen_seconds_per_1000": 1919,
     "acceptance": "C",
-    "seconds_per_accepted": 4.2,
+    "seconds_per_accepted": 4.1,
     "energy_Wh_per_accepted_at_power_limit": 0.29,
     "peak_mem_mb": 1457,
     "sampler": "kv_cache"
    },
    "budget": {
     "acceptance": "C",
-    "p_accept": 0.456,
+    "p_accept": 0.465,
     "B95_geometric": 5,
     "batch_check": {
      "1": {
-      "empirical": 0.456,
-      "geometric": 0.456,
+      "empirical": 0.465,
+      "geometric": 0.465,
       "windows": 1000
      },
      "2": {
-      "empirical": 0.702,
-      "geometric": 0.704,
+      "empirical": 0.708,
+      "geometric": 0.714,
       "windows": 500
      },
      "4": {
-      "empirical": 0.916,
-      "geometric": 0.912,
+      "empirical": 0.92,
+      "geometric": 0.918,
       "windows": 250
      },
      "5": {
       "empirical": 0.955,
-      "geometric": 0.952,
+      "geometric": 0.956,
       "windows": 200
      },
      "8": {
       "empirical": 1.0,
-      "geometric": 0.992,
+      "geometric": 0.993,
       "windows": 125
      }
     },
-    "draws_until_accept_mean": 2.19,
-    "geometric_mean": 2.19,
+    "draws_until_accept_mean": 2.15,
+    "geometric_mean": 2.15,
     "draws_until_accept_p95": 5
    }
   },
@@ -15565,15 +15623,15 @@
    "rules_rev": {
     "L12_opening": {
      "applicable_before": 993,
-     "pass_before": 61.5,
+     "pass_before": 74.2,
      "applicable_after": 993,
-     "pass_after": 91.7
+     "pass_after": 94.5
     },
     "L12_own_window": {
      "applicable_before": 993,
-     "pass_before": 24.1,
+     "pass_before": 58.0,
      "applicable_after": 993,
-     "pass_after": 38.7
+     "pass_after": 70.5
     },
     "L3_egress": {
      "applicable_before": 993,
@@ -15600,61 +15658,62 @@
      "pass_after": 50.0
     }
    },
-   "accept_C_primary": 53.7,
-   "accept_C_area84": 38.6,
-   "accept_C_novel": 11.0,
-   "accept_C_before_correction": 34.3,
+   "accept_C_primary": 55.1,
+   "accept_C_area84": 39.6,
+   "accept_C_novel": 12.1,
+   "accept_C_before_correction": 37.2,
    "accept_C_geo_links": {
-    "before": 27.9,
-    "after": 52.9
+    "before": 29.5,
+    "after": 54.4
    },
-   "accept_C_geo_after": 52.9,
+   "accept_C_geo_after": 54.4,
    "links_not_geometric_pct": 19.1,
    "targeted_actions": {
-    "egress_door_ok": 854,
-    "balcony_door_ok": 45,
-    "window_ok": 665,
-    "window_failed": 100,
+    "egress_door_ok": 858,
+    "window_ok": 505,
+    "window_failed": 70,
+    "balcony_door_ok": 18,
     "entrance_ok": 13,
     "egress_door_failed": 40
    },
-   "plans_edited_by_targeted_correction": 57.4,
+   "plans_edited_by_targeted_correction": 51.9,
    "cost": {
+    "source": "saved file (GPU possibly shared)",
     "gen_seconds_per_1000": 949,
     "acceptance": "C",
-    "seconds_per_accepted": 1.8,
+    "seconds_per_accepted": 1.7,
     "energy_Wh_per_accepted_at_power_limit": 0.12,
     "peak_mem_mb": 1457,
     "sampler": "kv_cache"
    },
    "budget": {
     "acceptance": "C",
-    "p_accept": 0.537,
+    "p_accept": 0.551,
     "B95_geometric": 4,
     "batch_check": {
      "1": {
-      "empirical": 0.537,
-      "geometric": 0.537,
+      "empirical": 0.551,
+      "geometric": 0.551,
       "windows": 1000
      },
      "2": {
-      "empirical": 0.796,
-      "geometric": 0.786,
+      "empirical": 0.814,
+      "geometric": 0.798,
       "windows": 500
      },
      "4": {
-      "empirical": 0.94,
-      "geometric": 0.954,
+      "empirical": 0.952,
+      "geometric": 0.959,
       "windows": 250
      },
      "8": {
-      "empirical": 0.992,
+      "empirical": 1.0,
       "geometric": 0.998,
       "windows": 125
      }
     },
-    "draws_until_accept_mean": 1.86,
-    "geometric_mean": 1.86,
+    "draws_until_accept_mean": 1.81,
+    "geometric_mean": 1.81,
     "draws_until_accept_p95": 4
    }
   },
@@ -15865,15 +15924,15 @@
    "rules_rev": {
     "L12_opening": {
      "applicable_before": 998,
-     "pass_before": 58.2,
+     "pass_before": 70.4,
      "applicable_after": 998,
-     "pass_after": 91.8
+     "pass_after": 93.7
     },
     "L12_own_window": {
      "applicable_before": 998,
-     "pass_before": 23.0,
+     "pass_before": 55.4,
      "applicable_after": 998,
-     "pass_after": 40.0
+     "pass_after": 72.6
     },
     "L3_egress": {
      "applicable_before": 998,
@@ -15900,26 +15959,27 @@
      "pass_after": 51.6
     }
    },
-   "accept_C_primary": 57.6,
-   "accept_C_area84": 40.7,
-   "accept_C_novel": 10.7,
-   "accept_C_before_correction": 33.9,
+   "accept_C_primary": 59.1,
+   "accept_C_area84": 41.9,
+   "accept_C_novel": 11.6,
+   "accept_C_before_correction": 37.5,
    "accept_C_geo_links": {
-    "before": 25.5,
-    "after": 56.8
+    "before": 27.3,
+    "after": 58.3
    },
-   "accept_C_geo_after": 56.8,
+   "accept_C_geo_after": 58.3,
    "links_not_geometric_pct": 21.3,
    "targeted_actions": {
-    "egress_door_ok": 702,
-    "balcony_door_ok": 35,
-    "window_ok": 776,
-    "window_failed": 107,
+    "egress_door_ok": 714,
+    "balcony_door_ok": 12,
+    "window_ok": 587,
+    "window_failed": 83,
     "entrance_ok": 16,
     "egress_door_failed": 18
    },
-   "plans_edited_by_targeted_correction": 57.7,
+   "plans_edited_by_targeted_correction": 51.7,
    "cost": {
+    "source": "saved file (GPU possibly shared)",
     "gen_seconds_per_1000": 1153,
     "acceptance": "C",
     "seconds_per_accepted": 2.0,
@@ -15929,22 +15989,22 @@
    },
    "budget": {
     "acceptance": "C",
-    "p_accept": 0.576,
+    "p_accept": 0.591,
     "B95_geometric": 4,
     "batch_check": {
      "1": {
-      "empirical": 0.576,
-      "geometric": 0.576,
+      "empirical": 0.591,
+      "geometric": 0.591,
       "windows": 1000
      },
      "2": {
-      "empirical": 0.836,
-      "geometric": 0.82,
+      "empirical": 0.852,
+      "geometric": 0.833,
       "windows": 500
      },
      "4": {
-      "empirical": 0.972,
-      "geometric": 0.968,
+      "empirical": 0.98,
+      "geometric": 0.972,
       "windows": 250
      },
      "8": {
@@ -15953,8 +16013,8 @@
       "windows": 125
      }
     },
-    "draws_until_accept_mean": 1.74,
-    "geometric_mean": 1.74,
+    "draws_until_accept_mean": 1.69,
+    "geometric_mean": 1.69,
     "draws_until_accept_p95": 4
    }
   },
@@ -16165,15 +16225,15 @@
    "rules_rev": {
     "L12_opening": {
      "applicable_before": 1000,
-     "pass_before": 65.4,
+     "pass_before": 73.1,
      "applicable_after": 1000,
-     "pass_after": 91.9
+     "pass_after": 93.8
     },
     "L12_own_window": {
      "applicable_before": 1000,
-     "pass_before": 25.6,
+     "pass_before": 58.1,
      "applicable_after": 1000,
-     "pass_after": 39.9
+     "pass_after": 74.2
     },
     "L3_egress": {
      "applicable_before": 1000,
@@ -16200,51 +16260,52 @@
      "pass_after": 46.7
     }
    },
-   "accept_C_primary": 59.4,
-   "accept_C_area84": 42.0,
-   "accept_C_novel": 10.8,
-   "accept_C_before_correction": 39.6,
+   "accept_C_primary": 60.8,
+   "accept_C_area84": 42.5,
+   "accept_C_novel": 12.0,
+   "accept_C_before_correction": 41.3,
    "accept_C_geo_links": {
-    "before": 32.2,
-    "after": 58.3
+    "before": 33.3,
+    "after": 59.8
    },
-   "accept_C_geo_after": 58.3,
+   "accept_C_geo_after": 59.8,
    "links_not_geometric_pct": 13.9,
    "targeted_actions": {
-    "balcony_door_ok": 27,
-    "egress_door_ok": 538,
-    "window_ok": 663,
+    "balcony_door_ok": 14,
+    "egress_door_ok": 541,
+    "window_ok": 564,
     "entrance_ok": 17,
-    "window_failed": 105,
+    "window_failed": 83,
     "egress_door_failed": 14
    },
-   "plans_edited_by_targeted_correction": 49.7,
+   "plans_edited_by_targeted_correction": 46.4,
    "cost": {
+    "source": "saved file (GPU possibly shared)",
     "gen_seconds_per_1000": 2006,
     "acceptance": "C",
-    "seconds_per_accepted": 3.4,
+    "seconds_per_accepted": 3.3,
     "energy_Wh_per_accepted_at_power_limit": 0.23,
     "peak_mem_mb": 1457,
     "sampler": "kv_cache"
    },
    "budget": {
     "acceptance": "C",
-    "p_accept": 0.594,
+    "p_accept": 0.608,
     "B95_geometric": 4,
     "batch_check": {
      "1": {
-      "empirical": 0.594,
-      "geometric": 0.594,
+      "empirical": 0.608,
+      "geometric": 0.608,
       "windows": 1000
      },
      "2": {
-      "empirical": 0.848,
-      "geometric": 0.835,
+      "empirical": 0.86,
+      "geometric": 0.846,
       "windows": 500
      },
      "4": {
       "empirical": 0.984,
-      "geometric": 0.973,
+      "geometric": 0.976,
       "windows": 250
      },
      "8": {
@@ -16253,8 +16314,8 @@
       "windows": 125
      }
     },
-    "draws_until_accept_mean": 1.68,
-    "geometric_mean": 1.68,
+    "draws_until_accept_mean": 1.64,
+    "geometric_mean": 1.64,
     "draws_until_accept_p95": 4
    }
   },
@@ -16465,15 +16526,15 @@
    "rules_rev": {
     "L12_opening": {
      "applicable_before": 997,
-     "pass_before": 48.4,
+     "pass_before": 63.8,
      "applicable_after": 997,
-     "pass_after": 91.1
+     "pass_after": 92.4
     },
     "L12_own_window": {
      "applicable_before": 997,
-     "pass_before": 21.0,
+     "pass_before": 50.1,
      "applicable_after": 997,
-     "pass_after": 42.5
+     "pass_after": 69.7
     },
     "L3_egress": {
      "applicable_before": 997,
@@ -16500,67 +16561,73 @@
      "pass_after": 47.5
     }
    },
-   "accept_C_primary": 36.3,
-   "accept_C_area84": 25.8,
-   "accept_C_novel": 11.7,
-   "accept_C_before_correction": 21.1,
+   "accept_C_primary": 36.8,
+   "accept_C_area84": 26.2,
+   "accept_C_novel": 12.1,
+   "accept_C_before_correction": 23.0,
    "accept_C_geo_links": {
-    "before": 16.0,
-    "after": 35.7
+    "before": 16.9,
+    "after": 36.2
    },
-   "accept_C_geo_after": 35.7,
+   "accept_C_geo_after": 36.2,
    "links_not_geometric_pct": 25.3,
    "targeted_actions": {
-    "window_ok": 888,
-    "egress_door_ok": 1129,
-    "balcony_door_ok": 60,
-    "window_failed": 110,
+    "window_ok": 652,
+    "egress_door_ok": 1135,
+    "window_failed": 100,
+    "balcony_door_ok": 21,
     "egress_door_failed": 36,
     "entrance_ok": 21,
     "entrance_failed": 1
    },
-   "plans_edited_by_targeted_correction": 69.1,
+   "plans_edited_by_targeted_correction": 63.9,
    "cost": {
-    "gen_seconds_per_1000": 1543,
+    "source": "clean re-measurement (timing_rev)",
+    "gen_seconds_per_1000": 768,
     "acceptance": "C",
-    "seconds_per_accepted": 4.3,
-    "energy_Wh_per_accepted_at_power_limit": 0.3,
+    "seconds_per_candidate": 0.77,
+    "seconds_per_accepted": 2.1,
+    "mean_board_power_W": 163.4,
+    "power_samples": 778,
+    "energy_Wh_run": 34.88,
+    "energy_Wh_per_accepted_measured": 0.095,
     "peak_mem_mb": 1457,
+    "device": "NVIDIA GeForce RTX 3080",
     "sampler": "kv_cache"
    },
    "budget": {
     "acceptance": "C",
-    "p_accept": 0.363,
+    "p_accept": 0.368,
     "B95_geometric": 7,
     "batch_check": {
      "1": {
-      "empirical": 0.363,
-      "geometric": 0.363,
+      "empirical": 0.368,
+      "geometric": 0.368,
       "windows": 1000
      },
      "2": {
-      "empirical": 0.576,
-      "geometric": 0.594,
+      "empirical": 0.586,
+      "geometric": 0.601,
       "windows": 500
      },
      "4": {
-      "empirical": 0.816,
-      "geometric": 0.835,
+      "empirical": 0.82,
+      "geometric": 0.84,
       "windows": 250
      },
      "7": {
-      "empirical": 0.951,
-      "geometric": 0.957,
+      "empirical": 0.958,
+      "geometric": 0.96,
       "windows": 142
      },
      "8": {
       "empirical": 0.968,
-      "geometric": 0.973,
+      "geometric": 0.975,
       "windows": 125
      }
     },
-    "draws_until_accept_mean": 2.75,
-    "geometric_mean": 2.75,
+    "draws_until_accept_mean": 2.72,
+    "geometric_mean": 2.72,
     "draws_until_accept_p95": 7
    }
   },
@@ -16770,15 +16837,15 @@
    "rules_rev": {
     "L12_opening": {
      "applicable_before": 1000,
-     "pass_before": 66.1,
+     "pass_before": 73.8,
      "applicable_after": 1000,
-     "pass_after": 92.6
+     "pass_after": 95.0
     },
     "L12_own_window": {
      "applicable_before": 1000,
-     "pass_before": 25.0,
+     "pass_before": 58.3,
      "applicable_after": 1000,
-     "pass_after": 39.4
+     "pass_after": 74.4
     },
     "L3_egress": {
      "applicable_before": 1000,
@@ -16805,61 +16872,62 @@
      "pass_after": 41.0
     }
    },
-   "accept_C_primary": 60.8,
-   "accept_C_area84": 43.5,
-   "accept_C_novel": 11.7,
-   "accept_C_before_correction": 41.8,
+   "accept_C_primary": 62.0,
+   "accept_C_area84": 44.3,
+   "accept_C_novel": 12.5,
+   "accept_C_before_correction": 43.9,
    "accept_C_geo_links": {
-    "before": 35.0,
-    "after": 60.1
+    "before": 36.3,
+    "after": 61.4
    },
-   "accept_C_geo_after": 60.1,
+   "accept_C_geo_after": 61.4,
    "links_not_geometric_pct": 13.8,
    "targeted_actions": {
-    "balcony_door_ok": 28,
-    "egress_door_ok": 539,
-    "window_ok": 648,
-    "window_failed": 98,
+    "egress_door_ok": 538,
+    "window_ok": 542,
+    "window_failed": 64,
+    "balcony_door_ok": 14,
     "entrance_ok": 15,
     "egress_door_failed": 31
    },
-   "plans_edited_by_targeted_correction": 47.3,
+   "plans_edited_by_targeted_correction": 43.4,
    "cost": {
+    "source": "saved file (GPU possibly shared)",
     "gen_seconds_per_1000": 920,
     "acceptance": "C",
     "seconds_per_accepted": 1.5,
-    "energy_Wh_per_accepted_at_power_limit": 0.11,
+    "energy_Wh_per_accepted_at_power_limit": 0.1,
     "peak_mem_mb": 1457,
     "sampler": "kv_cache"
    },
    "budget": {
     "acceptance": "C",
-    "p_accept": 0.608,
+    "p_accept": 0.62,
     "B95_geometric": 4,
     "batch_check": {
      "1": {
-      "empirical": 0.608,
-      "geometric": 0.608,
+      "empirical": 0.62,
+      "geometric": 0.62,
       "windows": 1000
      },
      "2": {
-      "empirical": 0.838,
-      "geometric": 0.846,
+      "empirical": 0.85,
+      "geometric": 0.856,
       "windows": 500
      },
      "4": {
-      "empirical": 0.972,
-      "geometric": 0.976,
+      "empirical": 0.976,
+      "geometric": 0.979,
       "windows": 250
      },
      "8": {
       "empirical": 1.0,
-      "geometric": 0.999,
+      "geometric": 1.0,
       "windows": 125
      }
     },
-    "draws_until_accept_mean": 1.64,
-    "geometric_mean": 1.64,
+    "draws_until_accept_mean": 1.61,
+    "geometric_mean": 1.61,
     "draws_until_accept_p95": 4
    }
   },
@@ -17070,15 +17138,15 @@
    "rules_rev": {
     "L12_opening": {
      "applicable_before": 997,
-     "pass_before": 50.6,
+     "pass_before": 63.6,
      "applicable_after": 997,
-     "pass_after": 90.3
+     "pass_after": 93.5
     },
     "L12_own_window": {
      "applicable_before": 997,
-     "pass_before": 23.0,
+     "pass_before": 50.1,
      "applicable_after": 997,
-     "pass_after": 44.4
+     "pass_after": 70.6
     },
     "L3_egress": {
      "applicable_before": 997,
@@ -17105,66 +17173,72 @@
      "pass_after": 65.5
     }
    },
-   "accept_C_primary": 43.5,
-   "accept_C_area84": 34.0,
-   "accept_C_novel": 15.1,
-   "accept_C_before_correction": 24.2,
+   "accept_C_primary": 44.8,
+   "accept_C_area84": 34.9,
+   "accept_C_novel": 16.3,
+   "accept_C_before_correction": 26.2,
    "accept_C_geo_links": {
-    "before": 18.4,
-    "after": 43.1
+    "before": 20.1,
+    "after": 44.4
    },
-   "accept_C_geo_after": 43.1,
+   "accept_C_geo_after": 44.4,
    "links_not_geometric_pct": 23.5,
    "targeted_actions": {
-    "window_ok": 861,
-    "balcony_door_ok": 52,
-    "egress_door_ok": 1142,
-    "window_failed": 115,
+    "egress_door_ok": 1154,
+    "window_ok": 647,
+    "window_failed": 74,
     "egress_door_failed": 28,
-    "entrance_ok": 15
+    "entrance_ok": 15,
+    "balcony_door_ok": 25
    },
-   "plans_edited_by_targeted_correction": 66.9,
+   "plans_edited_by_targeted_correction": 62.3,
    "cost": {
-    "gen_seconds_per_1000": 1712,
+    "source": "clean re-measurement (timing_rev)",
+    "gen_seconds_per_1000": 750,
     "acceptance": "C",
-    "seconds_per_accepted": 3.9,
-    "energy_Wh_per_accepted_at_power_limit": 0.27,
+    "seconds_per_candidate": 0.75,
+    "seconds_per_accepted": 1.7,
+    "mean_board_power_W": 162.3,
+    "power_samples": 766,
+    "energy_Wh_run": 33.81,
+    "energy_Wh_per_accepted_measured": 0.075,
     "peak_mem_mb": 1457,
+    "device": "NVIDIA GeForce RTX 3080",
     "sampler": "kv_cache"
    },
    "budget": {
     "acceptance": "C",
-    "p_accept": 0.435,
+    "p_accept": 0.448,
     "B95_geometric": 6,
     "batch_check": {
      "1": {
-      "empirical": 0.435,
-      "geometric": 0.435,
+      "empirical": 0.448,
+      "geometric": 0.448,
       "windows": 1000
      },
      "2": {
-      "empirical": 0.684,
-      "geometric": 0.681,
+      "empirical": 0.698,
+      "geometric": 0.695,
       "windows": 500
      },
      "4": {
       "empirical": 0.892,
-      "geometric": 0.898,
+      "geometric": 0.907,
       "windows": 250
      },
      "6": {
       "empirical": 0.964,
-      "geometric": 0.967,
+      "geometric": 0.972,
       "windows": 166
      },
      "8": {
       "empirical": 0.992,
-      "geometric": 0.99,
+      "geometric": 0.991,
       "windows": 125
      }
     },
-    "draws_until_accept_mean": 2.3,
-    "geometric_mean": 2.3,
+    "draws_until_accept_mean": 2.23,
+    "geometric_mean": 2.23,
     "draws_until_accept_p95": 5
    }
   },
@@ -17374,15 +17448,15 @@
    "rules_rev": {
     "L12_opening": {
      "applicable_before": 999,
-     "pass_before": 63.0,
+     "pass_before": 71.3,
      "applicable_after": 999,
-     "pass_after": 93.0
+     "pass_after": 94.8
     },
     "L12_own_window": {
      "applicable_before": 999,
-     "pass_before": 23.8,
+     "pass_before": 54.8,
      "applicable_after": 999,
-     "pass_after": 40.3
+     "pass_after": 71.4
     },
     "L3_egress": {
      "applicable_before": 999,
@@ -17409,51 +17483,52 @@
      "pass_after": 53.6
     }
    },
-   "accept_C_primary": 59.6,
-   "accept_C_area84": 42.0,
-   "accept_C_novel": 10.8,
-   "accept_C_before_correction": 41.5,
+   "accept_C_primary": 60.3,
+   "accept_C_area84": 42.3,
+   "accept_C_novel": 11.2,
+   "accept_C_before_correction": 43.7,
    "accept_C_geo_links": {
-    "before": 34.2,
-    "after": 58.4
+    "before": 36.1,
+    "after": 59.1
    },
-   "accept_C_geo_after": 58.4,
+   "accept_C_geo_after": 59.1,
    "links_not_geometric_pct": 14.5,
    "targeted_actions": {
-    "window_ok": 723,
-    "egress_door_ok": 620,
+    "egress_door_ok": 619,
+    "window_ok": 564,
     "egress_door_failed": 16,
-    "window_failed": 85,
-    "balcony_door_ok": 26,
+    "window_failed": 64,
+    "balcony_door_ok": 13,
     "entrance_ok": 11
    },
-   "plans_edited_by_targeted_correction": 50.0,
+   "plans_edited_by_targeted_correction": 46.6,
    "cost": {
+    "source": "saved file (GPU possibly shared)",
     "gen_seconds_per_1000": 3320,
     "acceptance": "C",
-    "seconds_per_accepted": 5.6,
-    "energy_Wh_per_accepted_at_power_limit": 0.39,
+    "seconds_per_accepted": 5.5,
+    "energy_Wh_per_accepted_at_power_limit": 0.38,
     "peak_mem_mb": 1457,
     "sampler": "kv_cache"
    },
    "budget": {
     "acceptance": "C",
-    "p_accept": 0.596,
+    "p_accept": 0.603,
     "B95_geometric": 4,
     "batch_check": {
      "1": {
-      "empirical": 0.596,
-      "geometric": 0.596,
+      "empirical": 0.603,
+      "geometric": 0.603,
       "windows": 1000
      },
      "2": {
-      "empirical": 0.828,
-      "geometric": 0.837,
+      "empirical": 0.838,
+      "geometric": 0.842,
       "windows": 500
      },
      "4": {
       "empirical": 0.992,
-      "geometric": 0.973,
+      "geometric": 0.975,
       "windows": 250
      },
      "8": {
@@ -17462,8 +17537,8 @@
       "windows": 125
      }
     },
-    "draws_until_accept_mean": 1.68,
-    "geometric_mean": 1.68,
+    "draws_until_accept_mean": 1.66,
+    "geometric_mean": 1.66,
     "draws_until_accept_p95": 4
    }
   },
@@ -17674,15 +17749,15 @@
    "rules_rev": {
     "L12_opening": {
      "applicable_before": 1000,
-     "pass_before": 50.7,
+     "pass_before": 63.0,
      "applicable_after": 1000,
-     "pass_after": 90.0
+     "pass_after": 92.7
     },
     "L12_own_window": {
      "applicable_before": 1000,
-     "pass_before": 23.6,
+     "pass_before": 50.4,
      "applicable_after": 1000,
-     "pass_after": 44.6
+     "pass_after": 70.6
     },
     "L3_egress": {
      "applicable_before": 1000,
@@ -17709,66 +17784,72 @@
      "pass_after": 58.5
     }
    },
-   "accept_C_primary": 38.4,
-   "accept_C_area84": 28.7,
-   "accept_C_novel": 10.7,
-   "accept_C_before_correction": 22.4,
+   "accept_C_primary": 39.2,
+   "accept_C_area84": 29.4,
+   "accept_C_novel": 11.5,
+   "accept_C_before_correction": 23.7,
    "accept_C_geo_links": {
-    "before": 17.1,
-    "after": 38.0
+    "before": 18.0,
+    "after": 38.6
    },
-   "accept_C_geo_after": 38.0,
+   "accept_C_geo_after": 38.6,
    "links_not_geometric_pct": 24.5,
    "targeted_actions": {
-    "egress_door_ok": 1018,
-    "window_ok": 879,
-    "balcony_door_ok": 40,
-    "window_failed": 136,
+    "egress_door_ok": 1016,
+    "balcony_door_ok": 25,
+    "window_ok": 684,
+    "window_failed": 91,
     "egress_door_failed": 50,
     "entrance_ok": 25
    },
-   "plans_edited_by_targeted_correction": 65.8,
+   "plans_edited_by_targeted_correction": 62.0,
    "cost": {
-    "gen_seconds_per_1000": 1941,
+    "source": "clean re-measurement (timing_rev)",
+    "gen_seconds_per_1000": 759,
     "acceptance": "C",
-    "seconds_per_accepted": 5.1,
-    "energy_Wh_per_accepted_at_power_limit": 0.35,
+    "seconds_per_candidate": 0.76,
+    "seconds_per_accepted": 1.9,
+    "mean_board_power_W": 163.0,
+    "power_samples": 771,
+    "energy_Wh_run": 34.36,
+    "energy_Wh_per_accepted_measured": 0.088,
     "peak_mem_mb": 1457,
+    "device": "NVIDIA GeForce RTX 3080",
     "sampler": "kv_cache"
    },
    "budget": {
     "acceptance": "C",
-    "p_accept": 0.384,
+    "p_accept": 0.392,
     "B95_geometric": 7,
     "batch_check": {
      "1": {
-      "empirical": 0.384,
-      "geometric": 0.384,
+      "empirical": 0.392,
+      "geometric": 0.392,
       "windows": 1000
      },
      "2": {
-      "empirical": 0.632,
-      "geometric": 0.621,
+      "empirical": 0.64,
+      "geometric": 0.63,
       "windows": 500
      },
      "4": {
-      "empirical": 0.888,
-      "geometric": 0.856,
+      "empirical": 0.896,
+      "geometric": 0.863,
       "windows": 250
      },
      "7": {
       "empirical": 0.986,
-      "geometric": 0.966,
+      "geometric": 0.969,
       "windows": 142
      },
      "8": {
       "empirical": 0.992,
-      "geometric": 0.979,
+      "geometric": 0.981,
       "windows": 125
      }
     },
-    "draws_until_accept_mean": 2.6,
-    "geometric_mean": 2.6,
+    "draws_until_accept_mean": 2.55,
+    "geometric_mean": 2.55,
     "draws_until_accept_p95": 6
    }
   },
@@ -17979,15 +18060,15 @@
    "rules_rev": {
     "L12_opening": {
      "applicable_before": 999,
-     "pass_before": 61.0,
+     "pass_before": 69.2,
      "applicable_after": 999,
-     "pass_after": 90.0
+     "pass_after": 92.2
     },
     "L12_own_window": {
      "applicable_before": 999,
-     "pass_before": 26.1,
+     "pass_before": 56.3,
      "applicable_after": 999,
-     "pass_after": 43.5
+     "pass_after": 74.7
     },
     "L3_egress": {
      "applicable_before": 999,
@@ -18014,26 +18095,27 @@
      "pass_after": 53.1
     }
    },
-   "accept_C_primary": 55.7,
-   "accept_C_area84": 39.7,
-   "accept_C_novel": 8.3,
-   "accept_C_before_correction": 40.1,
+   "accept_C_primary": 57.0,
+   "accept_C_area84": 40.3,
+   "accept_C_novel": 9.3,
+   "accept_C_before_correction": 42.1,
    "accept_C_geo_links": {
-    "before": 33.1,
-    "after": 55.2
+    "before": 34.7,
+    "after": 56.5
    },
-   "accept_C_geo_after": 55.2,
+   "accept_C_geo_after": 56.5,
    "links_not_geometric_pct": 15.7,
    "targeted_actions": {
-    "window_ok": 772,
-    "balcony_door_ok": 28,
-    "window_failed": 126,
-    "egress_door_ok": 781,
+    "window_ok": 595,
+    "window_failed": 113,
+    "egress_door_ok": 774,
     "egress_door_failed": 15,
+    "balcony_door_ok": 19,
     "entrance_ok": 14
    },
-   "plans_edited_by_targeted_correction": 50.7,
+   "plans_edited_by_targeted_correction": 47.0,
    "cost": {
+    "source": "saved file (GPU possibly shared)",
     "gen_seconds_per_1000": 746,
     "acceptance": "C",
     "seconds_per_accepted": 1.3,
@@ -18043,22 +18125,22 @@
    },
    "budget": {
     "acceptance": "C",
-    "p_accept": 0.557,
+    "p_accept": 0.57,
     "B95_geometric": 4,
     "batch_check": {
      "1": {
-      "empirical": 0.557,
-      "geometric": 0.557,
+      "empirical": 0.57,
+      "geometric": 0.57,
       "windows": 1000
      },
      "2": {
-      "empirical": 0.808,
-      "geometric": 0.804,
+      "empirical": 0.82,
+      "geometric": 0.815,
       "windows": 500
      },
      "4": {
       "empirical": 0.972,
-      "geometric": 0.961,
+      "geometric": 0.966,
       "windows": 250
      },
      "8": {
@@ -18067,8 +18149,8 @@
       "windows": 125
      }
     },
-    "draws_until_accept_mean": 1.79,
-    "geometric_mean": 1.8,
+    "draws_until_accept_mean": 1.75,
+    "geometric_mean": 1.75,
     "draws_until_accept_p95": 4
    }
   },
@@ -18279,15 +18361,15 @@
    "rules_rev": {
     "L12_opening": {
      "applicable_before": 1000,
-     "pass_before": 49.0,
+     "pass_before": 63.2,
      "applicable_after": 1000,
-     "pass_after": 88.8
+     "pass_after": 93.9
     },
     "L12_own_window": {
      "applicable_before": 1000,
-     "pass_before": 21.3,
+     "pass_before": 49.4,
      "applicable_after": 1000,
-     "pass_after": 43.0
+     "pass_after": 70.5
     },
     "L3_egress": {
      "applicable_before": 1000,
@@ -18314,66 +18396,72 @@
      "pass_after": 45.5
     }
    },
-   "accept_C_primary": 37.5,
-   "accept_C_area84": 27.2,
-   "accept_C_novel": 12.8,
-   "accept_C_before_correction": 22.6,
+   "accept_C_primary": 38.5,
+   "accept_C_area84": 27.8,
+   "accept_C_novel": 13.7,
+   "accept_C_before_correction": 24.8,
    "accept_C_geo_links": {
-    "before": 15.8,
-    "after": 37.2
+    "before": 16.9,
+    "after": 38.1
    },
-   "accept_C_geo_after": 37.2,
+   "accept_C_geo_after": 38.1,
    "links_not_geometric_pct": 25.6,
    "targeted_actions": {
-    "balcony_door_ok": 44,
-    "window_ok": 886,
-    "egress_door_ok": 1011,
-    "window_failed": 135,
+    "window_ok": 676,
+    "egress_door_ok": 1018,
     "egress_door_failed": 31,
+    "window_failed": 74,
+    "balcony_door_ok": 20,
     "entrance_ok": 25
    },
-   "plans_edited_by_targeted_correction": 66.6,
+   "plans_edited_by_targeted_correction": 60.8,
    "cost": {
-    "gen_seconds_per_1000": 2068,
+    "source": "clean re-measurement (timing_rev)",
+    "gen_seconds_per_1000": 754,
     "acceptance": "C",
-    "seconds_per_accepted": 5.5,
-    "energy_Wh_per_accepted_at_power_limit": 0.38,
+    "seconds_per_candidate": 0.75,
+    "seconds_per_accepted": 2.0,
+    "mean_board_power_W": 164.1,
+    "power_samples": 764,
+    "energy_Wh_run": 34.36,
+    "energy_Wh_per_accepted_measured": 0.089,
     "peak_mem_mb": 1457,
+    "device": "NVIDIA GeForce RTX 3080",
     "sampler": "kv_cache"
    },
    "budget": {
     "acceptance": "C",
-    "p_accept": 0.375,
+    "p_accept": 0.385,
     "B95_geometric": 7,
     "batch_check": {
      "1": {
-      "empirical": 0.375,
-      "geometric": 0.375,
+      "empirical": 0.385,
+      "geometric": 0.385,
       "windows": 1000
      },
      "2": {
-      "empirical": 0.608,
-      "geometric": 0.609,
+      "empirical": 0.62,
+      "geometric": 0.622,
       "windows": 500
      },
      "4": {
-      "empirical": 0.868,
-      "geometric": 0.847,
+      "empirical": 0.872,
+      "geometric": 0.857,
       "windows": 250
      },
      "7": {
       "empirical": 0.972,
-      "geometric": 0.963,
+      "geometric": 0.967,
       "windows": 142
      },
      "8": {
       "empirical": 0.992,
-      "geometric": 0.977,
+      "geometric": 0.98,
       "windows": 125
      }
     },
-    "draws_until_accept_mean": 2.67,
-    "geometric_mean": 2.67,
+    "draws_until_accept_mean": 2.6,
+    "geometric_mean": 2.6,
     "draws_until_accept_p95": 7
    }
   },
@@ -18584,15 +18672,15 @@
    "rules_rev": {
     "L12_opening": {
      "applicable_before": 1000,
-     "pass_before": 63.4,
+     "pass_before": 70.8,
      "applicable_after": 1000,
-     "pass_after": 92.1
+     "pass_after": 92.9
     },
     "L12_own_window": {
      "applicable_before": 1000,
-     "pass_before": 25.2,
+     "pass_before": 54.5,
      "applicable_after": 1000,
-     "pass_after": 39.8
+     "pass_after": 69.7
     },
     "L3_egress": {
      "applicable_before": 1000,
@@ -18619,26 +18707,27 @@
      "pass_after": 53.3
     }
    },
-   "accept_C_primary": 57.7,
-   "accept_C_area84": 43.2,
-   "accept_C_novel": 8.7,
-   "accept_C_before_correction": 41.3,
+   "accept_C_primary": 58.3,
+   "accept_C_area84": 43.6,
+   "accept_C_novel": 9.0,
+   "accept_C_before_correction": 43.4,
    "accept_C_geo_links": {
-    "before": 33.4,
-    "after": 56.9
+    "before": 35.1,
+    "after": 57.5
    },
-   "accept_C_geo_after": 56.9,
+   "accept_C_geo_after": 57.5,
    "links_not_geometric_pct": 14.1,
    "targeted_actions": {
-    "balcony_door_ok": 28,
-    "window_ok": 744,
-    "window_failed": 107,
-    "egress_door_ok": 629,
+    "window_ok": 619,
+    "window_failed": 84,
+    "egress_door_ok": 635,
     "egress_door_failed": 31,
+    "balcony_door_ok": 15,
     "entrance_ok": 19
    },
-   "plans_edited_by_targeted_correction": 50.7,
+   "plans_edited_by_targeted_correction": 47.0,
    "cost": {
+    "source": "saved file (GPU possibly shared)",
     "gen_seconds_per_1000": 759,
     "acceptance": "C",
     "seconds_per_accepted": 1.3,
@@ -18648,22 +18737,22 @@
    },
    "budget": {
     "acceptance": "C",
-    "p_accept": 0.577,
+    "p_accept": 0.583,
     "B95_geometric": 4,
     "batch_check": {
      "1": {
-      "empirical": 0.577,
-      "geometric": 0.577,
+      "empirical": 0.583,
+      "geometric": 0.583,
       "windows": 1000
      },
      "2": {
-      "empirical": 0.814,
-      "geometric": 0.821,
+      "empirical": 0.822,
+      "geometric": 0.826,
       "windows": 500
      },
      "4": {
       "empirical": 0.988,
-      "geometric": 0.968,
+      "geometric": 0.97,
       "windows": 250
      },
      "8": {
@@ -18672,8 +18761,8 @@
       "windows": 125
      }
     },
-    "draws_until_accept_mean": 1.73,
-    "geometric_mean": 1.73,
+    "draws_until_accept_mean": 1.72,
+    "geometric_mean": 1.72,
     "draws_until_accept_p95": 4
    }
   }
@@ -18817,81 +18906,81 @@
    },
    "accept_C_primary": {
     "per_seed": [
-     8.1,
-     9.0,
-     12.1,
-     10.9,
-     5.9
+     9.1,
+     10.8,
+     13.1,
+     12.4,
+     6.7
     ],
-    "mean": 9.2,
-    "sd": 2.4,
+    "mean": 10.4,
+    "sd": 2.6,
     "ci95_t": [
-     6.2,
-     12.2
+     7.2,
+     13.6
     ],
     "k": 5
    },
    "accept_C_area84": {
     "per_seed": [
-     6.7,
-     7.2,
-     10.1,
-     8.1,
-     4.0
+     7.4,
+     8.4,
+     10.7,
+     8.8,
+     4.3
     ],
-    "mean": 7.2,
-    "sd": 2.2,
+    "mean": 7.9,
+    "sd": 2.4,
     "ci95_t": [
-     4.5,
-     10.0
+     5.0,
+     10.8
     ],
     "k": 5
    },
    "accept_C_novel": {
     "per_seed": [
-     5.8,
-     6.1,
      6.8,
-     5.1,
-     4.0
+     7.9,
+     7.7,
+     6.5,
+     4.7
     ],
-    "mean": 5.6,
-    "sd": 1.1,
+    "mean": 6.7,
+    "sd": 1.3,
     "ci95_t": [
-     4.2,
-     6.9
+     5.1,
+     8.3
     ],
     "k": 5
    },
    "accept_C_before_correction": {
     "per_seed": [
-     3.0,
-     2.5,
-     3.9,
-     4.6,
-     1.4
+     3.6,
+     3.4,
+     5.9,
+     5.5,
+     2.6
     ],
-    "mean": 3.1,
-    "sd": 1.2,
+    "mean": 4.2,
+    "sd": 1.4,
     "ci95_t": [
-     1.5,
-     4.6
+     2.4,
+     6.0
     ],
     "k": 5
    },
    "accept_C_geo_after": {
     "per_seed": [
-     7.3,
-     8.4,
-     11.4,
-     10.1,
-     5.5
+     8.7,
+     10.2,
+     12.6,
+     11.8,
+     6.5
     ],
-    "mean": 8.5,
-    "sd": 2.3,
+    "mean": 10.0,
+    "sd": 2.4,
     "ci95_t": [
-     5.7,
-     11.4
+     6.9,
+     13.0
     ],
     "k": 5
    },
@@ -18940,22 +19029,22 @@
     7.4
    ],
    "boot2_accept_C": [
-    7.1,
-    11.3
+    8.2,
+    12.6
    ],
    "accepted_near_copy_share": {
     "per_seed": [
-     28.4,
-     32.2,
-     43.8,
-     53.2,
-     32.2
+     25.3,
+     26.9,
+     41.2,
+     47.6,
+     29.9
     ],
-    "mean": 38.0,
-    "sd": 10.3,
+    "mean": 34.2,
+    "sd": 9.8,
     "ci95_t": [
-     25.2,
-     50.8
+     22.0,
+     46.3
     ],
     "k": 5
    }
@@ -19098,81 +19187,81 @@
    },
    "accept_C_primary": {
     "per_seed": [
-     17.6,
-     17.3,
-     20.4,
-     14.5,
-     18.7
+     19.4,
+     18.8,
+     21.7,
+     15.8,
+     19.5
     ],
-    "mean": 17.7,
-    "sd": 2.2,
+    "mean": 19.0,
+    "sd": 2.1,
     "ci95_t": [
-     15.0,
-     20.4
+     16.4,
+     21.7
     ],
     "k": 5
    },
    "accept_C_area84": {
     "per_seed": [
-     13.3,
-     12.2,
-     14.2,
-     12.0,
-     15.1
+     14.7,
+     13.4,
+     14.8,
+     12.7,
+     15.5
     ],
-    "mean": 13.4,
-    "sd": 1.3,
+    "mean": 14.2,
+    "sd": 1.1,
     "ci95_t": [
-     11.7,
-     15.0
+     12.8,
+     15.6
     ],
     "k": 5
    },
    "accept_C_novel": {
     "per_seed": [
-     8.2,
+     10.0,
+     10.2,
+     10.9,
      8.7,
-     9.7,
-     7.4,
-     9.3
-    ],
-    "mean": 8.7,
-    "sd": 0.9,
-    "ci95_t": [
-     7.5,
      9.8
+    ],
+    "mean": 9.9,
+    "sd": 0.8,
+    "ci95_t": [
+     8.9,
+     10.9
     ],
     "k": 5
    },
    "accept_C_before_correction": {
     "per_seed": [
+     8.7,
      7.3,
-     6.1,
-     7.2,
-     6.4,
-     6.9
+     9.2,
+     7.8,
+     9.5
     ],
-    "mean": 6.8,
-    "sd": 0.5,
+    "mean": 8.5,
+    "sd": 0.9,
     "ci95_t": [
-     6.1,
-     7.4
+     7.3,
+     9.7
     ],
     "k": 5
    },
    "accept_C_geo_after": {
     "per_seed": [
-     16.8,
-     16.8,
      19.0,
-     14.0,
-     17.7
+     18.2,
+     20.5,
+     15.4,
+     18.4
     ],
-    "mean": 16.9,
-    "sd": 1.8,
+    "mean": 18.3,
+    "sd": 1.9,
     "ci95_t": [
-     14.6,
-     19.1
+     16.0,
+     20.6
     ],
     "k": 5
    },
@@ -19221,22 +19310,22 @@
     12.1
    ],
    "boot2_accept_C": [
-    15.6,
-    19.8
+    16.9,
+    21.1
    ],
    "accepted_near_copy_share": {
     "per_seed": [
-     53.4,
-     49.7,
-     52.5,
-     49.0,
-     50.3
+     48.5,
+     45.7,
+     49.8,
+     44.9,
+     49.7
     ],
-    "mean": 51.0,
-    "sd": 1.9,
+    "mean": 47.7,
+    "sd": 2.3,
     "ci95_t": [
-     48.6,
-     53.3
+     44.9,
+     50.5
     ],
     "k": 5
    }
@@ -19379,81 +19468,81 @@
    },
    "accept_C_primary": {
     "per_seed": [
-     39.8,
-     36.3,
-     43.5,
-     38.4,
-     37.5
+     40.7,
+     36.8,
+     44.8,
+     39.2,
+     38.5
     ],
-    "mean": 39.1,
-    "sd": 2.8,
+    "mean": 40.0,
+    "sd": 3.0,
     "ci95_t": [
-     35.7,
-     42.5
+     36.2,
+     43.8
     ],
     "k": 5
    },
    "accept_C_area84": {
     "per_seed": [
-     31.6,
-     25.8,
-     34.0,
-     28.7,
-     27.2
+     31.8,
+     26.2,
+     34.9,
+     29.4,
+     27.8
     ],
-    "mean": 29.5,
-    "sd": 3.3,
+    "mean": 30.0,
+    "sd": 3.4,
     "ci95_t": [
-     25.3,
-     33.6
+     25.8,
+     34.3
     ],
     "k": 5
    },
    "accept_C_novel": {
     "per_seed": [
-     11.4,
-     11.7,
-     15.1,
-     10.7,
-     12.8
+     12.3,
+     12.1,
+     16.3,
+     11.5,
+     13.7
     ],
-    "mean": 12.3,
-    "sd": 1.7,
+    "mean": 13.2,
+    "sd": 1.9,
     "ci95_t": [
-     10.2,
-     14.5
+     10.8,
+     15.6
     ],
     "k": 5
    },
    "accept_C_before_correction": {
     "per_seed": [
-     22.1,
-     21.1,
-     24.2,
-     22.4,
-     22.6
+     23.3,
+     23.0,
+     26.2,
+     23.7,
+     24.8
     ],
-    "mean": 22.5,
-    "sd": 1.1,
+    "mean": 24.2,
+    "sd": 1.3,
     "ci95_t": [
-     21.1,
-     23.9
+     22.6,
+     25.8
     ],
     "k": 5
    },
    "accept_C_geo_after": {
     "per_seed": [
-     39.4,
-     35.7,
-     43.1,
-     38.0,
-     37.2
+     40.2,
+     36.2,
+     44.4,
+     38.6,
+     38.1
     ],
-    "mean": 38.7,
-    "sd": 2.8,
+    "mean": 39.5,
+    "sd": 3.1,
     "ci95_t": [
-     35.2,
-     42.2
+     35.7,
+     43.3
     ],
     "k": 5
    },
@@ -19502,22 +19591,22 @@
     24.8
    ],
    "boot2_accept_C": [
-    36.7,
-    41.7
+    37.3,
+    42.7
    ],
    "accepted_near_copy_share": {
     "per_seed": [
-     71.4,
-     67.8,
-     65.3,
-     72.1,
-     65.9
+     69.8,
+     67.1,
+     63.6,
+     70.7,
+     64.4
     ],
-    "mean": 68.5,
+    "mean": 67.1,
     "sd": 3.1,
     "ci95_t": [
-     64.6,
-     72.4
+     63.2,
+     71.0
     ],
     "k": 5
    }
@@ -19660,81 +19749,81 @@
    },
    "accept_C_primary": {
     "per_seed": [
-     48.8,
-     46.0,
-     52.5,
-     40.7,
-     43.4
+     50.4,
+     47.3,
+     54.2,
+     42.9,
+     45.0
     ],
-    "mean": 46.3,
-    "sd": 4.6,
+    "mean": 48.0,
+    "sd": 4.5,
     "ci95_t": [
-     40.6,
-     52.0
+     42.4,
+     53.5
     ],
     "k": 5
    },
    "accept_C_area84": {
     "per_seed": [
-     35.7,
-     33.9,
-     38.4,
-     28.2,
-     31.3
+     36.6,
+     34.6,
+     39.3,
+     29.3,
+     32.3
     ],
-    "mean": 33.5,
+    "mean": 34.4,
     "sd": 3.9,
     "ci95_t": [
-     28.6,
-     38.4
+     29.6,
+     39.2
     ],
     "k": 5
    },
    "accept_C_novel": {
     "per_seed": [
-     12.5,
-     12.3,
-     11.9,
-     10.5,
-     9.0
+     13.6,
+     13.5,
+     13.5,
+     12.4,
+     10.2
     ],
-    "mean": 11.2,
+    "mean": 12.6,
     "sd": 1.5,
     "ci95_t": [
-     9.4,
-     13.1
+     10.8,
+     14.4
     ],
     "k": 5
    },
    "accept_C_before_correction": {
     "per_seed": [
-     26.7,
-     23.1,
-     29.8,
-     20.1,
-     23.5
+     31.6,
+     27.8,
+     35.5,
+     24.5,
+     29.1
     ],
-    "mean": 24.6,
-    "sd": 3.7,
+    "mean": 29.7,
+    "sd": 4.1,
     "ci95_t": [
-     20.0,
-     29.2
+     24.6,
+     34.8
     ],
     "k": 5
    },
    "accept_C_geo_after": {
     "per_seed": [
-     46.8,
-     43.6,
-     50.0,
-     39.4,
-     41.7
+     48.5,
+     45.1,
+     51.9,
+     41.4,
+     43.7
     ],
-    "mean": 44.3,
-    "sd": 4.2,
+    "mean": 46.1,
+    "sd": 4.1,
     "ci95_t": [
-     39.1,
-     49.5
+     41.0,
+     51.2
     ],
     "k": 5
    },
@@ -19783,22 +19872,22 @@
     27.4
    ],
    "boot2_accept_C": [
-    42.3,
-    50.1
+    44.1,
+    51.8
    ],
    "accepted_near_copy_share": {
     "per_seed": [
-     74.4,
-     73.3,
-     77.3,
-     74.2,
-     79.3
+     73.0,
+     71.5,
+     75.1,
+     71.1,
+     77.3
     ],
-    "mean": 75.7,
-    "sd": 2.5,
+    "mean": 73.6,
+    "sd": 2.6,
     "ci95_t": [
-     72.6,
-     78.8
+     70.4,
+     76.8
     ],
     "k": 5
    }
@@ -19941,81 +20030,81 @@
    },
    "accept_C_primary": {
     "per_seed": [
-     59.4,
      60.8,
-     59.6,
-     55.7,
-     57.7
+     62.0,
+     60.3,
+     57.0,
+     58.3
     ],
-    "mean": 58.6,
+    "mean": 59.7,
     "sd": 2.0,
     "ci95_t": [
-     56.2,
-     61.1
+     57.2,
+     62.2
     ],
     "k": 5
    },
    "accept_C_area84": {
     "per_seed": [
-     42.0,
-     43.5,
-     42.0,
-     39.7,
-     43.2
+     42.5,
+     44.3,
+     42.3,
+     40.3,
+     43.6
     ],
-    "mean": 42.1,
+    "mean": 42.6,
     "sd": 1.5,
     "ci95_t": [
-     40.2,
-     43.9
+     40.7,
+     44.5
     ],
     "k": 5
    },
    "accept_C_novel": {
     "per_seed": [
-     10.8,
-     11.7,
-     10.8,
-     8.3,
-     8.7
+     12.0,
+     12.5,
+     11.2,
+     9.3,
+     9.0
     ],
-    "mean": 10.1,
-    "sd": 1.5,
+    "mean": 10.8,
+    "sd": 1.6,
     "ci95_t": [
-     8.2,
-     11.9
+     8.8,
+     12.8
     ],
     "k": 5
    },
    "accept_C_before_correction": {
     "per_seed": [
-     39.6,
-     41.8,
-     41.5,
-     40.1,
-     41.3
+     41.3,
+     43.9,
+     43.7,
+     42.1,
+     43.4
     ],
-    "mean": 40.9,
-    "sd": 1.0,
+    "mean": 42.9,
+    "sd": 1.1,
     "ci95_t": [
-     39.7,
-     42.0
+     41.5,
+     44.3
     ],
     "k": 5
    },
    "accept_C_geo_after": {
     "per_seed": [
-     58.3,
-     60.1,
-     58.4,
-     55.2,
-     56.9
+     59.8,
+     61.4,
+     59.1,
+     56.5,
+     57.5
     ],
-    "mean": 57.8,
-    "sd": 1.8,
+    "mean": 58.9,
+    "sd": 1.9,
     "ci95_t": [
-     55.5,
-     60.1
+     56.5,
+     61.2
     ],
     "k": 5
    },
@@ -20064,22 +20153,22 @@
     33.2
    ],
    "boot2_accept_C": [
-    56.3,
-    60.8
+    57.3,
+    61.9
    ],
    "accepted_near_copy_share": {
     "per_seed": [
-     81.8,
-     80.8,
-     81.9,
-     85.1,
-     84.9
+     80.3,
+     79.8,
+     81.4,
+     83.7,
+     84.6
     ],
-    "mean": 82.9,
-    "sd": 2.0,
+    "mean": 82.0,
+    "sd": 2.1,
     "ci95_t": [
-     80.4,
-     85.4
+     79.4,
+     84.5
     ],
     "k": 5
    }
@@ -20168,33 +20257,33 @@
   },
   "accept_C_primary": {
    "per_seed": [
+    31.6,
+    26.0,
     31.7,
-    27.3,
-    31.4,
-    27.5,
-    31.6
+    26.8,
+    31.8
    ],
-   "mean": 29.9,
-   "sd": 2.3,
+   "mean": 29.6,
+   "sd": 2.9,
    "ci95_t": [
-    27.1,
-    32.7
+    26.0,
+    33.2
    ],
    "k": 5
   },
   "accept_C_novel": {
    "per_seed": [
-    5.6,
-    5.6,
-    8.3,
-    5.6,
-    8.8
+    5.5,
+    4.2,
+    8.6,
+    5.0,
+    9.0
    ],
-   "mean": 6.8,
-   "sd": 1.6,
+   "mean": 6.5,
+   "sd": 2.2,
    "ci95_t": [
-    4.8,
-    8.8
+    3.7,
+    9.2
    ],
    "k": 5
   },
@@ -20216,7 +20305,7 @@
   },
   "boot2_paired_accept_C": {
    "ci95": [
-    27.3,
+    26.5,
     32.5
    ],
    "share_positive": 1.0,
@@ -20249,33 +20338,33 @@
   },
   "accept_C_primary": {
    "per_seed": [
-    10.6,
-    14.8,
-    7.1,
-    15.0,
-    14.3
+    10.4,
+    14.7,
+    6.1,
+    14.1,
+    13.3
    ],
-   "mean": 12.4,
-   "sd": 3.4,
+   "mean": 11.7,
+   "sd": 3.5,
    "ci95_t": [
-    8.1,
-    16.6
+    7.3,
+    16.1
    ],
    "k": 5
   },
   "accept_C_novel": {
    "per_seed": [
-    -1.7,
-    -0.6,
-    -1.1,
-    -2.2,
-    -0.3
+    -1.6,
+    -1.0,
+    -2.3,
+    -3.1,
+    -1.2
    ],
-   "mean": -1.2,
-   "sd": 0.8,
+   "mean": -1.8,
+   "sd": 0.9,
    "ci95_t": [
-    -2.1,
-    -0.2
+    -2.9,
+    -0.8
    ],
    "k": 5
   },
@@ -20370,33 +20459,33 @@
   },
   "accept_C_primary": {
    "per_seed": [
-    22.2,
-    19.0,
+    21.3,
+    18.0,
     23.1,
-    23.9,
-    18.8
+    23.4,
+    19.0
    ],
-   "mean": 21.4,
+   "mean": 21.0,
    "sd": 2.4,
    "ci95_t": [
-    18.5,
-    24.3
+    18.0,
+    24.0
    ],
    "k": 5
   },
   "accept_C_novel": {
    "per_seed": [
-    3.2,
-    3.0,
+    2.3,
+    1.9,
     5.4,
-    3.3,
-    3.5
+    2.8,
+    3.9
    ],
-   "mean": 3.7,
-   "sd": 1.0,
+   "mean": 3.3,
+   "sd": 1.4,
    "ci95_t": [
-    2.5,
-    4.9
+    1.5,
+    5.0
    ],
    "k": 5
   },
@@ -20410,8 +20499,8 @@
   },
   "boot2_paired_accept_C": {
    "ci95": [
-    18.6,
-    24.0
+    18.2,
+    23.6
    ],
    "share_positive": 1.0,
    "k": 5
@@ -20443,49 +20532,49 @@
   },
   "accept_C_primary": {
    "per_seed": [
-    19.6,
-    24.5,
-    16.1,
-    17.3,
-    20.2
-   ],
-   "mean": 19.5,
-   "sd": 3.2,
-   "ci95_t": [
+    20.1,
+    25.2,
     15.5,
-    23.6
+    17.8,
+    19.8
+   ],
+   "mean": 19.7,
+   "sd": 3.6,
+   "ci95_t": [
+    15.2,
+    24.1
    ],
    "k": 5
   },
   "accept_C_novel": {
    "per_seed": [
-    -0.6,
-    0.0,
-    -4.3,
-    -2.4,
-    -4.1
+    -0.3,
+    0.4,
+    -5.1,
+    -2.2,
+    -4.7
    ],
-   "mean": -2.3,
-   "sd": 2.0,
+   "mean": -2.4,
+   "sd": 2.5,
    "ci95_t": [
-    -4.7,
-    0.2
+    -5.5,
+    0.7
    ],
    "k": 5
   },
   "accepted_near_copy_share": {
    "per_seed": [
     10.5,
+    12.7,
+    17.8,
     13.0,
-    16.6,
-    13.0,
-    19.1
+    20.1
    ],
-   "mean": 14.4,
-   "sd": 3.4,
+   "mean": 14.8,
+   "sd": 4.0,
    "ci95_t": [
-    10.2,
-    18.6
+    9.9,
+    19.8
    ],
    "k": 5
   },
