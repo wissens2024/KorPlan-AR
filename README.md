@@ -10,9 +10,12 @@ eligible opening and circulation violations are corrected locally, and other fai
 > Clean-room implementation; no third-party generator source code is reused.
 
 This repository has been public since 7 December 2026. Releases: `v1.0-buildings` and `v1.0.1-buildings` belong to the
-original submission; `rev1-buildings` and `rev1.1-buildings` (this version) belong to the revised manuscript, rev1.1
-with the changes of 21 December 2026 listed under [What changed](#what-changed).
+original submission; `rev1-buildings`, `rev1.1-buildings` and `rev1.2-buildings` (this version) belong to the revised
+manuscript. rev1.1 has the changes of 21 December 2026 listed under [What changed](#what-changed); rev1.2 adds the
+results of the final revised manuscript ([Final revised manuscript (rev1.2)](#final-revised-manuscript-rev12)).
 
+* [Final revised manuscript (rev1.2)](#final-revised-manuscript-rev12): final partitions, acceptance definition and
+  result files
 * [Revised manuscript (rev1)](#revised-manuscript-rev1): layout-grouped split, revised rule profile, controls
 * [Original submission (v1.0)](#original-submission-v10): the three reproduction levels of the submitted version
 * [Data](#data) · [Contents](#contents) · [License](#license)
@@ -24,6 +27,47 @@ python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt          # a GPU build of PyTorch is needed only for generation and training
 export PYTHONPATH=src
 ```
+
+## Final revised manuscript (rev1.2)
+
+The numbers of the final revised manuscript are in `results_final/`. Two definitions changed after rev1.1:
+
+* **Partitions.** Automatic parsing can read identical drawings into different room geometries, which the IoU
+  criterion of the layout-grouped split does not link. Validation plans with an identical drawing in the training
+  partition (150) and evaluation plans with one in the training or validation partition (140) are therefore also
+  removed. The split has 1,889 training, 342 validation and 132 evaluation plans
+  (`data/splits/korean_grouped_train.txt`, `korean_grouped_val_final.txt`, `korean_grouped_test_final.txt`; counts in
+  `data/splits/grouped_split_final_summary.json`). The training partition is unchanged.
+* **Acceptance.** A candidate is accepted when it is geometrically valid and passes a layout check (room overlap
+  below 0.05 and no room with at least 95% of its area inside another room), and its corrected version passes opening
+  presence (L12) and entrance reachability (L3) and is again geometrically valid and passes the layout check
+  (Equation (9) of the manuscript).
+
+| Result in the final revised manuscript | File in `results_final/` |
+|---|---|
+| Generated plans: acceptance, rule pass rates before and after correction, sampling budgets, per-seed values, sampling settings, edge-intersection mask (Abstract; Tables 6, 7, 9, 10, C1, D1, D2, E2) | `bna_gen_final.json`, `numbers_rev_final.json` (readable summary: `numbers_rev_final.md`), `step2_values.json`, `small_data_c9.json` |
+| Real plans as the reference (Tables 5, 7, 9, 10) | `bna_real_final.json`; rule pass rates by assumed dwelling area: `rules_gt_val_na.json`; plans with diagonal edges: `rectify_real_na.json`; positions of the kept plans in the validation and evaluation corpora: `keep_line_idx.json` |
+| Layout check: rooms lying inside another room | `nested_rev.json` |
+| Corrected plans checked again (Equation (9)); plans edited by correction | `final_recheck2.json`, `edited_c9.json`, `submitted_edits_gt_val_na.json` |
+| Doors added by correction, by room-type pair (Section 4.4.3) | `doorpairs/` |
+| Wall that carries the windows credited by the opening-presence check | `winside/` |
+| Connectivity of the target plans before snapping and as serialized (Table 8, Section 4.4.2) | `connectivity_presnap_val_na.json`, `snap_shift_na.json`, `snap_gap.json`, `gaps_na.log` |
+| Negative control (Table E1) | `conn_negative_control_na.json` |
+| Descriptive statistics and the source of the room annotations (Table A2) | `descriptive_stats_na.json`, `prov_c9.json` |
+| Similarity to the training plans and distinct layouts (Table 7) | `nov_val_na.json`, `step2_distinct.json`, `item3_distinct.json` |
+| Batches that contain an accepted plan against the prediction; runs test | `item4_batches.json`, `runs_test_final.json` |
+| Area checks L4–L6 under assumed dwelling areas | `item2_l4l6.json` |
+| Verification and correction time on one CPU core | `cpu_time_final.json`, `cpu_time_final2.json` |
+| Plans excluded at serialization; rooms lost to snapping | `serial_excl_c11.json`, `collapse_decodable.json`, `collapse_na.json` |
+
+Results that did not change after rev1.1 (geometric validity of the generated plans, transfer controls, learning
+curves, the CubiCasa5K calibration and the detector accuracy) remain in `results_rev/`.
+
+`results_final/scripts/` contains scripts that produced these files, as they were run. They read the token corpora,
+generated samples and checkpoints from absolute paths of the authors' environment, none of which are distributed (see
+[Data](#data)), and the two run scripts also call analyses that are not part of this repository; they are provided as
+a record of the computation. The result files contain rates, counts, per-plan pass flags and plan identifiers, and no
+plan geometry or token sequences.
 
 ## Revised manuscript (rev1)
 
@@ -103,7 +147,7 @@ the commands for the evaluation plans are in `scripts/rerun_accept_1221.sh`.
 
 ```bash
 # token corpora in data/staging/ (tokens_korean_gated_dedup, tokens_rplan) and R checkpoints of the original
-# submission (epochs 10, 20, 40, 80) in ckpts/, all on request; run in a fresh clone, the workers write to results_rev/
+# submission (epochs 10, 20, 40, 80) in ckpts/ (not distributed, see Data); run in a fresh clone, the workers write to results_rev/
 python scripts/build_grouped_tokens.py        # -> data/staging/tokens_korean_gated_grouped
 python scripts/build_shuffled_rplan.py        # -> data/staging/tokens_rplan_cornershuf (control)
 python scripts/build_rplan_subset_rev.py      # -> data/staging/tokens_rplan_sub10 (control)
@@ -166,22 +210,23 @@ Level 2 or Level 3 re-run of the original submission, check out tag `v1.0.1-buil
 
 | Level | What you need | What it reproduces | Time (one RTX 3080, 10 GB) |
 |---|---|---|---|
-| **1. No data** | this repository, CPU | every number in the paper (53 values) recomputed from the released evaluation tallies; Figures 2 and 3 re-rendered; code tests | about 5 minutes |
-| **2. Checkpoints** | GPU + trained checkpoints (on request) | evaluation re-run for Tables 5–8, the relation to the training data and the deduplication experiment, compared automatically with `results/` | about 30 minutes per model for Table 5; about 1–1.5 hours each for acceptance and the training-data analysis |
-| **3. Token corpora** | GPU + token corpora (on request) | everything from training onwards with `scripts/reproduce.sh` | R about 8.4 h; K and RK about 3.2 h each per seed; about 2 days in total with three seeds and the deduplicated set |
+| **1. No data** | this repository, CPU | every number in the paper (53 values) recomputed from the released evaluation tallies; code tests | about 5 minutes |
+| **2. Checkpoints** | GPU + trained checkpoints (not distributed, see [Data](#data)) | evaluation re-run for Tables 5–8, the relation to the training data and the deduplication experiment, compared automatically with `results/` | about 30 minutes per model for Table 5; about 1–1.5 hours each for acceptance and the training-data analysis |
+| **3. Token corpora** | GPU + token corpora (not distributed, see [Data](#data)) | everything from training onwards with `scripts/reproduce.sh` | R about 8.4 h; K and RK about 3.2 h each per seed; about 2 days in total with three seeds and the deduplicated set |
 
 ### Level 1 — no data (CPU)
 
 ```bash
 python scripts/paper_numbers.py           # expected last line: "53/53 values match the paper"
-python tests/test_smoke.py                # expected: five "passed ..." lines
-python scripts/make_figures.py --render-only   # writes results/figures/Figure2.png and Figure3.png
+python tests/test_smoke.py                # expected: four "passed ..." lines
 ```
 
 `results/` contains the raw tallies written by the evaluation scripts (counts per criterion for each model and seed,
 per-sample similarity values, rule pass counts), from which every rate, confidence interval, test statistic and
-mean ± standard deviation in the paper is recomputed. Figures 2 and 3 are rendered from the plans stored in
-`results/figures/` (selection rule: see the figure captions and `scripts/make_figures.py`).
+mean ± standard deviation in the paper is recomputed. The plan files from which Figures 2 and 3 of the original
+submission were rendered (`results/figures/fig2_plans.json`, `fig3_correction.json`) were removed in rev1.2, because
+the data provider does not permit sharing data derived from the AI-Hub drawings; `scripts/make_figures.py` documents
+the selection rule, and its `--render-only` mode needs those files.
 
 ### Level 2 — re-run the evaluation from the checkpoints
 
@@ -255,23 +300,22 @@ their providers under their terms of use.
 * `data/splits/korean_dedup_train.txt` — the 2324-plan deduplicated training set (one plan per group of repeated
   drawings, excluding groups with a copy in the validation or evaluation partition).
 * `data/splits/korean_grouped_train.txt`, `korean_grouped_test.txt` — the 1889-plan training and 272-plan evaluation
-  partitions of the layout-grouped split of the revised manuscript (validation partition: `korean_val.txt`);
+  partitions of the layout-grouped split of rev1 and rev1.1 (validation partition: `korean_val.txt`);
   construction summary in `data/splits/grouped_split_report.json` (`heldout_grouping`: the 269 evaluation plans
   removed).
+* `data/splits/korean_grouped_val_final.txt`, `korean_grouped_test_final.txt` — the 342-plan validation and 132-plan
+  evaluation partitions of the final revised manuscript (training partition: `korean_grouped_train.txt`); counts in
+  `data/splits/grouped_split_final_summary.json`.
 * `data/splits/rplan_{train,val,test}.txt` — the 72555 / 4104 / 4070 RPLAN plans.
 * `data/splits/rplan_excluded.csv` — the 59 RPLAN records not in the serialized corpus (20 with a room disconnected
   from the rest of the plan, 39 skipped by the converter version used at the time), with the partition they belong to.
 * `data/vocab/` — the 520-token vocabulary.
 
-The vector graphs derived from the AI-Hub drawings, the token corpora and the trained checkpoints will be released
-subject to the approval of the National Information Society Agency (NIA), requested on 19 December 2026. Until then
-they are **available on request** from the corresponding author (jaewan.park@ssu.ac.kr), for research use and subject
-to the providers' terms (requesters confirm that they may use the AI-Hub and RPLAN data):
-
-* token corpora used in the paper: target (serialized, and before coordinate snapping), deduplicated and
-  layout-grouped target sets, and RPLAN;
-* trained checkpoints (about 0.9 GB each): R, K and RK for seeds 42–44 and K and RK trained on the deduplicated set
-  (original submission); K and RK on the layout-grouped split for seeds 42–46 and the control runs (revision).
+The AI-Hub terms of use do not permit the release, sharing or redistribution of data derived from the AI-Hub
+drawings. The vector graphs, the token corpora and generated samples are therefore not distributed, also not on
+request. The trained checkpoints are not released either, because the models can reproduce training layouts.
+Reproduction levels 2 and 3 in the sections above describe how the results were computed; they cannot be re-run without
+these files. Level 1 (recomputation from the released result files) needs no data.
 
 `scripts/build_token_dataset.py` serializes typed vector graphs into token corpora (`--grid 128 --max-rooms 25`;
 the partition is a deterministic hash of the plan identifier). The conversion of the AI-Hub drawings into typed
@@ -290,8 +334,9 @@ the paper's token sequences exactly, although the partitions are identical.
 | `src/plan2graph/adapters/` | CubiCasa5K adapter (connectivity calibration on a second dataset) |
 | `scripts/` | serialization, training, evaluation, figures, verification |
 | `scripts/*_rev.py`, `gen_save.py`, `kvgen.py`, `xmask.py`, `eval_saved.py`, `novelty_saved.py`, `accept_saved.py`, `rules_rev.py`, `build_grouped_tokens.py`, `build_shuffled_rplan.py`, `rev_env.sh`, `rev_worker*.sh`, `*_rev.sh`, `rerun_*_1221.sh` | experiments of the revised manuscript |
-| `results/` | evaluation tallies behind the numbers of the original submission; plans used in its Figures 2 and 3 |
+| `results/` | evaluation tallies behind the numbers of the original submission |
 | `results_rev/` | results of the revised manuscript: summaries, rule and calibration results, job list, logs |
+| `results_final/` | results of the final revised manuscript (final partitions and acceptance definition), with the scripts as run |
 | `data/` | vocabulary and partition identifiers |
 | `legal/` | rule records: statute articles and Korea Law Information Center serial numbers (MST), cached statute texts |
 | `tests/` | data-free tests |

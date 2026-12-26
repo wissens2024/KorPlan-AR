@@ -1,0 +1,27 @@
+{
+ "tol_cells": 3.5,
+ "n_plans": 342,
+ "n_corners": 25989,
+ "corner_shift_cells_euclid": {
+  "mean": 2.08,
+  "median": 2.0,
+  "p95": 5.1,
+  "p99": 8.06,
+  "max": 15.03
+ },
+ "corner_shift_cells_per_axis_max": {
+  "median": 2.0,
+  "p95": 5.0,
+  "p99": 8.0,
+  "max": 15.0,
+  "share_zero": 11.5,
+  "share_le_2": 75.5,
+  "share_le_3.5": 87.9
+ },
+ "plan_max_shift_cells": {
+  "median": 5.0,
+  "p95": 10.39,
+  "max": 15.03
+ },
+ "note": "1 cell = 1/128 of the plan's longer side (about 0.12 m for a 15 m plan)"
+}

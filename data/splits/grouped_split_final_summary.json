@@ -1,0 +1,27 @@
+{
+ "n_train": 1889,
+ "n_val": 492,
+ "n_test": 272,
+ "val_vs_train": 150,
+ "test_vs_train": 88,
+ "test_vs_val": 92,
+ "test_vs_train_and_val": 40,
+ "val_drop": 150,
+ "test_drop": 140,
+ "val_keep": 342,
+ "test_keep": 132,
+ "test_keep_sharing_with_kept_val": 0,
+ "undecodable_val_plan_kept": true,
+ "aspect_val_all": {
+  "n": 492,
+  "W_med": 13.29275937395401,
+  "H_med": 10.217293720240894,
+  "ratio": 1.30100589626982
+ },
+ "aspect_val_keep": {
+  "n": 342,
+  "W_med": 13.321934356837147,
+  "H_med": 10.217293720240894,
+  "ratio": 1.3038613473982672
+ }
+}

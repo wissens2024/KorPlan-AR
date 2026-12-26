@@ -1,0 +1,16 @@
+{
+ "source": "/home/ju/rev_docx/meas_bna/tok/val.jsonl",
+ "n": 342,
+ "decoded": 341,
+ "successful_edits": 2124,
+ "failed_actions": 76,
+ "errors": 0,
+ "plans_edited": 341,
+ "plans_edited_pct_of_decoded": 100.0,
+ "successful_by_kind": {
+  "door_or_other": 1719,
+  "window": 405
+ },
+ "legacy_sum_len_actions_trunc20": 2195,
+ "all_submitted_checks_after_pct_of_decoded": 49.3
+}

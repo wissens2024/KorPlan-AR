@@ -1,0 +1,67 @@
+{
+ "K80": {
+  "run": "korplan_ar_k_grp_s42_ep80",
+  "valid": {
+   "n": 92,
+   "distinct_layouts_label_open": 89,
+   "distinct_graphs": 92
+  },
+  "valid_and_layout": {
+   "n": 27,
+   "distinct_layouts_label_open": 24,
+   "distinct_graphs": 27
+  }
+ },
+ "K100": {
+  "run": "korplan_ar_k_grp_s42_ep100",
+  "valid": {
+   "n": 202,
+   "distinct_layouts_label_open": 195,
+   "distinct_graphs": 202
+  },
+  "valid_and_layout": {
+   "n": 104,
+   "distinct_layouts_label_open": 98,
+   "distinct_graphs": 104
+  }
+ },
+ "RK100": {
+  "run": "korplan_ar_rk_grp_s42_ep180",
+  "valid": {
+   "n": 420,
+   "distinct_layouts_label_open": 361,
+   "distinct_graphs": 404
+  },
+  "valid_and_layout": {
+   "n": 281,
+   "distinct_layouts_label_open": 234,
+   "distinct_graphs": 266
+  }
+ },
+ "K300": {
+  "run": "korplan_ar_k_grp_s42_long_ep300",
+  "valid": {
+   "n": 530,
+   "distinct_layouts_label_open": 436,
+   "distinct_graphs": 499
+  },
+  "valid_and_layout": {
+   "n": 404,
+   "distinct_layouts_label_open": 321,
+   "distinct_graphs": 374
+  }
+ },
+ "RK300": {
+  "run": "korplan_ar_rk_grp_s42_long_ep380",
+  "valid": {
+   "n": 634,
+   "distinct_layouts_label_open": 511,
+   "distinct_graphs": 565
+  },
+  "valid_and_layout": {
+   "n": 511,
+   "distinct_layouts_label_open": 400,
+   "distinct_graphs": 444
+  }
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "n_plans_serialized": 342,
+ "n_plans_common": 342,
+ "rooms_pre_snap": 4944,
+ "rooms_lost": 62,
+ "rooms_lost_pct": 1.3,
+ "plans_with_lost_room": 36,
+ "rooms_gained": 0,
+ "lost_by_role": {
+  "기타": 16,
+  "복도": 16,
+  "침실": 11,
+  "발코니": 5,
+  "화장실": 4,
+  "실외기실": 2,
+  "전실": 2,
+  "드레스룸": 2,
+  "펜트리": 1,
+  "거실": 1,
+  "주방": 1,
+  "현관": 1
+ }
+}

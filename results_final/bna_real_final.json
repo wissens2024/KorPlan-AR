@@ -1,0 +1,536 @@
+{
+ "definition": {
+  "split_na": "/home/ju/rev_docx/split_na/ids.json",
+  "B": "overlap < 0.05 and no nested room (nested_rev.json gt)"
+ },
+ "reproduced_full": {
+  "val": {
+   "n_partition": 492,
+   "n_decodable": 491,
+   "wilson_max_halfwidth": 4.4,
+   "table5": {
+    "conn0": 86.8,
+    "conn2": 90.2,
+    "door_conn": 98.0,
+    "selfint_free": 100.0,
+    "overlap_pass": 100.0,
+    "geo_clean": 99.2,
+    "drawable2": 89.4,
+    "drawable0": 85.9,
+    "drawable2_count": 439
+   },
+   "nested_plans": 8,
+   "overlap_max": 0.0192,
+   "overlap_ge_0.05": 0,
+   "before_rev": {
+    "L12": 85.3,
+    "L3": 98.0,
+    "C_old": 74.5,
+    "C_B_count": 363,
+    "C_B": 73.9
+   },
+   "after_rev": {
+    "L12": 98.4,
+    "L3": 99.8,
+    "C_old": 87.6,
+    "C_B_count": 423,
+    "C_B": 86.2
+   },
+   "before_rev_geo": {
+    "L12": 76.2,
+    "L3": 72.7,
+    "C_old": 55.2,
+    "C_B_count": 268,
+    "C_B": 54.6
+   },
+   "after_rev_geo": {
+    "L12": 98.4,
+    "L3": 88.0,
+    "C_old": 85.5,
+    "C_B_count": 413,
+    "C_B": 84.1
+   },
+   "correction": {
+    "plans_edited": 82,
+    "plans_edited_pct": 16.7,
+    "edits_total": 211
+   },
+   "table10_B": {
+    "k": 423,
+    "n": 491,
+    "rate": 86.2,
+    "wilson": [
+     82.8,
+     88.9
+    ],
+    "ED_B95": [
+     1.2,
+     2
+    ]
+   },
+   "table10_old": {
+    "k": 430,
+    "n": 491,
+    "rate": 87.6,
+    "wilson": [
+     84.4,
+     90.2
+    ],
+    "ED_B95": [
+     1.1,
+     2
+    ]
+   },
+   "v10_before": {
+    "L1_daylight_window": {
+     "applicable": 491,
+     "pass_pct": 54.8
+    },
+    "L2_ventilation_window": {
+     "applicable": 491,
+     "pass_pct": 54.8
+    },
+    "L3_egress_reachable": {
+     "applicable": 491,
+     "pass_pct": 0.0
+    }
+   },
+   "refuge_applicable": 51,
+   "thresholds": {
+    "span_p99": 9.14,
+    "span_ge10_pct": 0.8,
+    "fill_p10": 0.67,
+    "convex_p10": 0.78,
+    "fill_p10_raw": 0.671,
+    "convex_p10_raw": 0.781,
+    "fill_lt060_pct": 0.0,
+    "convex_lt070_pct": 0.0
+   },
+   "seq_len": {
+    "n": 492,
+    "mean": 338.7,
+    "median": 349.0,
+    "min": 81,
+    "max": 501
+   },
+   "rooms_detected": {
+    "n": 492,
+    "detected": 83,
+    "missing": 0,
+    "pct": 16.9
+   },
+   "area": {
+    "59": {
+     "C_old": 9.4,
+     "C_B": 9.4
+    },
+    "74": {
+     "C_old": 32.2,
+     "C_B": 32.2
+    },
+    "84": {
+     "C_old": 50.5,
+     "C_B": 50.3
+    },
+    "101": {
+     "C_old": 73.9,
+     "C_B": 72.9
+    },
+    "114": {
+     "C_old": 82.1,
+     "C_B": 80.9
+    }
+   }
+  },
+  "test": {
+   "n_partition": 272,
+   "n_decodable": 272,
+   "wilson_max_halfwidth": 5.9,
+   "table5": {
+    "conn0": 88.2,
+    "conn2": 94.1,
+    "door_conn": 98.2,
+    "selfint_free": 100.0,
+    "overlap_pass": 100.0,
+    "geo_clean": 98.2,
+    "drawable2": 92.3,
+    "drawable0": 86.4,
+    "drawable2_count": 251
+   },
+   "nested_plans": 4,
+   "overlap_max": 0.041,
+   "overlap_ge_0.05": 0,
+   "before_rev": {
+    "L12": 83.5,
+    "L3": 98.2,
+    "C_old": 75.0,
+    "C_B_count": 202,
+    "C_B": 74.3
+   },
+   "after_rev": {
+    "L12": 95.6,
+    "L3": 100.0,
+    "C_old": 88.2,
+    "C_B_count": 236,
+    "C_B": 86.8
+   },
+   "before_rev_geo": {
+    "L12": 74.6,
+    "L3": 77.6,
+    "C_old": 57.0,
+    "C_B_count": 153,
+    "C_B": 56.2
+   },
+   "after_rev_geo": {
+    "L12": 95.6,
+    "L3": 93.0,
+    "C_old": 87.1,
+    "C_B_count": 233,
+    "C_B": 85.7
+   },
+   "correction": {
+    "plans_edited": 50,
+    "plans_edited_pct": 18.4,
+    "edits_total": 117
+   },
+   "table10_B": {
+    "k": 236,
+    "n": 272,
+    "rate": 86.8,
+    "wilson": [
+     82.2,
+     90.3
+    ],
+    "ED_B95": [
+     1.2,
+     2
+    ]
+   },
+   "table10_old": {
+    "k": 240,
+    "n": 272,
+    "rate": 88.2,
+    "wilson": [
+     83.9,
+     91.5
+    ],
+    "ED_B95": [
+     1.1,
+     2
+    ]
+   },
+   "v10_before": {
+    "L1_daylight_window": {
+     "applicable": 272,
+     "pass_pct": 50.0
+    },
+    "L2_ventilation_window": {
+     "applicable": 272,
+     "pass_pct": 50.0
+    },
+    "L3_egress_reachable": {
+     "applicable": 272,
+     "pass_pct": 0.0
+    }
+   },
+   "refuge_applicable": 23,
+   "thresholds": {
+    "span_p99": 10.49,
+    "span_ge10_pct": 1.8,
+    "fill_p10": 0.71,
+    "convex_p10": 0.82,
+    "fill_p10_raw": 0.715,
+    "convex_p10_raw": 0.8155,
+    "fill_lt060_pct": 0.0,
+    "convex_lt070_pct": 0.0
+   },
+   "seq_len": {
+    "n": 272,
+    "mean": 333.0,
+    "median": 341.0,
+    "min": 169,
+    "max": 503
+   },
+   "rooms_detected": {
+    "n": 272,
+    "detected": 62,
+    "missing": 0,
+    "pct": 22.8
+   }
+  }
+ },
+ "val_na": {
+  "n_partition": 342,
+  "n_decodable": 341,
+  "wilson_max_halfwidth": 5.3,
+  "table5": {
+   "conn0": 91.5,
+   "conn2": 95.0,
+   "door_conn": 98.2,
+   "selfint_free": 100.0,
+   "overlap_pass": 100.0,
+   "geo_clean": 98.8,
+   "drawable2": 93.8,
+   "drawable0": 90.3,
+   "drawable2_count": 320
+  },
+  "nested_plans": 3,
+  "overlap_max": 0.0132,
+  "overlap_ge_0.05": 0,
+  "before_rev": {
+   "L12": 85.3,
+   "L3": 98.2,
+   "C_old": 77.7,
+   "C_B_count": 263,
+   "C_B": 77.1
+  },
+  "after_rev": {
+   "L12": 97.7,
+   "L3": 99.7,
+   "C_old": 91.2,
+   "C_B_count": 309,
+   "C_B": 90.6
+  },
+  "before_rev_geo": {
+   "L12": 76.0,
+   "L3": 77.1,
+   "C_old": 56.3,
+   "C_B_count": 190,
+   "C_B": 55.7
+  },
+  "after_rev_geo": {
+   "L12": 97.7,
+   "L3": 92.4,
+   "C_old": 88.9,
+   "C_B_count": 301,
+   "C_B": 88.3
+  },
+  "correction": {
+   "plans_edited": 56,
+   "plans_edited_pct": 16.4,
+   "edits_total": 161
+  },
+  "table10_B": {
+   "k": 309,
+   "n": 341,
+   "rate": 90.6,
+   "wilson": [
+    87.1,
+    93.3
+   ],
+   "ED_B95": [
+    1.1,
+    2
+   ]
+  },
+  "table10_old": {
+   "k": 311,
+   "n": 341,
+   "rate": 91.2,
+   "wilson": [
+    87.7,
+    93.8
+   ],
+   "ED_B95": [
+    1.1,
+    2
+   ]
+  },
+  "v10_before": {
+   "L1_daylight_window": {
+    "applicable": 341,
+    "pass_pct": 50.7
+   },
+   "L2_ventilation_window": {
+    "applicable": 341,
+    "pass_pct": 50.7
+   },
+   "L3_egress_reachable": {
+    "applicable": 341,
+    "pass_pct": 0.0
+   }
+  },
+  "refuge_applicable": 22,
+  "thresholds": {
+   "span_p99": 10.41,
+   "span_ge10_pct": 1.2,
+   "fill_p10": 0.67,
+   "convex_p10": 0.78,
+   "fill_p10_raw": 0.671,
+   "convex_p10_raw": 0.777,
+   "fill_lt060_pct": 0.0,
+   "convex_lt070_pct": 0.0
+  },
+  "seq_len": {
+   "n": 342,
+   "mean": 338.1,
+   "median": 354.5,
+   "min": 81,
+   "max": 501
+  },
+  "rooms_detected": {
+   "n": 342,
+   "detected": 49,
+   "missing": 0,
+   "pct": 14.3
+  },
+  "area": {
+   "59": {
+    "C_old": 10.0,
+    "C_B": 10.0
+   },
+   "74": {
+    "C_old": 34.0,
+    "C_B": 34.0
+   },
+   "84": {
+    "C_old": 54.8,
+    "C_B": 54.5
+   },
+   "101": {
+    "C_old": 77.4,
+    "C_B": 77.1
+   },
+   "114": {
+    "C_old": 86.5,
+    "C_B": 85.9
+   }
+  }
+ },
+ "test_na": {
+  "n_partition": 132,
+  "n_decodable": 132,
+  "wilson_max_halfwidth": 8.4,
+  "table5": {
+   "conn0": 90.9,
+   "conn2": 97.0,
+   "door_conn": 97.7,
+   "selfint_free": 100.0,
+   "overlap_pass": 100.0,
+   "geo_clean": 97.7,
+   "drawable2": 94.7,
+   "drawable0": 88.6,
+   "drawable2_count": 125
+  },
+  "nested_plans": 4,
+  "overlap_max": 0.041,
+  "overlap_ge_0.05": 0,
+  "before_rev": {
+   "L12": 74.2,
+   "L3": 97.7,
+   "C_old": 68.2,
+   "C_B_count": 88,
+   "C_B": 66.7
+  },
+  "after_rev": {
+   "L12": 93.9,
+   "L3": 100.0,
+   "C_old": 89.4,
+   "C_B_count": 114,
+   "C_B": 86.4
+  },
+  "before_rev_geo": {
+   "L12": 68.9,
+   "L3": 82.6,
+   "C_old": 56.1,
+   "C_B_count": 72,
+   "C_B": 54.5
+  },
+  "after_rev_geo": {
+   "L12": 93.9,
+   "L3": 96.2,
+   "C_old": 88.6,
+   "C_B_count": 113,
+   "C_B": 85.6
+  },
+  "correction": {
+   "plans_edited": 37,
+   "plans_edited_pct": 28.0,
+   "edits_total": 76
+  },
+  "table10_B": {
+   "k": 114,
+   "n": 132,
+   "rate": 86.4,
+   "wilson": [
+    79.5,
+    91.2
+   ],
+   "ED_B95": [
+    1.2,
+    2
+   ]
+  },
+  "table10_old": {
+   "k": 118,
+   "n": 132,
+   "rate": 89.4,
+   "wilson": [
+    83.0,
+    93.6
+   ],
+   "ED_B95": [
+    1.1,
+    2
+   ]
+  },
+  "v10_before": {
+   "L1_daylight_window": {
+    "applicable": 132,
+    "pass_pct": 39.4
+   },
+   "L2_ventilation_window": {
+    "applicable": 132,
+    "pass_pct": 39.4
+   },
+   "L3_egress_reachable": {
+    "applicable": 132,
+    "pass_pct": 0.0
+   }
+  },
+  "refuge_applicable": 12,
+  "thresholds": {
+   "span_p99": 10.49,
+   "span_ge10_pct": 2.3,
+   "fill_p10": 0.71,
+   "convex_p10": 0.81,
+   "fill_p10_raw": 0.7107,
+   "convex_p10_raw": 0.8131999999999999,
+   "fill_lt060_pct": 0.0,
+   "convex_lt070_pct": 0.0
+  },
+  "seq_len": {
+   "n": 132,
+   "mean": 316.6,
+   "median": 318.0,
+   "min": 169,
+   "max": 469
+  },
+  "rooms_detected": {
+   "n": 132,
+   "detected": 22,
+   "missing": 0,
+   "pct": 16.7
+  }
+ },
+ "aspect": {
+  "val_all": {
+   "n": 492,
+   "W_med": 13.29275937395401,
+   "H_med": 10.217293720240894,
+   "ratio_Wmed_over_Hmed": 1.30100589626982,
+   "L_med": 13.618842748506488,
+   "m_per_cell_at_median_L": 0.10639720897270694,
+   "tau002_m_at_median_L": 0.27237685497012976
+  },
+  "val_na": {
+   "n": 342,
+   "W_med": 13.321934356837147,
+   "H_med": 10.217293720240894,
+   "ratio_Wmed_over_Hmed": 1.3038613473982672,
+   "L_med": 13.672920393210449,
+   "m_per_cell_at_median_L": 0.10681969057195663,
+   "tau002_m_at_median_L": 0.273458407864209
+  }
+ }
+}

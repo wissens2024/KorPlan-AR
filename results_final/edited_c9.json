@@ -1,0 +1,42 @@
+{
+ "RK_s42": {
+  "decoded": 998,
+  "edited": 658,
+  "pct": 65.9,
+  "action_totals": {
+   "egress_door_ok": 1264,
+   "window_ok": 639,
+   "balcony_door_ok": 26,
+   "window_failed": 88,
+   "entrance_ok": 22,
+   "egress_door_failed": 31
+  }
+ },
+ "K80_s42": {
+  "decoded": 999,
+  "edited": 778,
+  "pct": 77.9,
+  "action_totals": {
+   "window_ok": 1089,
+   "window_failed": 193,
+   "egress_door_ok": 965,
+   "balcony_door_ok": 37,
+   "egress_door_failed": 31,
+   "entrance_failed": 1,
+   "entrance_ok": 26
+  }
+ },
+ "K100_s42": {
+  "decoded": 997,
+  "edited": 760,
+  "pct": 76.2,
+  "action_totals": {
+   "window_ok": 990,
+   "egress_door_ok": 1131,
+   "balcony_door_ok": 34,
+   "window_failed": 174,
+   "egress_door_failed": 23,
+   "entrance_ok": 19
+  }
+ }
+}

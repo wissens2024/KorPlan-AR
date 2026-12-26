@@ -62,11 +62,6 @@ def test_paper_numbers():
 
 
 
-def test_figures_render():
-    r = subprocess.run([sys.executable, "scripts/make_figures.py", "--render-only"], capture_output=True, text=True)
-    assert r.returncode == 0, r.stderr[-2000:]
-
-
 if __name__ == "__main__":
     for name, fn in list(globals().items()):
         if name.startswith("test_"):

@@ -1,0 +1,46 @@
+{
+ "samples": "results_rev/samples/korplan_ar_rk_grp_s46_ep180.jsonl",
+ "acc": "results_rev/acc_korplan_ar_rk_grp_s46_ep180.json",
+ "by_delta": {
+  "0.01": {
+   "n_plans": 1000,
+   "decoded": 1000,
+   "recompute_mismatch_vs_acc_file": 0,
+   "accept_C_pct": 27.5,
+   "accepted": 275,
+   "accept_C_before_correction_pct": 20.0,
+   "accepted_before_correction": 200,
+   "strict_accepted": 275,
+   "strict_accepted_before_correction": 196,
+   "note": "percentages over n_plans = all records of the acc file (real plans: 492 incl. 1 undecodable)",
+   "windows_decoded": 7133,
+   "windows_side_pct": {
+    "exterior": 66.4,
+    "balcony": 14.3,
+    "interior": 18.7,
+    "unknown": 0.6
+   },
+   "hab_windows_decoded": 2460,
+   "hab_windows_side_pct": {
+    "exterior": 58.0,
+    "balcony": 31.9,
+    "interior": 9.6,
+    "unknown": 0.5
+   },
+   "accepted_plans_with_room_lit_only_by_interior_windows": 6,
+   "accepted_plans_with_room_lit_only_by_interior_windows_pct_of_accepted": 2.2,
+   "accepted_hab_rooms_with_own_window": 983,
+   "accepted_hab_rooms_only_interior": 6,
+   "strict_accept_C_before_correction_pct": 19.6,
+   "strict_accept_C_pct": 27.5,
+   "examples": [
+    245,
+    273,
+    414,
+    506,
+    620,
+    697
+   ]
+  }
+ }
+}

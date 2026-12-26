@@ -1,0 +1,1055 @@
+{
+ "source": "/home/ju/rev_docx/meas_bna/tok/val.jsonl",
+ "by_assumed_area_m2": {
+  "59": {
+   "before": {
+    "n": 341,
+    "submitted": {
+     "L1_daylight_window": {
+      "applicable": 341,
+      "pass_pct": 50.7
+     },
+     "L2_ventilation_window": {
+      "applicable": 341,
+      "pass_pct": 50.7
+     },
+     "L3_egress_reachable": {
+      "applicable": 341,
+      "pass_pct": 0.0
+     },
+     "L1_daylight_ratio": {
+      "applicable": 341,
+      "pass_pct": 100.0
+     },
+     "L4_bedroom_min_area": {
+      "applicable": 341,
+      "pass_pct": 12.0
+     },
+     "L5_dwelling_min_area": {
+      "applicable": 341,
+      "pass_pct": 100.0
+     },
+     "L6_refuge_area": {
+      "applicable": 341,
+      "pass_pct": 95.3
+     }
+    },
+    "revised": {
+     "L12_opening": {
+      "applicable": 341,
+      "pass_pct": 85.3
+     },
+     "L12_own_window": {
+      "applicable": 341,
+      "pass_pct": 71.0
+     },
+     "L3_egress": {
+      "applicable": 341,
+      "pass_pct": 98.2
+     },
+     "L4_bedroom": {
+      "applicable": 341,
+      "pass_pct": 10.6
+     },
+     "L5_dwelling": {
+      "applicable": 341,
+      "pass_pct": 100.0
+     },
+     "L6_refuge": {
+      "applicable": 22,
+      "pass_pct": 27.3
+     }
+    },
+    "pass_all_pct": {
+     "submitted_all": 0.0,
+     "submitted_all_without_L5": 0.0,
+     "revised_all": 8.5,
+     "revised_all_own_window": 6.7
+    },
+    "rooms_credited_via_balcony": 62
+   },
+   "after": {
+    "n": 341,
+    "submitted": {
+     "L1_daylight_window": {
+      "applicable": 341,
+      "pass_pct": 75.7
+     },
+     "L2_ventilation_window": {
+      "applicable": 341,
+      "pass_pct": 75.7
+     },
+     "L3_egress_reachable": {
+      "applicable": 341,
+      "pass_pct": 95.3
+     },
+     "L1_daylight_ratio": {
+      "applicable": 341,
+      "pass_pct": 100.0
+     },
+     "L4_bedroom_min_area": {
+      "applicable": 341,
+      "pass_pct": 12.0
+     },
+     "L5_dwelling_min_area": {
+      "applicable": 341,
+      "pass_pct": 100.0
+     },
+     "L6_refuge_area": {
+      "applicable": 341,
+      "pass_pct": 95.3
+     }
+    },
+    "revised": {
+     "L12_opening": {
+      "applicable": 341,
+      "pass_pct": 97.4
+     },
+     "L12_own_window": {
+      "applicable": 341,
+      "pass_pct": 82.7
+     },
+     "L3_egress": {
+      "applicable": 341,
+      "pass_pct": 99.7
+     },
+     "L4_bedroom": {
+      "applicable": 341,
+      "pass_pct": 10.6
+     },
+     "L5_dwelling": {
+      "applicable": 341,
+      "pass_pct": 100.0
+     },
+     "L6_refuge": {
+      "applicable": 22,
+      "pass_pct": 27.3
+     }
+    },
+    "pass_all_pct": {
+     "submitted_all": 11.4,
+     "submitted_all_without_L5": 11.4,
+     "revised_all": 10.3,
+     "revised_all_own_window": 10.3
+    },
+    "rooms_credited_via_balcony": 69
+   },
+   "correction_actions": {
+    "ok": 2124,
+    "not_ok": 76
+   },
+   "after_targeted": {
+    "n": 341,
+    "submitted": {
+     "L1_daylight_window": {
+      "applicable": 341,
+      "pass_pct": 61.6
+     },
+     "L2_ventilation_window": {
+      "applicable": 341,
+      "pass_pct": 61.6
+     },
+     "L3_egress_reachable": {
+      "applicable": 341,
+      "pass_pct": 0.0
+     },
+     "L1_daylight_ratio": {
+      "applicable": 341,
+      "pass_pct": 100.0
+     },
+     "L4_bedroom_min_area": {
+      "applicable": 341,
+      "pass_pct": 12.0
+     },
+     "L5_dwelling_min_area": {
+      "applicable": 341,
+      "pass_pct": 100.0
+     },
+     "L6_refuge_area": {
+      "applicable": 341,
+      "pass_pct": 95.3
+     }
+    },
+    "revised": {
+     "L12_opening": {
+      "applicable": 341,
+      "pass_pct": 97.7
+     },
+     "L12_own_window": {
+      "applicable": 341,
+      "pass_pct": 82.4
+     },
+     "L3_egress": {
+      "applicable": 341,
+      "pass_pct": 99.7
+     },
+     "L4_bedroom": {
+      "applicable": 341,
+      "pass_pct": 10.6
+     },
+     "L5_dwelling": {
+      "applicable": 341,
+      "pass_pct": 100.0
+     },
+     "L6_refuge": {
+      "applicable": 22,
+      "pass_pct": 27.3
+     }
+    },
+    "pass_all_pct": {
+     "submitted_all": 0.0,
+     "submitted_all_without_L5": 0.0,
+     "revised_all": 10.3,
+     "revised_all_own_window": 8.5
+    },
+    "rooms_credited_via_balcony": 62
+   },
+   "targeted_actions": {
+    "window_ok": 145,
+    "window_failed": 9,
+    "egress_door_ok": 16,
+    "egress_door_failed": 1
+   }
+  },
+  "74": {
+   "before": {
+    "n": 341,
+    "submitted": {
+     "L1_daylight_window": {
+      "applicable": 341,
+      "pass_pct": 50.7
+     },
+     "L2_ventilation_window": {
+      "applicable": 341,
+      "pass_pct": 50.7
+     },
+     "L3_egress_reachable": {
+      "applicable": 341,
+      "pass_pct": 0.0
+     },
+     "L1_daylight_ratio": {
+      "applicable": 341,
+      "pass_pct": 100.0
+     },
+     "L4_bedroom_min_area": {
+      "applicable": 341,
+      "pass_pct": 36.4
+     },
+     "L5_dwelling_min_area": {
+      "applicable": 341,
+      "pass_pct": 100.0
+     },
+     "L6_refuge_area": {
+      "applicable": 341,
+      "pass_pct": 96.5
+     }
+    },
+    "revised": {
+     "L12_opening": {
+      "applicable": 341,
+      "pass_pct": 85.3
+     },
+     "L12_own_window": {
+      "applicable": 341,
+      "pass_pct": 71.0
+     },
+     "L3_egress": {
+      "applicable": 341,
+      "pass_pct": 98.2
+     },
+     "L4_bedroom": {
+      "applicable": 341,
+      "pass_pct": 36.1
+     },
+     "L5_dwelling": {
+      "applicable": 341,
+      "pass_pct": 100.0
+     },
+     "L6_refuge": {
+      "applicable": 22,
+      "pass_pct": 45.5
+     }
+    },
+    "pass_all_pct": {
+     "submitted_all": 0.0,
+     "submitted_all_without_L5": 0.0,
+     "revised_all": 24.9,
+     "revised_all_own_window": 19.6
+    },
+    "rooms_credited_via_balcony": 62
+   },
+   "after": {
+    "n": 341,
+    "submitted": {
+     "L1_daylight_window": {
+      "applicable": 341,
+      "pass_pct": 75.7
+     },
+     "L2_ventilation_window": {
+      "applicable": 341,
+      "pass_pct": 75.7
+     },
+     "L3_egress_reachable": {
+      "applicable": 341,
+      "pass_pct": 95.3
+     },
+     "L1_daylight_ratio": {
+      "applicable": 341,
+      "pass_pct": 100.0
+     },
+     "L4_bedroom_min_area": {
+      "applicable": 341,
+      "pass_pct": 36.4
+     },
+     "L5_dwelling_min_area": {
+      "applicable": 341,
+      "pass_pct": 100.0
+     },
+     "L6_refuge_area": {
+      "applicable": 341,
+      "pass_pct": 96.5
+     }
+    },
+    "revised": {
+     "L12_opening": {
+      "applicable": 341,
+      "pass_pct": 97.4
+     },
+     "L12_own_window": {
+      "applicable": 341,
+      "pass_pct": 82.7
+     },
+     "L3_egress": {
+      "applicable": 341,
+      "pass_pct": 99.7
+     },
+     "L4_bedroom": {
+      "applicable": 341,
+      "pass_pct": 36.1
+     },
+     "L5_dwelling": {
+      "applicable": 341,
+      "pass_pct": 100.0
+     },
+     "L6_refuge": {
+      "applicable": 22,
+      "pass_pct": 45.5
+     }
+    },
+    "pass_all_pct": {
+     "submitted_all": 32.8,
+     "submitted_all_without_L5": 32.8,
+     "revised_all": 34.9,
+     "revised_all_own_window": 33.7
+    },
+    "rooms_credited_via_balcony": 69
+   },
+   "correction_actions": {
+    "ok": 2124,
+    "not_ok": 76
+   },
+   "after_targeted": {
+    "n": 341,
+    "submitted": {
+     "L1_daylight_window": {
+      "applicable": 341,
+      "pass_pct": 61.6
+     },
+     "L2_ventilation_window": {
+      "applicable": 341,
+      "pass_pct": 61.6
+     },
+     "L3_egress_reachable": {
+      "applicable": 341,
+      "pass_pct": 0.0
+     },
+     "L1_daylight_ratio": {
+      "applicable": 341,
+      "pass_pct": 100.0
+     },
+     "L4_bedroom_min_area": {
+      "applicable": 341,
+      "pass_pct": 36.4
+     },
+     "L5_dwelling_min_area": {
+      "applicable": 341,
+      "pass_pct": 100.0
+     },
+     "L6_refuge_area": {
+      "applicable": 341,
+      "pass_pct": 96.5
+     }
+    },
+    "revised": {
+     "L12_opening": {
+      "applicable": 341,
+      "pass_pct": 97.7
+     },
+     "L12_own_window": {
+      "applicable": 341,
+      "pass_pct": 82.4
+     },
+     "L3_egress": {
+      "applicable": 341,
+      "pass_pct": 99.7
+     },
+     "L4_bedroom": {
+      "applicable": 341,
+      "pass_pct": 36.1
+     },
+     "L5_dwelling": {
+      "applicable": 341,
+      "pass_pct": 100.0
+     },
+     "L6_refuge": {
+      "applicable": 22,
+      "pass_pct": 45.5
+     }
+    },
+    "pass_all_pct": {
+     "submitted_all": 0.0,
+     "submitted_all_without_L5": 0.0,
+     "revised_all": 34.9,
+     "revised_all_own_window": 28.7
+    },
+    "rooms_credited_via_balcony": 62
+   },
+   "targeted_actions": {
+    "window_ok": 145,
+    "window_failed": 9,
+    "egress_door_ok": 16,
+    "egress_door_failed": 1
+   }
+  },
+  "84": {
+   "before": {
+    "n": 341,
+    "submitted": {
+     "L1_daylight_window": {
+      "applicable": 341,
+      "pass_pct": 50.7
+     },
+     "L2_ventilation_window": {
+      "applicable": 341,
+      "pass_pct": 50.7
+     },
+     "L3_egress_reachable": {
+      "applicable": 341,
+      "pass_pct": 0.0
+     },
+     "L1_daylight_ratio": {
+      "applicable": 341,
+      "pass_pct": 100.0
+     },
+     "L4_bedroom_min_area": {
+      "applicable": 341,
+      "pass_pct": 59.8
+     },
+     "L5_dwelling_min_area": {
+      "applicable": 341,
+      "pass_pct": 100.0
+     },
+     "L6_refuge_area": {
+      "applicable": 341,
+      "pass_pct": 97.1
+     }
+    },
+    "revised": {
+     "L12_opening": {
+      "applicable": 341,
+      "pass_pct": 85.3
+     },
+     "L12_own_window": {
+      "applicable": 341,
+      "pass_pct": 71.0
+     },
+     "L3_egress": {
+      "applicable": 341,
+      "pass_pct": 98.2
+     },
+     "L4_bedroom": {
+      "applicable": 341,
+      "pass_pct": 59.2
+     },
+     "L5_dwelling": {
+      "applicable": 341,
+      "pass_pct": 100.0
+     },
+     "L6_refuge": {
+      "applicable": 22,
+      "pass_pct": 54.5
+     }
+    },
+    "pass_all_pct": {
+     "submitted_all": 0.0,
+     "submitted_all_without_L5": 0.0,
+     "revised_all": 44.0,
+     "revised_all_own_window": 36.4
+    },
+    "rooms_credited_via_balcony": 62
+   },
+   "after": {
+    "n": 341,
+    "submitted": {
+     "L1_daylight_window": {
+      "applicable": 341,
+      "pass_pct": 75.7
+     },
+     "L2_ventilation_window": {
+      "applicable": 341,
+      "pass_pct": 75.7
+     },
+     "L3_egress_reachable": {
+      "applicable": 341,
+      "pass_pct": 95.3
+     },
+     "L1_daylight_ratio": {
+      "applicable": 341,
+      "pass_pct": 100.0
+     },
+     "L4_bedroom_min_area": {
+      "applicable": 341,
+      "pass_pct": 59.8
+     },
+     "L5_dwelling_min_area": {
+      "applicable": 341,
+      "pass_pct": 100.0
+     },
+     "L6_refuge_area": {
+      "applicable": 341,
+      "pass_pct": 97.1
+     }
+    },
+    "revised": {
+     "L12_opening": {
+      "applicable": 341,
+      "pass_pct": 97.4
+     },
+     "L12_own_window": {
+      "applicable": 341,
+      "pass_pct": 82.7
+     },
+     "L3_egress": {
+      "applicable": 341,
+      "pass_pct": 99.7
+     },
+     "L4_bedroom": {
+      "applicable": 341,
+      "pass_pct": 59.2
+     },
+     "L5_dwelling": {
+      "applicable": 341,
+      "pass_pct": 100.0
+     },
+     "L6_refuge": {
+      "applicable": 22,
+      "pass_pct": 54.5
+     }
+    },
+    "pass_all_pct": {
+     "submitted_all": 49.3,
+     "submitted_all_without_L5": 49.3,
+     "revised_all": 56.0,
+     "revised_all_own_window": 51.9
+    },
+    "rooms_credited_via_balcony": 69
+   },
+   "correction_actions": {
+    "ok": 2124,
+    "not_ok": 76
+   },
+   "after_targeted": {
+    "n": 341,
+    "submitted": {
+     "L1_daylight_window": {
+      "applicable": 341,
+      "pass_pct": 61.6
+     },
+     "L2_ventilation_window": {
+      "applicable": 341,
+      "pass_pct": 61.6
+     },
+     "L3_egress_reachable": {
+      "applicable": 341,
+      "pass_pct": 0.0
+     },
+     "L1_daylight_ratio": {
+      "applicable": 341,
+      "pass_pct": 100.0
+     },
+     "L4_bedroom_min_area": {
+      "applicable": 341,
+      "pass_pct": 59.8
+     },
+     "L5_dwelling_min_area": {
+      "applicable": 341,
+      "pass_pct": 100.0
+     },
+     "L6_refuge_area": {
+      "applicable": 341,
+      "pass_pct": 97.1
+     }
+    },
+    "revised": {
+     "L12_opening": {
+      "applicable": 341,
+      "pass_pct": 97.7
+     },
+     "L12_own_window": {
+      "applicable": 341,
+      "pass_pct": 82.4
+     },
+     "L3_egress": {
+      "applicable": 341,
+      "pass_pct": 99.7
+     },
+     "L4_bedroom": {
+      "applicable": 341,
+      "pass_pct": 59.2
+     },
+     "L5_dwelling": {
+      "applicable": 341,
+      "pass_pct": 100.0
+     },
+     "L6_refuge": {
+      "applicable": 22,
+      "pass_pct": 54.5
+     }
+    },
+    "pass_all_pct": {
+     "submitted_all": 0.0,
+     "submitted_all_without_L5": 0.0,
+     "revised_all": 56.0,
+     "revised_all_own_window": 47.2
+    },
+    "rooms_credited_via_balcony": 62
+   },
+   "targeted_actions": {
+    "window_ok": 145,
+    "window_failed": 9,
+    "egress_door_ok": 16,
+    "egress_door_failed": 1
+   }
+  },
+  "101": {
+   "before": {
+    "n": 341,
+    "submitted": {
+     "L1_daylight_window": {
+      "applicable": 341,
+      "pass_pct": 50.7
+     },
+     "L2_ventilation_window": {
+      "applicable": 341,
+      "pass_pct": 50.7
+     },
+     "L3_egress_reachable": {
+      "applicable": 341,
+      "pass_pct": 0.0
+     },
+     "L1_daylight_ratio": {
+      "applicable": 341,
+      "pass_pct": 100.0
+     },
+     "L4_bedroom_min_area": {
+      "applicable": 341,
+      "pass_pct": 85.3
+     },
+     "L5_dwelling_min_area": {
+      "applicable": 341,
+      "pass_pct": 100.0
+     },
+     "L6_refuge_area": {
+      "applicable": 341,
+      "pass_pct": 97.9
+     }
+    },
+    "revised": {
+     "L12_opening": {
+      "applicable": 341,
+      "pass_pct": 85.3
+     },
+     "L12_own_window": {
+      "applicable": 341,
+      "pass_pct": 71.0
+     },
+     "L3_egress": {
+      "applicable": 341,
+      "pass_pct": 98.2
+     },
+     "L4_bedroom": {
+      "applicable": 341,
+      "pass_pct": 85.3
+     },
+     "L5_dwelling": {
+      "applicable": 341,
+      "pass_pct": 100.0
+     },
+     "L6_refuge": {
+      "applicable": 22,
+      "pass_pct": 68.2
+     }
+    },
+    "pass_all_pct": {
+     "submitted_all": 0.0,
+     "submitted_all_without_L5": 0.0,
+     "revised_all": 68.9,
+     "revised_all_own_window": 58.7
+    },
+    "rooms_credited_via_balcony": 62
+   },
+   "after": {
+    "n": 341,
+    "submitted": {
+     "L1_daylight_window": {
+      "applicable": 341,
+      "pass_pct": 75.7
+     },
+     "L2_ventilation_window": {
+      "applicable": 341,
+      "pass_pct": 75.7
+     },
+     "L3_egress_reachable": {
+      "applicable": 341,
+      "pass_pct": 95.3
+     },
+     "L1_daylight_ratio": {
+      "applicable": 341,
+      "pass_pct": 100.0
+     },
+     "L4_bedroom_min_area": {
+      "applicable": 341,
+      "pass_pct": 85.3
+     },
+     "L5_dwelling_min_area": {
+      "applicable": 341,
+      "pass_pct": 100.0
+     },
+     "L6_refuge_area": {
+      "applicable": 341,
+      "pass_pct": 97.9
+     }
+    },
+    "revised": {
+     "L12_opening": {
+      "applicable": 341,
+      "pass_pct": 97.4
+     },
+     "L12_own_window": {
+      "applicable": 341,
+      "pass_pct": 82.7
+     },
+     "L3_egress": {
+      "applicable": 341,
+      "pass_pct": 99.7
+     },
+     "L4_bedroom": {
+      "applicable": 341,
+      "pass_pct": 85.3
+     },
+     "L5_dwelling": {
+      "applicable": 341,
+      "pass_pct": 100.0
+     },
+     "L6_refuge": {
+      "applicable": 22,
+      "pass_pct": 68.2
+     }
+    },
+    "pass_all_pct": {
+     "submitted_all": 68.3,
+     "submitted_all_without_L5": 68.3,
+     "revised_all": 82.4,
+     "revised_all_own_window": 74.5
+    },
+    "rooms_credited_via_balcony": 69
+   },
+   "correction_actions": {
+    "ok": 2124,
+    "not_ok": 76
+   },
+   "after_targeted": {
+    "n": 341,
+    "submitted": {
+     "L1_daylight_window": {
+      "applicable": 341,
+      "pass_pct": 61.6
+     },
+     "L2_ventilation_window": {
+      "applicable": 341,
+      "pass_pct": 61.6
+     },
+     "L3_egress_reachable": {
+      "applicable": 341,
+      "pass_pct": 0.0
+     },
+     "L1_daylight_ratio": {
+      "applicable": 341,
+      "pass_pct": 100.0
+     },
+     "L4_bedroom_min_area": {
+      "applicable": 341,
+      "pass_pct": 85.3
+     },
+     "L5_dwelling_min_area": {
+      "applicable": 341,
+      "pass_pct": 100.0
+     },
+     "L6_refuge_area": {
+      "applicable": 341,
+      "pass_pct": 97.9
+     }
+    },
+    "revised": {
+     "L12_opening": {
+      "applicable": 341,
+      "pass_pct": 97.7
+     },
+     "L12_own_window": {
+      "applicable": 341,
+      "pass_pct": 82.4
+     },
+     "L3_egress": {
+      "applicable": 341,
+      "pass_pct": 99.7
+     },
+     "L4_bedroom": {
+      "applicable": 341,
+      "pass_pct": 85.3
+     },
+     "L5_dwelling": {
+      "applicable": 341,
+      "pass_pct": 100.0
+     },
+     "L6_refuge": {
+      "applicable": 22,
+      "pass_pct": 68.2
+     }
+    },
+    "pass_all_pct": {
+     "submitted_all": 0.0,
+     "submitted_all_without_L5": 0.0,
+     "revised_all": 82.4,
+     "revised_all_own_window": 71.0
+    },
+    "rooms_credited_via_balcony": 62
+   },
+   "targeted_actions": {
+    "window_ok": 145,
+    "window_failed": 9,
+    "egress_door_ok": 16,
+    "egress_door_failed": 1
+   }
+  },
+  "114": {
+   "before": {
+    "n": 341,
+    "submitted": {
+     "L1_daylight_window": {
+      "applicable": 341,
+      "pass_pct": 50.7
+     },
+     "L2_ventilation_window": {
+      "applicable": 341,
+      "pass_pct": 50.7
+     },
+     "L3_egress_reachable": {
+      "applicable": 341,
+      "pass_pct": 0.0
+     },
+     "L1_daylight_ratio": {
+      "applicable": 341,
+      "pass_pct": 100.0
+     },
+     "L4_bedroom_min_area": {
+      "applicable": 341,
+      "pass_pct": 93.8
+     },
+     "L5_dwelling_min_area": {
+      "applicable": 341,
+      "pass_pct": 100.0
+     },
+     "L6_refuge_area": {
+      "applicable": 341,
+      "pass_pct": 99.4
+     }
+    },
+    "revised": {
+     "L12_opening": {
+      "applicable": 341,
+      "pass_pct": 85.3
+     },
+     "L12_own_window": {
+      "applicable": 341,
+      "pass_pct": 71.0
+     },
+     "L3_egress": {
+      "applicable": 341,
+      "pass_pct": 98.2
+     },
+     "L4_bedroom": {
+      "applicable": 341,
+      "pass_pct": 93.8
+     },
+     "L5_dwelling": {
+      "applicable": 341,
+      "pass_pct": 100.0
+     },
+     "L6_refuge": {
+      "applicable": 22,
+      "pass_pct": 90.9
+     }
+    },
+    "pass_all_pct": {
+     "submitted_all": 0.0,
+     "submitted_all_without_L5": 0.0,
+     "revised_all": 78.6,
+     "revised_all_own_window": 66.0
+    },
+    "rooms_credited_via_balcony": 62
+   },
+   "after": {
+    "n": 341,
+    "submitted": {
+     "L1_daylight_window": {
+      "applicable": 341,
+      "pass_pct": 75.7
+     },
+     "L2_ventilation_window": {
+      "applicable": 341,
+      "pass_pct": 75.7
+     },
+     "L3_egress_reachable": {
+      "applicable": 341,
+      "pass_pct": 95.3
+     },
+     "L1_daylight_ratio": {
+      "applicable": 341,
+      "pass_pct": 100.0
+     },
+     "L4_bedroom_min_area": {
+      "applicable": 341,
+      "pass_pct": 93.8
+     },
+     "L5_dwelling_min_area": {
+      "applicable": 341,
+      "pass_pct": 100.0
+     },
+     "L6_refuge_area": {
+      "applicable": 341,
+      "pass_pct": 99.4
+     }
+    },
+    "revised": {
+     "L12_opening": {
+      "applicable": 341,
+      "pass_pct": 97.4
+     },
+     "L12_own_window": {
+      "applicable": 341,
+      "pass_pct": 82.7
+     },
+     "L3_egress": {
+      "applicable": 341,
+      "pass_pct": 99.7
+     },
+     "L4_bedroom": {
+      "applicable": 341,
+      "pass_pct": 93.8
+     },
+     "L5_dwelling": {
+      "applicable": 341,
+      "pass_pct": 100.0
+     },
+     "L6_refuge": {
+      "applicable": 22,
+      "pass_pct": 90.9
+     }
+    },
+    "pass_all_pct": {
+     "submitted_all": 71.8,
+     "submitted_all_without_L5": 71.8,
+     "revised_all": 92.1,
+     "revised_all_own_window": 79.8
+    },
+    "rooms_credited_via_balcony": 69
+   },
+   "correction_actions": {
+    "ok": 2124,
+    "not_ok": 76
+   },
+   "after_targeted": {
+    "n": 341,
+    "submitted": {
+     "L1_daylight_window": {
+      "applicable": 341,
+      "pass_pct": 61.6
+     },
+     "L2_ventilation_window": {
+      "applicable": 341,
+      "pass_pct": 61.6
+     },
+     "L3_egress_reachable": {
+      "applicable": 341,
+      "pass_pct": 0.0
+     },
+     "L1_daylight_ratio": {
+      "applicable": 341,
+      "pass_pct": 100.0
+     },
+     "L4_bedroom_min_area": {
+      "applicable": 341,
+      "pass_pct": 93.8
+     },
+     "L5_dwelling_min_area": {
+      "applicable": 341,
+      "pass_pct": 100.0
+     },
+     "L6_refuge_area": {
+      "applicable": 341,
+      "pass_pct": 99.4
+     }
+    },
+    "revised": {
+     "L12_opening": {
+      "applicable": 341,
+      "pass_pct": 97.7
+     },
+     "L12_own_window": {
+      "applicable": 341,
+      "pass_pct": 82.4
+     },
+     "L3_egress": {
+      "applicable": 341,
+      "pass_pct": 99.7
+     },
+     "L4_bedroom": {
+      "applicable": 341,
+      "pass_pct": 93.8
+     },
+     "L5_dwelling": {
+      "applicable": 341,
+      "pass_pct": 100.0
+     },
+     "L6_refuge": {
+      "applicable": 22,
+      "pass_pct": 90.9
+     }
+    },
+    "pass_all_pct": {
+     "submitted_all": 0.0,
+     "submitted_all_without_L5": 0.0,
+     "revised_all": 92.4,
+     "revised_all_own_window": 78.3
+    },
+    "rooms_credited_via_balcony": 62
+   },
+   "targeted_actions": {
+    "window_ok": 145,
+    "window_failed": 9,
+    "egress_door_ok": 16,
+    "egress_door_failed": 1
+   }
+  }
+ }
+}

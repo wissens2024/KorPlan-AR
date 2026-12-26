@@ -1,0 +1,36 @@
+{
+ "RK100": {
+  "run": "korplan_ar_rk_grp_s42_ep180",
+  "accepted": 272,
+  "edited_by_correction": 81,
+  "label_open_map_changed_by_correction": 79,
+  "graph_hash_changed_by_correction": 81,
+  "pre_correction": {
+   "n": 272,
+   "distinct_layouts_label_open": 227,
+   "distinct_graphs": 257
+  },
+  "post_correction": {
+   "n": 272,
+   "distinct_layouts_label_open": 227,
+   "distinct_graphs": 257
+  }
+ },
+ "K100": {
+  "run": "korplan_ar_k_grp_s42_ep100",
+  "accepted": 98,
+  "edited_by_correction": 40,
+  "label_open_map_changed_by_correction": 38,
+  "graph_hash_changed_by_correction": 40,
+  "pre_correction": {
+   "n": 98,
+   "distinct_layouts_label_open": 93,
+   "distinct_graphs": 98
+  },
+  "post_correction": {
+   "n": 98,
+   "distinct_layouts_label_open": 94,
+   "distinct_graphs": 98
+  }
+ }
+}

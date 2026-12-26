@@ -1,0 +1,57 @@
+{
+ "T1.0 k40 (main)": {
+  "run": "korplan_ar_rk_grp_s42_ep180",
+  "accepted": 272,
+  "n": 1000,
+  "B95": 10,
+  "windows": 100,
+  "successes": 95,
+  "observed": 0.95,
+  "predicted": 0.9581867627036864,
+  "unused_tail": 0
+ },
+ "T0.8 k40": {
+  "run": "korplan_ar_rk_grp_s42_ep180_T0.8k40",
+  "accepted": 412,
+  "n": 1000,
+  "B95": 6,
+  "windows": 166,
+  "successes": 159,
+  "observed": 0.9578313253012049,
+  "predicted": 0.9586701378784092,
+  "unused_tail": 4
+ },
+ "T1.2 k40": {
+  "run": "korplan_ar_rk_grp_s42_ep180_T1.2k40",
+  "accepted": 157,
+  "n": 1000,
+  "B95": 18,
+  "windows": 55,
+  "successes": 51,
+  "observed": 0.9272727272727272,
+  "predicted": 0.9537729325839159,
+  "unused_tail": 10
+ },
+ "T1.0 k20": {
+  "run": "korplan_ar_rk_grp_s42_ep180_T1.0k20",
+  "accepted": 302,
+  "n": 1000,
+  "B95": 9,
+  "windows": 111,
+  "successes": 109,
+  "observed": 0.9819819819819819,
+  "predicted": 0.9606722768830651,
+  "unused_tail": 1
+ },
+ "T1.0 unrestricted": {
+  "run": "korplan_ar_rk_grp_s42_ep180_T1.0k0",
+  "accepted": 247,
+  "n": 1000,
+  "B95": 11,
+  "windows": 90,
+  "successes": 85,
+  "observed": 0.9444444444444444,
+  "predicted": 0.9558689014716528,
+  "unused_tail": 10
+ }
+}

@@ -1,0 +1,107 @@
+{
+ "korplan_ar_rk_grp_s42_ep180": {
+  "n": 1000,
+  "accepted": 272,
+  "acceptance_pct": 27.2,
+  "runs": 387,
+  "expected_runs": 397.0,
+  "z": -0.8,
+  "p_two_sided": 0.423,
+  "lag1_r": 0.025
+ },
+ "korplan_ar_rk_grp_s43_ep180": {
+  "n": 1000,
+  "accepted": 257,
+  "acceptance_pct": 25.7,
+  "runs": 370,
+  "expected_runs": 382.9,
+  "z": -1.07,
+  "p_two_sided": 0.285,
+  "lag1_r": 0.032
+ },
+ "korplan_ar_rk_grp_s44_ep180": {
+  "n": 1000,
+  "accepted": 313,
+  "acceptance_pct": 31.3,
+  "runs": 446,
+  "expected_runs": 431.1,
+  "z": 1.1,
+  "p_two_sided": 0.272,
+  "lag1_r": -0.036
+ },
+ "korplan_ar_rk_grp_s45_ep180": {
+  "n": 1000,
+  "accepted": 288,
+  "acceptance_pct": 28.8,
+  "runs": 425,
+  "expected_runs": 411.1,
+  "z": 1.07,
+  "p_two_sided": 0.284,
+  "lag1_r": -0.036
+ },
+ "korplan_ar_rk_grp_s46_ep180": {
+  "n": 1000,
+  "accepted": 275,
+  "acceptance_pct": 27.5,
+  "runs": 406,
+  "expected_runs": 399.8,
+  "z": 0.5,
+  "p_two_sided": 0.62,
+  "lag1_r": -0.017
+ },
+ "korplan_ar_k_grp_s42_ep100": {
+  "n": 1000,
+  "accepted": 98,
+  "acceptance_pct": 9.8,
+  "runs": 181,
+  "expected_runs": 177.8,
+  "z": 0.58,
+  "p_two_sided": 0.565,
+  "lag1_r": -0.018
+ },
+ "korplan_ar_k_grp_s43_ep100": {
+  "n": 1000,
+  "accepted": 87,
+  "acceptance_pct": 8.7,
+  "runs": 146,
+  "expected_runs": 159.9,
+  "z": -2.77,
+  "p_two_sided": 0.006,
+  "lag1_r": 0.082
+ },
+ "korplan_ar_k_grp_s44_ep100": {
+  "n": 1000,
+  "accepted": 99,
+  "acceptance_pct": 9.9,
+  "runs": 175,
+  "expected_runs": 179.4,
+  "z": -0.78,
+  "p_two_sided": 0.435,
+  "lag1_r": 0.025
+ },
+ "korplan_ar_k_grp_s45_ep100": {
+  "n": 1000,
+  "accepted": 80,
+  "acceptance_pct": 8.0,
+  "runs": 147,
+  "expected_runs": 148.2,
+  "z": -0.26,
+  "p_two_sided": 0.796,
+  "lag1_r": 0.008
+ },
+ "korplan_ar_k_grp_s46_ep100": {
+  "n": 1000,
+  "accepted": 101,
+  "acceptance_pct": 10.1,
+  "runs": 185,
+  "expected_runs": 182.6,
+  "z": 0.42,
+  "p_two_sided": 0.675,
+  "lag1_r": -0.013
+ },
+ "summary": {
+  "max_abs_z": 2.77,
+  "runs_below_p05": 1,
+  "max_abs_lag1": 0.082
+ }
+}

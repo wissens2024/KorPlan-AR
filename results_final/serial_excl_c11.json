@@ -1,0 +1,57 @@
+{
+ "n_gated": 10485,
+ "skip": {
+  "too_many_rooms": 37,
+  "not_passed": 17,
+  "not_single_entrance": 1
+ },
+ "manifest_skip": {
+  "too_many_rooms": 37,
+  "not_passed": 17,
+  "not_single_entrance": 1
+ },
+ "manifest_total": 10430,
+ "not_passed_reasons": {
+  "필수공간없음": 17
+ },
+ "not_passed_ids": [
+  "APT_FP_0c221040_17434935_u3",
+  "APT_FP_0f427c6d_17434935_u0",
+  "APT_FP_3004eabe_17441963_u0",
+  "APT_FP_3ea5ec82_17434949_u3",
+  "APT_FP_43a2f9ed_17446941_u1",
+  "APT_FP_45c36834_17434935_u1",
+  "APT_FP_4fe6c4a5_17446927_u0",
+  "APT_FP_54a04f72_17434935_u0",
+  "APT_FP_54c12a1b_17434935_u2",
+  "APT_FP_5c962fd4_17434949_u1",
+  "APT_FP_6f2d0f80_17434935_u1",
+  "APT_FP_95cf4c70_17434949_u2",
+  "APT_FP_b00e74e1_17434935_u3",
+  "APT_FP_c30f5ff7_17446927_u1",
+  "APT_FP_cb265913_17434935_u0",
+  "APT_FP_d3660430_17441963_u0",
+  "APT_FP_e26e5a10_17434935_u0"
+ ],
+ "essential_families": {
+  "현관": [
+   "현관"
+  ],
+  "거실": [
+   "거실"
+  ],
+  "침실": [
+   "침실",
+   "안방"
+  ],
+  "주방": [
+   "주방"
+  ],
+  "화장실": [
+   "화장실",
+   "욕실",
+   "전용욕실",
+   "전용화장실"
+  ]
+ }
+}

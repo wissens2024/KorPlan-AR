@@ -1,0 +1,1412 @@
+{
+ "definition": "post_fail = plans valid (tau 2%) with the layout check before correction whose corrected plan p' is not geometrically valid (tau 2%) or has overlap >= 0.05 or a nested room; acceptance (revised Eq. 9) = old acceptance and i not in post_fail (links checked geometrically: post_fail_geo)",
+ "mismatch_total": {
+  "pre_valid": 0,
+  "pre_overlap": 0,
+  "pre_nested": 0,
+  "post_rules": 0,
+  "post_rules_geo": 0,
+  "geo_geometry_differs": 0,
+  "first_recheck": 0
+ },
+ "runs": {
+  "korplan_ar_k_gated_targetonly_ep80": {
+   "checked": 252,
+   "geometry_edited": 0,
+   "post_fail": [],
+   "post_fail_geo": [],
+   "details": [],
+   "mismatch": {
+    "pre_valid": 0,
+    "pre_overlap": 0,
+    "pre_nested": 0,
+    "post_rules": 0,
+    "post_rules_geo": 0,
+    "geo_geometry_differs": 0,
+    "first_recheck": 0
+   }
+  },
+  "korplan_ar_k_grp_reg_s42_ep100": {
+   "checked": 15,
+   "geometry_edited": 0,
+   "post_fail": [],
+   "post_fail_geo": [],
+   "details": [],
+   "mismatch": {
+    "pre_valid": 0,
+    "pre_overlap": 0,
+    "pre_nested": 0,
+    "post_rules": 0,
+    "post_rules_geo": 0,
+    "geo_geometry_differs": 0,
+    "first_recheck": 0
+   }
+  },
+  "korplan_ar_k_grp_reg_s42_ep80": {
+   "checked": 5,
+   "geometry_edited": 0,
+   "post_fail": [],
+   "post_fail_geo": [],
+   "details": [],
+   "mismatch": {
+    "pre_valid": 0,
+    "pre_overlap": 0,
+    "pre_nested": 0,
+    "post_rules": 0,
+    "post_rules_geo": 0,
+    "geo_geometry_differs": 0,
+    "first_recheck": 0
+   }
+  },
+  "korplan_ar_k_grp_s42_ep100": {
+   "checked": 104,
+   "geometry_edited": 1,
+   "post_fail": [],
+   "post_fail_geo": [],
+   "details": [],
+   "mismatch": {
+    "pre_valid": 0,
+    "pre_overlap": 0,
+    "pre_nested": 0,
+    "post_rules": 0,
+    "post_rules_geo": 0,
+    "geo_geometry_differs": 0,
+    "first_recheck": 0
+   }
+  },
+  "korplan_ar_k_grp_s42_ep40": {
+   "checked": 0,
+   "geometry_edited": 0,
+   "post_fail": [],
+   "post_fail_geo": [],
+   "details": [],
+   "mismatch": {
+    "pre_valid": 0,
+    "pre_overlap": 0,
+    "pre_nested": 0,
+    "post_rules": 0,
+    "post_rules_geo": 0,
+    "geo_geometry_differs": 0,
+    "first_recheck": 0
+   }
+  },
+  "korplan_ar_k_grp_s42_ep60": {
+   "checked": 9,
+   "geometry_edited": 1,
+   "post_fail": [],
+   "post_fail_geo": [],
+   "details": [],
+   "mismatch": {
+    "pre_valid": 0,
+    "pre_overlap": 0,
+    "pre_nested": 0,
+    "post_rules": 0,
+    "post_rules_geo": 0,
+    "geo_geometry_differs": 0,
+    "first_recheck": 0
+   }
+  },
+  "korplan_ar_k_grp_s42_ep80": {
+   "checked": 27,
+   "geometry_edited": 0,
+   "post_fail": [],
+   "post_fail_geo": [],
+   "details": [],
+   "mismatch": {
+    "pre_valid": 0,
+    "pre_overlap": 0,
+    "pre_nested": 0,
+    "post_rules": 0,
+    "post_rules_geo": 0,
+    "geo_geometry_differs": 0,
+    "first_recheck": 0
+   }
+  },
+  "korplan_ar_k_grp_s42_ep80_xmask": {
+   "checked": 38,
+   "geometry_edited": 0,
+   "post_fail": [],
+   "post_fail_geo": [],
+   "details": [],
+   "mismatch": {
+    "pre_valid": 0,
+    "pre_overlap": 0,
+    "pre_nested": 0,
+    "post_rules": 0,
+    "post_rules_geo": 0,
+    "geo_geometry_differs": 0,
+    "first_recheck": 0
+   }
+  },
+  "korplan_ar_k_grp_s42_long_ep140": {
+   "checked": 170,
+   "geometry_edited": 2,
+   "post_fail": [
+    108
+   ],
+   "post_fail_geo": [
+    108
+   ],
+   "details": [
+    {
+     "i": 108,
+     "edited": true,
+     "valid_after": false,
+     "overlap_after": 0.3495,
+     "nested_after": true,
+     "rules_after": true,
+     "rules_after_geo": true,
+     "kinds": [
+      "entrance"
+     ]
+    }
+   ],
+   "mismatch": {
+    "pre_valid": 0,
+    "pre_overlap": 0,
+    "pre_nested": 0,
+    "post_rules": 0,
+    "post_rules_geo": 0,
+    "geo_geometry_differs": 0,
+    "first_recheck": 0
+   }
+  },
+  "korplan_ar_k_grp_s42_long_ep180": {
+   "checked": 245,
+   "geometry_edited": 0,
+   "post_fail": [],
+   "post_fail_geo": [],
+   "details": [],
+   "mismatch": {
+    "pre_valid": 0,
+    "pre_overlap": 0,
+    "pre_nested": 0,
+    "post_rules": 0,
+    "post_rules_geo": 0,
+    "geo_geometry_differs": 0,
+    "first_recheck": 0
+   }
+  },
+  "korplan_ar_k_grp_s42_long_ep240": {
+   "checked": 323,
+   "geometry_edited": 4,
+   "post_fail": [],
+   "post_fail_geo": [],
+   "details": [],
+   "mismatch": {
+    "pre_valid": 0,
+    "pre_overlap": 0,
+    "pre_nested": 0,
+    "post_rules": 0,
+    "post_rules_geo": 0,
+    "geo_geometry_differs": 0,
+    "first_recheck": 0
+   }
+  },
+  "korplan_ar_k_grp_s42_long_ep260": {
+   "checked": 333,
+   "geometry_edited": 4,
+   "post_fail": [
+    439
+   ],
+   "post_fail_geo": [
+    439
+   ],
+   "details": [
+    {
+     "i": 439,
+     "edited": true,
+     "valid_after": false,
+     "overlap_after": 0.3495,
+     "nested_after": true,
+     "rules_after": true,
+     "rules_after_geo": true,
+     "kinds": [
+      "entrance"
+     ]
+    }
+   ],
+   "mismatch": {
+    "pre_valid": 0,
+    "pre_overlap": 0,
+    "pre_nested": 0,
+    "post_rules": 0,
+    "post_rules_geo": 0,
+    "geo_geometry_differs": 0,
+    "first_recheck": 0
+   }
+  },
+  "korplan_ar_k_grp_s42_long_ep280": {
+   "checked": 330,
+   "geometry_edited": 0,
+   "post_fail": [],
+   "post_fail_geo": [],
+   "details": [],
+   "mismatch": {
+    "pre_valid": 0,
+    "pre_overlap": 0,
+    "pre_nested": 0,
+    "post_rules": 0,
+    "post_rules_geo": 0,
+    "geo_geometry_differs": 0,
+    "first_recheck": 0
+   }
+  },
+  "korplan_ar_k_grp_s42_long_ep300": {
+   "checked": 404,
+   "geometry_edited": 5,
+   "post_fail": [
+    689
+   ],
+   "post_fail_geo": [
+    689
+   ],
+   "details": [
+    {
+     "i": 689,
+     "edited": true,
+     "valid_after": true,
+     "overlap_after": 0.0549,
+     "nested_after": false,
+     "rules_after": true,
+     "rules_after_geo": true,
+     "kinds": [
+      "entrance"
+     ]
+    }
+   ],
+   "mismatch": {
+    "pre_valid": 0,
+    "pre_overlap": 0,
+    "pre_nested": 0,
+    "post_rules": 0,
+    "post_rules_geo": 0,
+    "geo_geometry_differs": 0,
+    "first_recheck": 0
+   }
+  },
+  "korplan_ar_k_grp_s43_ep100": {
+   "checked": 90,
+   "geometry_edited": 0,
+   "post_fail": [],
+   "post_fail_geo": [],
+   "details": [],
+   "mismatch": {
+    "pre_valid": 0,
+    "pre_overlap": 0,
+    "pre_nested": 0,
+    "post_rules": 0,
+    "post_rules_geo": 0,
+    "geo_geometry_differs": 0,
+    "first_recheck": 0
+   }
+  },
+  "korplan_ar_k_grp_s43_ep80": {
+   "checked": 31,
+   "geometry_edited": 0,
+   "post_fail": [],
+   "post_fail_geo": [],
+   "details": [],
+   "mismatch": {
+    "pre_valid": 0,
+    "pre_overlap": 0,
+    "pre_nested": 0,
+    "post_rules": 0,
+    "post_rules_geo": 0,
+    "geo_geometry_differs": 0,
+    "first_recheck": 0
+   }
+  },
+  "korplan_ar_k_grp_s43_long_ep300": {
+   "checked": 354,
+   "geometry_edited": 1,
+   "post_fail": [],
+   "post_fail_geo": [],
+   "details": [],
+   "mismatch": {
+    "pre_valid": 0,
+    "pre_overlap": 0,
+    "pre_nested": 0,
+    "post_rules": 0,
+    "post_rules_geo": 0,
+    "geo_geometry_differs": 0,
+    "first_recheck": 0
+   }
+  },
+  "korplan_ar_k_grp_s44_ep100": {
+   "checked": 102,
+   "geometry_edited": 1,
+   "post_fail": [],
+   "post_fail_geo": [],
+   "details": [],
+   "mismatch": {
+    "pre_valid": 0,
+    "pre_overlap": 0,
+    "pre_nested": 0,
+    "post_rules": 0,
+    "post_rules_geo": 0,
+    "geo_geometry_differs": 0,
+    "first_recheck": 0
+   }
+  },
+  "korplan_ar_k_grp_s44_ep80": {
+   "checked": 57,
+   "geometry_edited": 1,
+   "post_fail": [],
+   "post_fail_geo": [],
+   "details": [],
+   "mismatch": {
+    "pre_valid": 0,
+    "pre_overlap": 0,
+    "pre_nested": 0,
+    "post_rules": 0,
+    "post_rules_geo": 0,
+    "geo_geometry_differs": 0,
+    "first_recheck": 0
+   }
+  },
+  "korplan_ar_k_grp_s44_long_ep300": {
+   "checked": 410,
+   "geometry_edited": 2,
+   "post_fail": [
+    98
+   ],
+   "post_fail_geo": [
+    98
+   ],
+   "details": [
+    {
+     "i": 98,
+     "edited": true,
+     "valid_after": false,
+     "overlap_after": 0.3495,
+     "nested_after": true,
+     "rules_after": true,
+     "rules_after_geo": true,
+     "kinds": [
+      "entrance"
+     ]
+    }
+   ],
+   "mismatch": {
+    "pre_valid": 0,
+    "pre_overlap": 0,
+    "pre_nested": 0,
+    "post_rules": 0,
+    "post_rules_geo": 0,
+    "geo_geometry_differs": 0,
+    "first_recheck": 0
+   }
+  },
+  "korplan_ar_k_grp_s45_ep100": {
+   "checked": 82,
+   "geometry_edited": 0,
+   "post_fail": [],
+   "post_fail_geo": [],
+   "details": [],
+   "mismatch": {
+    "pre_valid": 0,
+    "pre_overlap": 0,
+    "pre_nested": 0,
+    "post_rules": 0,
+    "post_rules_geo": 0,
+    "geo_geometry_differs": 0,
+    "first_recheck": 0
+   }
+  },
+  "korplan_ar_k_grp_s45_ep80": {
+   "checked": 61,
+   "geometry_edited": 0,
+   "post_fail": [],
+   "post_fail_geo": [],
+   "details": [],
+   "mismatch": {
+    "pre_valid": 0,
+    "pre_overlap": 0,
+    "pre_nested": 0,
+    "post_rules": 0,
+    "post_rules_geo": 0,
+    "geo_geometry_differs": 0,
+    "first_recheck": 0
+   }
+  },
+  "korplan_ar_k_grp_s45_long_ep300": {
+   "checked": 321,
+   "geometry_edited": 1,
+   "post_fail": [],
+   "post_fail_geo": [],
+   "details": [],
+   "mismatch": {
+    "pre_valid": 0,
+    "pre_overlap": 0,
+    "pre_nested": 0,
+    "post_rules": 0,
+    "post_rules_geo": 0,
+    "geo_geometry_differs": 0,
+    "first_recheck": 0
+   }
+  },
+  "korplan_ar_k_grp_s46_ep100": {
+   "checked": 104,
+   "geometry_edited": 2,
+   "post_fail": [],
+   "post_fail_geo": [],
+   "details": [],
+   "mismatch": {
+    "pre_valid": 0,
+    "pre_overlap": 0,
+    "pre_nested": 0,
+    "post_rules": 0,
+    "post_rules_geo": 0,
+    "geo_geometry_differs": 0,
+    "first_recheck": 0
+   }
+  },
+  "korplan_ar_k_grp_s46_ep80": {
+   "checked": 15,
+   "geometry_edited": 0,
+   "post_fail": [],
+   "post_fail_geo": [],
+   "details": [],
+   "mismatch": {
+    "pre_valid": 0,
+    "pre_overlap": 0,
+    "pre_nested": 0,
+    "post_rules": 0,
+    "post_rules_geo": 0,
+    "geo_geometry_differs": 0,
+    "first_recheck": 0
+   }
+  },
+  "korplan_ar_k_grp_s46_long_ep300": {
+   "checked": 351,
+   "geometry_edited": 1,
+   "post_fail": [],
+   "post_fail_geo": [],
+   "details": [],
+   "mismatch": {
+    "pre_valid": 0,
+    "pre_overlap": 0,
+    "pre_nested": 0,
+    "post_rules": 0,
+    "post_rules_geo": 0,
+    "geo_geometry_differs": 0,
+    "first_recheck": 0
+   }
+  },
+  "korplan_ar_k_grp_small10m_s42_ep100": {
+   "checked": 0,
+   "geometry_edited": 0,
+   "post_fail": [],
+   "post_fail_geo": [],
+   "details": [],
+   "mismatch": {
+    "pre_valid": 0,
+    "pre_overlap": 0,
+    "pre_nested": 0,
+    "post_rules": 0,
+    "post_rules_geo": 0,
+    "geo_geometry_differs": 0,
+    "first_recheck": 0
+   }
+  },
+  "korplan_ar_k_grp_small10m_s42_ep80": {
+   "checked": 0,
+   "geometry_edited": 0,
+   "post_fail": [],
+   "post_fail_geo": [],
+   "details": [],
+   "mismatch": {
+    "pre_valid": 0,
+    "pre_overlap": 0,
+    "pre_nested": 0,
+    "post_rules": 0,
+    "post_rules_geo": 0,
+    "geo_geometry_differs": 0,
+    "first_recheck": 0
+   }
+  },
+  "korplan_ar_k_grp_small21m_s42_ep100": {
+   "checked": 1,
+   "geometry_edited": 0,
+   "post_fail": [],
+   "post_fail_geo": [],
+   "details": [],
+   "mismatch": {
+    "pre_valid": 0,
+    "pre_overlap": 0,
+    "pre_nested": 0,
+    "post_rules": 0,
+    "post_rules_geo": 0,
+    "geo_geometry_differs": 0,
+    "first_recheck": 0
+   }
+  },
+  "korplan_ar_k_grp_small21m_s42_ep80": {
+   "checked": 0,
+   "geometry_edited": 0,
+   "post_fail": [],
+   "post_fail_geo": [],
+   "details": [],
+   "mismatch": {
+    "pre_valid": 0,
+    "pre_overlap": 0,
+    "pre_nested": 0,
+    "post_rules": 0,
+    "post_rules_geo": 0,
+    "geo_geometry_differs": 0,
+    "first_recheck": 0
+   }
+  },
+  "korplan_ar_rk_gated_seed42_roomperm_ep180": {
+   "checked": 425,
+   "geometry_edited": 0,
+   "post_fail": [],
+   "post_fail_geo": [],
+   "details": [],
+   "mismatch": {
+    "pre_valid": 0,
+    "pre_overlap": 0,
+    "pre_nested": 0,
+    "post_rules": 0,
+    "post_rules_geo": 0,
+    "geo_geometry_differs": 0,
+    "first_recheck": 0
+   }
+  },
+  "korplan_ar_rk_grp_ptfull_s42_ep100": {
+   "checked": 308,
+   "geometry_edited": 2,
+   "post_fail": [],
+   "post_fail_geo": [],
+   "details": [],
+   "mismatch": {
+    "pre_valid": 0,
+    "pre_overlap": 0,
+    "pre_nested": 0,
+    "post_rules": 0,
+    "post_rules_geo": 0,
+    "geo_geometry_differs": 0,
+    "first_recheck": 0
+   }
+  },
+  "korplan_ar_rk_grp_ptlow12_s42_ep100": {
+   "checked": 224,
+   "geometry_edited": 2,
+   "post_fail": [],
+   "post_fail_geo": [],
+   "details": [],
+   "mismatch": {
+    "pre_valid": 0,
+    "pre_overlap": 0,
+    "pre_nested": 0,
+    "post_rules": 0,
+    "post_rules_geo": 0,
+    "geo_geometry_differs": 0,
+    "first_recheck": 0
+   }
+  },
+  "korplan_ar_rk_grp_ptnoemb_s42_ep100": {
+   "checked": 311,
+   "geometry_edited": 6,
+   "post_fail": [
+    436,
+    556,
+    790
+   ],
+   "post_fail_geo": [
+    436,
+    556,
+    790
+   ],
+   "details": [
+    {
+     "i": 436,
+     "edited": true,
+     "valid_after": false,
+     "overlap_after": 0.3495,
+     "nested_after": true,
+     "rules_after": false,
+     "rules_after_geo": false,
+     "kinds": [
+      "entrance"
+     ]
+    },
+    {
+     "i": 556,
+     "edited": true,
+     "valid_after": false,
+     "overlap_after": 0.3495,
+     "nested_after": true,
+     "rules_after": true,
+     "rules_after_geo": true,
+     "kinds": [
+      "entrance"
+     ]
+    },
+    {
+     "i": 790,
+     "edited": true,
+     "valid_after": false,
+     "overlap_after": 0.3495,
+     "nested_after": true,
+     "rules_after": true,
+     "rules_after_geo": true,
+     "kinds": [
+      "entrance"
+     ]
+    }
+   ],
+   "mismatch": {
+    "pre_valid": 0,
+    "pre_overlap": 0,
+    "pre_nested": 0,
+    "post_rules": 0,
+    "post_rules_geo": 0,
+    "geo_geometry_differs": 0,
+    "first_recheck": 0
+   }
+  },
+  "korplan_ar_rk_grp_r10_s42_ep110": {
+   "checked": 201,
+   "geometry_edited": 2,
+   "post_fail": [],
+   "post_fail_geo": [],
+   "details": [],
+   "mismatch": {
+    "pre_valid": 0,
+    "pre_overlap": 0,
+    "pre_nested": 0,
+    "post_rules": 0,
+    "post_rules_geo": 0,
+    "geo_geometry_differs": 0,
+    "first_recheck": 0
+   }
+  },
+  "korplan_ar_rk_grp_r20_s42_ep120": {
+   "checked": 263,
+   "geometry_edited": 1,
+   "post_fail": [],
+   "post_fail_geo": [],
+   "details": [],
+   "mismatch": {
+    "pre_valid": 0,
+    "pre_overlap": 0,
+    "pre_nested": 0,
+    "post_rules": 0,
+    "post_rules_geo": 0,
+    "geo_geometry_differs": 0,
+    "first_recheck": 0
+   }
+  },
+  "korplan_ar_rk_grp_r40_s42_ep140": {
+   "checked": 274,
+   "geometry_edited": 1,
+   "post_fail": [],
+   "post_fail_geo": [],
+   "details": [],
+   "mismatch": {
+    "pre_valid": 0,
+    "pre_overlap": 0,
+    "pre_nested": 0,
+    "post_rules": 0,
+    "post_rules_geo": 0,
+    "geo_geometry_differs": 0,
+    "first_recheck": 0
+   }
+  },
+  "korplan_ar_rk_grp_rshuf10_s42_ep110": {
+   "checked": 133,
+   "geometry_edited": 3,
+   "post_fail": [],
+   "post_fail_geo": [],
+   "details": [],
+   "mismatch": {
+    "pre_valid": 0,
+    "pre_overlap": 0,
+    "pre_nested": 0,
+    "post_rules": 0,
+    "post_rules_geo": 0,
+    "geo_geometry_differs": 0,
+    "first_recheck": 0
+   }
+  },
+  "korplan_ar_rk_grp_rsub10_s42_ep200": {
+   "checked": 262,
+   "geometry_edited": 1,
+   "post_fail": [],
+   "post_fail_geo": [],
+   "details": [],
+   "mismatch": {
+    "pre_valid": 0,
+    "pre_overlap": 0,
+    "pre_nested": 0,
+    "post_rules": 0,
+    "post_rules_geo": 0,
+    "geo_geometry_differs": 0,
+    "first_recheck": 0
+   }
+  },
+  "korplan_ar_rk_grp_s42_ep120": {
+   "checked": 55,
+   "geometry_edited": 1,
+   "post_fail": [],
+   "post_fail_geo": [],
+   "details": [],
+   "mismatch": {
+    "pre_valid": 0,
+    "pre_overlap": 0,
+    "pre_nested": 0,
+    "post_rules": 0,
+    "post_rules_geo": 0,
+    "geo_geometry_differs": 0,
+    "first_recheck": 0
+   }
+  },
+  "korplan_ar_rk_grp_s42_ep140": {
+   "checked": 162,
+   "geometry_edited": 2,
+   "post_fail": [
+    85
+   ],
+   "post_fail_geo": [
+    85
+   ],
+   "details": [
+    {
+     "i": 85,
+     "edited": true,
+     "valid_after": false,
+     "overlap_after": 0.3495,
+     "nested_after": true,
+     "rules_after": false,
+     "rules_after_geo": false,
+     "kinds": [
+      "entrance"
+     ]
+    }
+   ],
+   "mismatch": {
+    "pre_valid": 0,
+    "pre_overlap": 0,
+    "pre_nested": 0,
+    "post_rules": 0,
+    "post_rules_geo": 0,
+    "geo_geometry_differs": 0,
+    "first_recheck": 0
+   }
+  },
+  "korplan_ar_rk_grp_s42_ep160": {
+   "checked": 190,
+   "geometry_edited": 1,
+   "post_fail": [],
+   "post_fail_geo": [],
+   "details": [],
+   "mismatch": {
+    "pre_valid": 0,
+    "pre_overlap": 0,
+    "pre_nested": 0,
+    "post_rules": 0,
+    "post_rules_geo": 0,
+    "geo_geometry_differs": 0,
+    "first_recheck": 0
+   }
+  },
+  "korplan_ar_rk_grp_s42_ep180": {
+   "checked": 281,
+   "geometry_edited": 5,
+   "post_fail": [
+    105,
+    872,
+    900
+   ],
+   "post_fail_geo": [
+    105,
+    872,
+    900
+   ],
+   "details": [
+    {
+     "i": 105,
+     "edited": true,
+     "valid_after": false,
+     "overlap_after": 0.3495,
+     "nested_after": true,
+     "rules_after": true,
+     "rules_after_geo": true,
+     "kinds": [
+      "entrance"
+     ]
+    },
+    {
+     "i": 872,
+     "edited": true,
+     "valid_after": false,
+     "overlap_after": 0.3495,
+     "nested_after": true,
+     "rules_after": true,
+     "rules_after_geo": true,
+     "kinds": [
+      "entrance"
+     ]
+    },
+    {
+     "i": 900,
+     "edited": true,
+     "valid_after": true,
+     "overlap_after": 0.0754,
+     "nested_after": true,
+     "rules_after": false,
+     "rules_after_geo": false,
+     "kinds": [
+      "entrance",
+      "window"
+     ]
+    }
+   ],
+   "mismatch": {
+    "pre_valid": 0,
+    "pre_overlap": 0,
+    "pre_nested": 0,
+    "post_rules": 0,
+    "post_rules_geo": 0,
+    "geo_geometry_differs": 0,
+    "first_recheck": 0
+   }
+  },
+  "korplan_ar_rk_grp_s42_ep180_T0.8k40": {
+   "checked": 430,
+   "geometry_edited": 5,
+   "post_fail": [],
+   "post_fail_geo": [],
+   "details": [],
+   "mismatch": {
+    "pre_valid": 0,
+    "pre_overlap": 0,
+    "pre_nested": 0,
+    "post_rules": 0,
+    "post_rules_geo": 0,
+    "geo_geometry_differs": 0,
+    "first_recheck": 0
+   }
+  },
+  "korplan_ar_rk_grp_s42_ep180_T1.0k0": {
+   "checked": 255,
+   "geometry_edited": 2,
+   "post_fail": [
+    91,
+    526
+   ],
+   "post_fail_geo": [
+    91,
+    526
+   ],
+   "details": [
+    {
+     "i": 91,
+     "edited": true,
+     "valid_after": true,
+     "overlap_after": 0.1064,
+     "nested_after": false,
+     "rules_after": true,
+     "rules_after_geo": true,
+     "kinds": [
+      "egress_door",
+      "entrance"
+     ]
+    },
+    {
+     "i": 526,
+     "edited": true,
+     "valid_after": true,
+     "overlap_after": 0.0754,
+     "nested_after": true,
+     "rules_after": false,
+     "rules_after_geo": false,
+     "kinds": [
+      "entrance",
+      "window"
+     ]
+    }
+   ],
+   "mismatch": {
+    "pre_valid": 0,
+    "pre_overlap": 0,
+    "pre_nested": 0,
+    "post_rules": 0,
+    "post_rules_geo": 0,
+    "geo_geometry_differs": 0,
+    "first_recheck": 0
+   }
+  },
+  "korplan_ar_rk_grp_s42_ep180_T1.0k20": {
+   "checked": 315,
+   "geometry_edited": 6,
+   "post_fail": [],
+   "post_fail_geo": [],
+   "details": [],
+   "mismatch": {
+    "pre_valid": 0,
+    "pre_overlap": 0,
+    "pre_nested": 0,
+    "post_rules": 0,
+    "post_rules_geo": 0,
+    "geo_geometry_differs": 0,
+    "first_recheck": 0
+   }
+  },
+  "korplan_ar_rk_grp_s42_ep180_T1.2k40": {
+   "checked": 158,
+   "geometry_edited": 2,
+   "post_fail": [],
+   "post_fail_geo": [],
+   "details": [],
+   "mismatch": {
+    "pre_valid": 0,
+    "pre_overlap": 0,
+    "pre_nested": 0,
+    "post_rules": 0,
+    "post_rules_geo": 0,
+    "geo_geometry_differs": 0,
+    "first_recheck": 0
+   }
+  },
+  "korplan_ar_rk_grp_s42_ep180_xmask": {
+   "checked": 284,
+   "geometry_edited": 10,
+   "post_fail": [
+    765,
+    965
+   ],
+   "post_fail_geo": [
+    765,
+    965
+   ],
+   "details": [
+    {
+     "i": 765,
+     "edited": true,
+     "valid_after": true,
+     "overlap_after": 0.0754,
+     "nested_after": true,
+     "rules_after": false,
+     "rules_after_geo": false,
+     "kinds": [
+      "entrance",
+      "window"
+     ]
+    },
+    {
+     "i": 965,
+     "edited": true,
+     "valid_after": false,
+     "overlap_after": 0.3495,
+     "nested_after": true,
+     "rules_after": true,
+     "rules_after_geo": true,
+     "kinds": [
+      "entrance"
+     ]
+    }
+   ],
+   "mismatch": {
+    "pre_valid": 0,
+    "pre_overlap": 0,
+    "pre_nested": 0,
+    "post_rules": 0,
+    "post_rules_geo": 0,
+    "geo_geometry_differs": 0,
+    "first_recheck": 0
+   }
+  },
+  "korplan_ar_rk_grp_s42_long_ep220": {
+   "checked": 380,
+   "geometry_edited": 2,
+   "post_fail": [
+    719
+   ],
+   "post_fail_geo": [
+    719
+   ],
+   "details": [
+    {
+     "i": 719,
+     "edited": true,
+     "valid_after": true,
+     "overlap_after": 0.0745,
+     "nested_after": true,
+     "rules_after": false,
+     "rules_after_geo": false,
+     "kinds": [
+      "entrance",
+      "window"
+     ]
+    }
+   ],
+   "mismatch": {
+    "pre_valid": 0,
+    "pre_overlap": 0,
+    "pre_nested": 0,
+    "post_rules": 0,
+    "post_rules_geo": 0,
+    "geo_geometry_differs": 0,
+    "first_recheck": 0
+   }
+  },
+  "korplan_ar_rk_grp_s42_long_ep260": {
+   "checked": 376,
+   "geometry_edited": 2,
+   "post_fail": [],
+   "post_fail_geo": [],
+   "details": [],
+   "mismatch": {
+    "pre_valid": 0,
+    "pre_overlap": 0,
+    "pre_nested": 0,
+    "post_rules": 0,
+    "post_rules_geo": 0,
+    "geo_geometry_differs": 0,
+    "first_recheck": 0
+   }
+  },
+  "korplan_ar_rk_grp_s42_long_ep320": {
+   "checked": 366,
+   "geometry_edited": 2,
+   "post_fail": [
+    57,
+    529
+   ],
+   "post_fail_geo": [
+    57,
+    529
+   ],
+   "details": [
+    {
+     "i": 57,
+     "edited": true,
+     "valid_after": false,
+     "overlap_after": 0.3495,
+     "nested_after": true,
+     "rules_after": true,
+     "rules_after_geo": true,
+     "kinds": [
+      "entrance"
+     ]
+    },
+    {
+     "i": 529,
+     "edited": true,
+     "valid_after": false,
+     "overlap_after": 0.3495,
+     "nested_after": true,
+     "rules_after": true,
+     "rules_after_geo": true,
+     "kinds": [
+      "entrance"
+     ]
+    }
+   ],
+   "mismatch": {
+    "pre_valid": 0,
+    "pre_overlap": 0,
+    "pre_nested": 0,
+    "post_rules": 0,
+    "post_rules_geo": 0,
+    "geo_geometry_differs": 0,
+    "first_recheck": 0
+   }
+  },
+  "korplan_ar_rk_grp_s42_long_ep340": {
+   "checked": 417,
+   "geometry_edited": 3,
+   "post_fail": [
+    40,
+    726
+   ],
+   "post_fail_geo": [
+    40,
+    726
+   ],
+   "details": [
+    {
+     "i": 40,
+     "edited": true,
+     "valid_after": false,
+     "overlap_after": 0.3495,
+     "nested_after": true,
+     "rules_after": true,
+     "rules_after_geo": true,
+     "kinds": [
+      "entrance"
+     ]
+    },
+    {
+     "i": 726,
+     "edited": true,
+     "valid_after": false,
+     "overlap_after": 0.3495,
+     "nested_after": true,
+     "rules_after": true,
+     "rules_after_geo": true,
+     "kinds": [
+      "entrance"
+     ]
+    }
+   ],
+   "mismatch": {
+    "pre_valid": 0,
+    "pre_overlap": 0,
+    "pre_nested": 0,
+    "post_rules": 0,
+    "post_rules_geo": 0,
+    "geo_geometry_differs": 0,
+    "first_recheck": 0
+   }
+  },
+  "korplan_ar_rk_grp_s42_long_ep360": {
+   "checked": 492,
+   "geometry_edited": 4,
+   "post_fail": [
+    650
+   ],
+   "post_fail_geo": [
+    650
+   ],
+   "details": [
+    {
+     "i": 650,
+     "edited": true,
+     "valid_after": false,
+     "overlap_after": 0.3495,
+     "nested_after": true,
+     "rules_after": true,
+     "rules_after_geo": true,
+     "kinds": [
+      "entrance"
+     ]
+    }
+   ],
+   "mismatch": {
+    "pre_valid": 0,
+    "pre_overlap": 0,
+    "pre_nested": 0,
+    "post_rules": 0,
+    "post_rules_geo": 0,
+    "geo_geometry_differs": 0,
+    "first_recheck": 0
+   }
+  },
+  "korplan_ar_rk_grp_s42_long_ep380": {
+   "checked": 511,
+   "geometry_edited": 2,
+   "post_fail": [],
+   "post_fail_geo": [],
+   "details": [],
+   "mismatch": {
+    "pre_valid": 0,
+    "pre_overlap": 0,
+    "pre_nested": 0,
+    "post_rules": 0,
+    "post_rules_geo": 0,
+    "geo_geometry_differs": 0,
+    "first_recheck": 0
+   }
+  },
+  "korplan_ar_rk_grp_s43_ep180": {
+   "checked": 264,
+   "geometry_edited": 1,
+   "post_fail": [],
+   "post_fail_geo": [],
+   "details": [],
+   "mismatch": {
+    "pre_valid": 0,
+    "pre_overlap": 0,
+    "pre_nested": 0,
+    "post_rules": 0,
+    "post_rules_geo": 0,
+    "geo_geometry_differs": 0,
+    "first_recheck": 0
+   }
+  },
+  "korplan_ar_rk_grp_s43_long_ep380": {
+   "checked": 529,
+   "geometry_edited": 1,
+   "post_fail": [],
+   "post_fail_geo": [],
+   "details": [],
+   "mismatch": {
+    "pre_valid": 0,
+    "pre_overlap": 0,
+    "pre_nested": 0,
+    "post_rules": 0,
+    "post_rules_geo": 0,
+    "geo_geometry_differs": 0,
+    "first_recheck": 0
+   }
+  },
+  "korplan_ar_rk_grp_s44_ep180": {
+   "checked": 323,
+   "geometry_edited": 1,
+   "post_fail": [],
+   "post_fail_geo": [],
+   "details": [],
+   "mismatch": {
+    "pre_valid": 0,
+    "pre_overlap": 0,
+    "pre_nested": 0,
+    "post_rules": 0,
+    "post_rules_geo": 0,
+    "geo_geometry_differs": 0,
+    "first_recheck": 0
+   }
+  },
+  "korplan_ar_rk_grp_s44_long_ep380": {
+   "checked": 483,
+   "geometry_edited": 1,
+   "post_fail": [],
+   "post_fail_geo": [],
+   "details": [],
+   "mismatch": {
+    "pre_valid": 0,
+    "pre_overlap": 0,
+    "pre_nested": 0,
+    "post_rules": 0,
+    "post_rules_geo": 0,
+    "geo_geometry_differs": 0,
+    "first_recheck": 0
+   }
+  },
+  "korplan_ar_rk_grp_s45_ep180": {
+   "checked": 297,
+   "geometry_edited": 1,
+   "post_fail": [],
+   "post_fail_geo": [],
+   "details": [],
+   "mismatch": {
+    "pre_valid": 0,
+    "pre_overlap": 0,
+    "pre_nested": 0,
+    "post_rules": 0,
+    "post_rules_geo": 0,
+    "geo_geometry_differs": 0,
+    "first_recheck": 0
+   }
+  },
+  "korplan_ar_rk_grp_s45_long_ep380": {
+   "checked": 503,
+   "geometry_edited": 2,
+   "post_fail": [
+    638
+   ],
+   "post_fail_geo": [
+    638
+   ],
+   "details": [
+    {
+     "i": 638,
+     "edited": true,
+     "valid_after": false,
+     "overlap_after": 0.3495,
+     "nested_after": true,
+     "rules_after": true,
+     "rules_after_geo": true,
+     "kinds": [
+      "entrance"
+     ]
+    }
+   ],
+   "mismatch": {
+    "pre_valid": 0,
+    "pre_overlap": 0,
+    "pre_nested": 0,
+    "post_rules": 0,
+    "post_rules_geo": 0,
+    "geo_geometry_differs": 0,
+    "first_recheck": 0
+   }
+  },
+  "korplan_ar_rk_grp_s46_ep180": {
+   "checked": 284,
+   "geometry_edited": 2,
+   "post_fail": [],
+   "post_fail_geo": [],
+   "details": [],
+   "mismatch": {
+    "pre_valid": 0,
+    "pre_overlap": 0,
+    "pre_nested": 0,
+    "post_rules": 0,
+    "post_rules_geo": 0,
+    "geo_geometry_differs": 0,
+    "first_recheck": 0
+   }
+  },
+  "korplan_ar_rk_grp_s46_long_ep380": {
+   "checked": 511,
+   "geometry_edited": 5,
+   "post_fail": [
+    606
+   ],
+   "post_fail_geo": [
+    606
+   ],
+   "details": [
+    {
+     "i": 606,
+     "edited": true,
+     "valid_after": false,
+     "overlap_after": 0.3495,
+     "nested_after": true,
+     "rules_after": true,
+     "rules_after_geo": true,
+     "kinds": [
+      "entrance"
+     ]
+    }
+   ],
+   "mismatch": {
+    "pre_valid": 0,
+    "pre_overlap": 0,
+    "pre_nested": 0,
+    "post_rules": 0,
+    "post_rules_geo": 0,
+    "geo_geometry_differs": 0,
+    "first_recheck": 0
+   }
+  }
+ },
+ "gt": {
+  "val": {
+   "checked": 432,
+   "geometry_edited": 0,
+   "post_fail": [],
+   "post_fail_geo": [],
+   "details": [],
+   "mismatch": {
+    "pre_valid": 0,
+    "pre_overlap": 0,
+    "pre_nested": 0,
+    "post_rules": 0,
+    "post_rules_geo": 0,
+    "geo_geometry_differs": 0,
+    "first_recheck": 0
+   }
+  },
+  "test": {
+   "checked": 247,
+   "geometry_edited": 0,
+   "post_fail": [],
+   "post_fail_geo": [],
+   "details": [],
+   "mismatch": {
+    "pre_valid": 0,
+    "pre_overlap": 0,
+    "pre_nested": 0,
+    "post_rules": 0,
+    "post_rules_geo": 0,
+    "geo_geometry_differs": 0,
+    "first_recheck": 0
+   }
+  }
+ }
+}
